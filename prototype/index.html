@@ -131,7 +131,7 @@ h2{font-family:var(--titre);font-weight:700;font-size:19px;letter-spacing:.08em;
 @media (prefers-reduced-motion:no-preference){
   .choix .bouton.ok .chip.bon{animation:timbre .3s cubic-bezier(.2,1.4,.5,1) both}
   @keyframes timbre{from{opacity:0;transform:scale(1.8) rotate(-10deg)}to{opacity:1;transform:scale(1) rotate(-4deg)}}
-  .tampon{animation:tampon .34s .12s cubic-bezier(.2,1.4,.5,1) both}
+  .tampon{animation:tampon .3s cubic-bezier(.2,1.4,.5,1) both}
   @keyframes tampon{from{opacity:0;transform:scale(2) rotate(-16deg)}to{opacity:.82;transform:scale(1) rotate(-9deg)}}
 }
 
@@ -143,8 +143,6 @@ h2{font-family:var(--titre);font-weight:700;font-size:19px;letter-spacing:.08em;
 @media (prefers-reduced-motion:no-preference){
   .sceau.pose{animation:pose .36s cubic-bezier(.2,1.5,.5,1) both}
   @keyframes pose{from{opacity:0;transform:scale(1.6) rotate(-20deg)}to{opacity:1;transform:none}}
-  .apparait{animation:ap .22s ease-out}
-  @keyframes ap{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 }
 
 .ligne{display:flex;gap:8px}
@@ -202,7 +200,6 @@ label{font:700 12px/1.4 var(--titre);letter-spacing:.14em;text-transform:upperca
 .signature-bas{margin-top:6px;padding-top:10px;border-top:1px dashed var(--trait)}
 @media (prefers-reduced-motion:no-preference){
   .etal .cases-etal i.neuve{animation:place-neuve .55s .1s cubic-bezier(.2,1.4,.5,1) both}
-  .etal .nb-etal.bondit{display:inline-block;animation:bondit .45s .45s ease-out}
   @keyframes place-neuve{from{opacity:0;transform:translateY(-16px) scale(1.9)}to{opacity:1;transform:none}}}
 .alerte{border:1.5px dashed var(--rouge);border-radius:3px;padding:12px;font-size:14px;margin:0;color:var(--rouge);background:#fbefe9}
 .jauge-ecus{display:flex;align-items:center;gap:8px}
@@ -292,11 +289,10 @@ label{font:700 12px/1.4 var(--titre);letter-spacing:.14em;text-transform:upperca
   background:radial-gradient(circle at 18% 22%,rgba(150,95,40,.16) 0 3px,transparent 4px),radial-gradient(circle at 74% 64%,rgba(150,95,40,.12) 0 5px,transparent 7px),radial-gradient(circle at 88% 18%,rgba(150,95,40,.1) 0 2px,transparent 3px),radial-gradient(120% 120% at 50% 50%,var(--p1,#f1e5c6) 45%,var(--p2,#dfca9d) 85%,var(--p3,#cdb078) 100%);
   box-shadow:inset 0 -3px 0 rgba(120,85,40,.18),inset 0 0 18px rgba(120,85,40,.12);
   clip-path:polygon(0 1.5%,4% 0,9% 1.2%,15% 0,22% 1%,30% 0,38% 1.2%,47% 0,55% 1%,63% 0,71% 1.3%,80% 0,88% 1%,95% 0,100% 1.5%,99.3% 15%,100% 30%,99.4% 45%,100% 60%,99.2% 75%,100% 90%,99.5% 100%,90% 98.8%,80% 100%,70% 98.9%,60% 100%,50% 99%,40% 100%,30% 98.8%,20% 100%,10% 99%,0 100%,.7% 85%,0 70%,.6% 55%,0 40%,.7% 25%,0 12%)}
-/* Chaque feuillet a son calque dès l'affichage du duel : sans lui, chaque image de la révélation
-   repeignait le feuillet découpé (clip-path) et ses dégradés (rastérisation 307 → 31 ms par
-   révélation, processeur ralenti ×4, docs/direction-artistique.md). */
+/* Chaque feuillet a son calque dès l'affichage du duel : les tampons tombent dans un feuillet découpé
+   (clip-path), qui sans calque est rastérisé de nouveau à chaque image (80 → 41 ms par lot, processeur
+   ralenti ×4, docs/direction-artistique.md, « Révélation »). */
 .choix .bouton.feuillet{will-change:transform;transition:none}
-.choix .bouton.feuillet::after{will-change:opacity}
 .choix .bouton.feuillet:nth-child(1){transform:rotate(-.7deg)}.choix .bouton.feuillet:nth-child(2){transform:rotate(.6deg)}
 .choix .bouton.feuillet::before{content:none}
 .choix .bouton.feuillet:active:not(:disabled){transform:scale(.985)}
@@ -385,53 +381,11 @@ label{font:700 12px/1.4 var(--titre);letter-spacing:.14em;text-transform:upperca
 .f-planche .f-art{font-size:15.5px;line-height:1.28}
 .f-art .rubrique{font-style:italic}
 @media (max-height:700px){.f-planche{grid-template-columns:80px 1fr}.f-planche img{width:80px;height:80px}.f-planche .f-art{font-size:14.5px}}
-/* --- Révélation : séquence d'environ 1,3 s, transform et opacity seulement ------------------
-   0 ms     la pièce choisie s'enfonce puis se soulève ; l'étiquette « Certifié » s'épingle
-   300 ms   coup de tampon sur la pièce authentifiée ; à l'impact (≈ 600 ms) elle tressaute et un éclat
-            l'illumine (or si c'est la pièce d'époque, rouge si c'est un faux) ; floué : la table tremble
-   750 ms   tampon de l'autre pièce
-   1050 ms  la signature du faussaire apparaît
-   1150 ms  le verdict monte, le gain saute, la pastille des écus bondit, la case du lot se pose
-   Éclat et tampons sont des calques à part dont seule l'opacité et l'échelle varient. */
-.choix .bouton.feuillet::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;z-index:2}
-@media (prefers-reduced-motion:no-preference){
-  /* Une seule animation de transform par feuillet : deux à la fois ne se composent pas
-     (Chrome, « TargetHasIncompatibleAnimations »), la révélation passait sur le fil principal. */
-  .choix.revele .bouton.feuillet:nth-child(1).choisi{animation:expertise-bien1 1.02s linear}
-  .choix.revele.floue .bouton.feuillet:nth-child(1).choisi{animation:expertise-floue1 1.02s linear}
-  .choix.revele .bouton.feuillet:nth-child(1).autre{animation:choc1 .3s 1.05s ease-out}
-  @keyframes expertise-bien1{0%{transform:rotate(-.7deg) scale(.95)}17%{transform:rotate(-.7deg) scale(1.025)}29%,59%{transform:rotate(-.7deg)}63%{transform:rotate(-.7deg) scale(.97)}90%,100%{transform:rotate(-.7deg)}}
-  @keyframes expertise-floue1{0%{transform:rotate(-.7deg) scale(.95)}17%{transform:rotate(-.7deg) scale(1.025)}29%,59%{transform:rotate(-.7deg)}64%{transform:rotate(-.7deg) translateX(-7px)}69%{transform:rotate(-.7deg) translateX(6px)}74%{transform:rotate(-.7deg) translateX(-4px)}79%{transform:rotate(-.7deg) translateX(2px)}84%,100%{transform:rotate(-.7deg)}}
-  @keyframes choc1{0%{transform:rotate(-.7deg) scale(.97)}100%{transform:rotate(-.7deg)}}
-  .choix.revele .bouton.feuillet:nth-child(2).choisi{animation:expertise-bien2 1.02s linear}
-  .choix.revele.floue .bouton.feuillet:nth-child(2).choisi{animation:expertise-floue2 1.02s linear}
-  .choix.revele .bouton.feuillet:nth-child(2).autre{animation:choc2 .3s 1.05s ease-out}
-  @keyframes expertise-bien2{0%{transform:rotate(.6deg) scale(.95)}17%{transform:rotate(.6deg) scale(1.025)}29%,59%{transform:rotate(.6deg)}63%{transform:rotate(.6deg) scale(.97)}90%,100%{transform:rotate(.6deg)}}
-  @keyframes expertise-floue2{0%{transform:rotate(.6deg) scale(.95)}17%{transform:rotate(.6deg) scale(1.025)}29%,59%{transform:rotate(.6deg)}64%{transform:rotate(.6deg) translateX(-7px)}69%{transform:rotate(.6deg) translateX(6px)}74%{transform:rotate(.6deg) translateX(-4px)}79%{transform:rotate(.6deg) translateX(2px)}84%,100%{transform:rotate(.6deg)}}
-  @keyframes choc2{0%{transform:rotate(.6deg) scale(.97)}100%{transform:rotate(.6deg)}}
-  .revele .choisi::after{animation:eclat .55s .6s ease-out}
-  .revele.bien .choisi::after{background:radial-gradient(80% 90% at 50% 50%,rgba(240,200,90,.55),transparent 70%)}
-  .revele.floue .choisi::after{background:radial-gradient(80% 90% at 50% 50%,rgba(200,40,40,.42),transparent 70%)}
-  @keyframes eclat{0%{opacity:0}25%{opacity:1}100%{opacity:0}}
-  .revele .etiquette{animation:epingle .3s .08s cubic-bezier(.2,1.6,.5,1) both}
-  @keyframes epingle{from{opacity:0;transform:translateY(-14px) rotate(-14deg)}to{opacity:1;transform:rotate(-4deg)}}
-  .choix.revele .bouton.choisi .tampon,.choix.revele .bouton.choisi .chip.bon{animation-delay:.3s}
-  .choix.revele .bouton.autre .tampon,.choix.revele .bouton.autre .chip.bon{animation-delay:.75s}
-  .revele .signe-faux{animation:ap .35s 1.05s ease-out both}
-  .revele .bouton.demasque .rep,.revele .bouton.feuillet.debout .rep{transition:none}
-  .verdict{animation:monte .38s 1.15s cubic-bezier(.2,1.4,.5,1) both}
-  @keyframes monte{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-  .verdict .gain{animation:saute .45s 1.3s cubic-bezier(.2,1.8,.5,1) both}
-  @keyframes saute{0%{opacity:0;transform:scale(.3)}60%{opacity:1;transform:scale(1.35)}100%{transform:none}}
-  .verdict .sceau,.verdict .tampon-dupe{animation-delay:1.2s}
-  .ligne.direct,#suite .signal{animation:ap .3s 1.35s ease-out both}
-  .chip.ecu.bump{animation:bondit .5s 1.45s cubic-bezier(.2,1.8,.5,1)}
-  @keyframes bondit{40%{transform:scale(1.3)}}
-  .progres i.neuf{animation:pose-case .4s 1.2s cubic-bezier(.2,1.8,.5,1) both}
-  @keyframes pose-case{from{transform:scale(0)}to{transform:none}}
-  .secoue .choix.feuillets{animation:tremble .35s .62s ease-out}
-  @keyframes tremble{25%{transform:translateX(-4px)}50%{transform:translateX(3px)}75%{transform:translateX(-2px)}}
-}
+/* --- Révélation : deux coups de tampon, rien d'autre (05/12/2026) ---------------------------
+   Avant : une séquence de 1,45 s et douze animations (pièce qui s'enfonce, éclat, table qui tremble,
+   verdict qui monte, gain qui saute…), jugée trop chargée par l'auteur, images perdues sur son
+   téléphone. Désormais les deux tampons tombent ensemble (0,3 s), le sceau du verdict avec eux ;
+   le reste s'affiche d'un coup (docs/direction-artistique.md, « Révélation »). */
 /* Styles d'ouvrages (data-style) : la même entrée composée de quatre façons. */
 .f-pied .sig{font-style:normal;letter-spacing:.08em}
 .f-pied span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -540,7 +494,13 @@ label{font:700 12px/1.4 var(--titre);letter-spacing:.14em;text-transform:upperca
   .pg-leg,.pg-rep{text-align:left}.pg-rep{font-size:14px}.feuillet small{grid-column:1/-1}}
 /* Consigne du lot (« Trouve la vraie définition ») et place réservée : ni les feuillets ni la carte
    ne grandissent quand les tampons, le verdict et les boutons apparaissent (demande de l'auteur). */
-.lot .consigne{font:700 12px/1.4 var(--titre);letter-spacing:.16em;text-transform:uppercase;color:var(--encre)}
+.lot{align-items:flex-start}
+.question-lot{display:flex;align-items:flex-start;gap:7px;font:600 15px/1.28 var(--texte);color:var(--encre)}
+.ic-lot svg{display:block;width:19px;height:19px;color:var(--vert)}
+.lot .n-lot{flex:none;margin-top:3px}
+@media (max-height:700px){.question-lot{font-size:14px;line-height:1.25}.ic-lot svg{width:17px;height:17px}.lot .n-lot{font-size:12px}}
+/* La zone qui change d'une pièce à l'autre, surlignée pareil sur les deux : c'est elle qu'on compare. */
+.choix.duel .rep{background:linear-gradient(transparent 52%,rgba(214,170,60,.34) 52%,rgba(214,170,60,.34) 92%,transparent 92%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 2px}
 .feuillet small:empty{visibility:hidden}
 #suite{min-height:152px;display:flex;flex-direction:column;gap:8px}
 @media (max-width:380px){#suite{min-height:163px}}
@@ -730,17 +690,9 @@ header.vers-accueil{cursor:pointer}
 .prix-vente .chip{border:0;padding:0;background:none;font-size:13px;color:#4a3618}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (prefers-reduced-motion:no-preference){
-  /* Une seule animation de transform par élément : la table tressaute, la pièce se pose. */
-  .table-vente{animation:secousse .26s .55s ease-out}
-  .feuillet.vendu{animation:depose .34s cubic-bezier(.2,1.2,.5,1) both}
-  .feuillet.vendu .signe-faux{animation:ap .3s .3s ease-out both}
-  .tampon-vente{animation:coup-vente .28s .45s cubic-bezier(.3,1.5,.6,1) both}
-  .prix-vente{animation:epingle .3s .8s cubic-bezier(.2,1.6,.5,1) both}
-  .apres-vente{animation:ap .3s 1s ease-out both}
-  .chip.ecu.bump-vente{animation:bondit .5s .95s cubic-bezier(.2,1.8,.5,1)}
-  @keyframes depose{from{opacity:0;transform:translateY(-26px) rotate(-4deg) scale(1.05)}to{opacity:1;transform:rotate(-1deg)}}
+  /* Mise en vente : le tampon « En vente » s'abat, le reste est déjà posé (05/12/2026). */
+  .tampon-vente{animation:coup-vente .28s cubic-bezier(.3,1.5,.6,1) both}
   @keyframes coup-vente{from{opacity:0;transform:scale(2.1) rotate(-18deg)}to{opacity:.88;transform:rotate(-7deg)}}
-  @keyframes secousse{30%{transform:translateY(3px)}65%{transform:translateY(-1px)}}
 }
 /* Brevet d'invention (objets photographiés, `ouvrage` : `brevet`) : papier bleuté, encre bleue,
    double filet, la planche du dessin à gauche, l'objet de l'invention à droite. */
@@ -1267,7 +1219,7 @@ const totalSerie = () => serie && serie.defi ? serie.defi.lots.length : TOTAL;
 const PRIX_DIRECT = 15;
 const prixDe = p => p.prix || PRIX_PIEGE;
 /* Choix du joueur enregistrés mais pas encore revenus de la base (la relecture arrive après la
-   révélation) : comptés tout de suite, sinon la pastille bondit sans changer de chiffre. */
+   révélation) : comptés tout de suite, sinon la pastille des écus retarde. */
 const choixEnVol = [];
 // Actes du faussaire écrits mais pas encore relus : vidés à chaque relecture de la collection.
 const actesEnVol = [];
@@ -1462,14 +1414,26 @@ const sansPoint = s => String(s).replace(/[.\s]+$/, "");
 /* Plus de question d'en-tête (demande de l'auteur, 23/11/2026) : le feuillet dit tout. Au-dessus,
    une ligne fine (famille, numéro de lot) et, pour une photo, la planche : l'image et sa question
    en légende, sans quoi « Fig. — Un facteur » ne voudrait rien dire. */
-// Consigne au-dessus des pièces, à la place de la pastille de famille (demande de l'auteur, 23/11/2026).
-const OBJETS = { definition: ["la vraie définition", "la définition"], anecdote: ["la vraie anecdote", "l'anecdote"], coutume: ["la vraie coutume", "la coutume"],
-  expression: ["la vraie origine", "l'origine"], commune: ["la vraie commune", "la commune"], photo: ["la vraie légende", "la légende"],
-  metier: ["le vrai métier", "le métier"], intraduisible: ["la vraie traduction", "la traduction"], etrangere: ["le vrai sens", "le sens"],
-  devise: ["la vraie devise", "la devise"], plat: ["la vraie composition", "la composition"] };
-function lot(m, motId, pose = false) {
-  const f = famille(m), [vrai, simple] = OBJETS[f] || OBJETS.definition;
-  return `<div class="lot"><span class="consigne">${pose ? `Contrefais ${simple}` : `Trouve ${vrai}`}</span><span class="n-lot">${numero(motId)}</span></div>`;
+/* La question en clair au-dessus des pièces, avec l'icône du thème (demande de l'auteur, 05/12/2026 :
+   « on ne comprend pas bien ce qu'on doit faire » ; avant, « Trouve la vraie définition » et le
+   feuillet seul, depuis le 23/11/2026). Les pièces y répondent par leur zone surlignée (`.rep`). */
+const ville = m => { const l = String(m.lieu || ""), v = l.lastIndexOf(","); return (v < 0 ? l : l.slice(0, v)).trim(); };
+const sansFin = q => String(q || "").replace(/\s*…\s*$/, " ?").replace(/\s+\?$/, " ?");
+const QUESTIONS = {
+  definition: m => `Que veut dire « ${m.mot} » ?`,
+  metier: m => `En quoi consistait le métier de « ${m.mot} » ?`,
+  expression: m => `D'où vient « ${m.mot} » ?`,
+  anecdote: () => "Comment finit l'histoire ?",
+  coutume: m => ville(m) ? `Que fait-on à ${ville(m)} ?` : "Quelle est la coutume ?",
+  devise: m => `Quelle est la devise de ${m.mot} ?`,
+  plat: m => `Qu'y a-t-il dans « ${m.mot} » ?`,
+  intraduisible: m => sansFin(m.question), etrangere: m => sansFin(m.question),
+  commune: m => m.question, photo: m => m.question,
+};
+const questionClaire = m => (QUESTIONS[famille(m)] || QUESTIONS.definition)(m);
+function lot(m, motId) {
+  const f = famille(m);
+  return `<div class="lot"><span class="question-lot"><span class="ic-lot" aria-hidden="true">${IC[f] || ""}</span><span>${esc(questionClaire(m))}</span></span><span class="n-lot">${numero(motId)}</span></div>`;
 }
 function entreeFeuillet(m, texte, categorie) {
   const f = famille(m), t = esc(texte);
@@ -1662,9 +1626,8 @@ function afficherDuel(motId, options, piege) {
 async function repondre(motId, options, piege, k) {
   if (serie.repondu === motId) return; serie.repondu = motId;
   // Sur le site, le verdict vient du serveur : il dit quelle pièce était la vraie, et la donne.
-  let jugeServeur = false, avantServeur = null;
+  let jugeServeur = false;
   if (!options.some(o => o.id === "vrai")) {
-    avantServeur = solde(index());
     let r;
     try { r = await db.collection("choix").add({ mot: motId, k, joueur: moi, t: Date.now() }); }
     catch (e) { serie.repondu = null; return; }
@@ -1679,8 +1642,7 @@ async function repondre(motId, options, piege, k) {
   // la certifie, à tort s'il est floué (« Authentifié », plus long, coupait la signature du
   // faussaire à 360 px de large).
   const etiquette = i => i === k ? `<span class="etiquette">Certifié</span>` : "";
-  // Séquence de révélation (CSS, docs/direction-artistique.md, « Révélation ») : la pièce choisie
-  // d'abord (étiquette, puis son tampon), l'autre ensuite, puis le verdict et les écus.
+  // Révélation (CSS, docs/direction-artistique.md, « Révélation ») : les deux tampons tombent ensemble.
   $e.querySelector(".choix.feuillets").classList.add("revele", juste ? "bien" : "floue");
   options.forEach((o, i) => {
     const b = $e.querySelector(`[data-k="${i}"]`);
@@ -1696,7 +1658,6 @@ async function repondre(motId, options, piege, k) {
   vusLocal.add(motId);
   // Même forme d'enregistrement que la chasse : « ordre » = piège démasqué, « erreur » = piège cru.
   const trace = { mot: motId, montres: [piege.id], ordre: juste ? [piege.id] : [], erreur: !juste, gain, joueur: moi, t: Date.now() };
-  const avant = jugeServeur ? avantServeur : solde(index());
   if (db && !jugeServeur) { choixEnVol.push(trace); db.collection("choix").add(trace).catch(() => { choixEnVol.splice(choixEnVol.indexOf(trace), 1); }); }
   serie.num++; serie.traces.push(juste ? 1 : 0);
   const fin = serie.num >= totalSerie();
@@ -1705,16 +1666,8 @@ async function repondre(motId, options, piege, k) {
     ${db ? `<div class="signal"><button class="lien" type="button" id="signaler">Signaler le lot</button><div id="raisons" hidden></div></div>` : ""}`;
   const pr = $e.querySelector(".progres"); if (pr) pr.remove();
   $e.querySelector(".entete").outerHTML = entete(serie.num);
-  const cases = $e.querySelectorAll(".progres i"); if (cases[serie.num - 1]) cases[serie.num - 1].classList.add("neuf");
-  // Le chiffre change au moment où la pastille bondit (1,45 s, « Révélation »), pas avant.
-  const chipSolde = $e.querySelector(".entete .chip.ecu");
-  if (chipSolde && gain) {
-    const apres = chipSolde.outerHTML; chipSolde.outerHTML = pastilleEcus(avant);
-    setTimeout(() => { const c = $e.querySelector(".entete .chip.ecu"); if (c && serie.repondu === motId) { c.outerHTML = apres; const n = $e.querySelector(".entete .chip.ecu"); n.style.animationDelay = "0s"; n.classList.add("bump"); } }, 1450);
-  }
-  if (!juste) $e.classList.add("secoue"); setTimeout(() => $e.classList.remove("secoue"), 1200);
   // Vibration au coup de tampon (Android ; ignorée ailleurs), plus lourde si on est floué.
-  setTimeout(() => { try { navigator.vibrate && navigator.vibrate(juste ? 18 : [30, 50, 70]); } catch (e) {} }, 560);
+  setTimeout(() => { try { navigator.vibrate && navigator.vibrate(juste ? 18 : [30, 50, 70]); } catch (e) {} }, 200);
   /* Signalement discret. « Un piège dit vrai » conteste le piège du duel ; tout est aussi gardé
      dans « signalements » pour la relecture. */
   const bs = document.getElementById("signaler");
@@ -1732,9 +1685,9 @@ async function repondre(motId, options, piege, k) {
     });
   };
   document.getElementById("suivant").onclick = suite;
-  // Petit écran : si « Lot suivant » est sous le bord, la page y descend une fois la révélation
-  // finie (une seule lecture de mise en page, hors de la séquence animée).
-  setTimeout(() => requestAnimationFrame(() => { const s = document.getElementById("suivant"); if (s && s.getBoundingClientRect().bottom > innerHeight) s.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "end" }); }), 1500);
+  // Petit écran : si « Lot suivant » est sous le bord, la page y descend une fois les tampons tombés,
+  // d'un coup (un défilement animé coûtait des images sur téléphone).
+  setTimeout(() => requestAnimationFrame(() => { const s = document.getElementById("suivant"); if (s && s.getBoundingClientRect().bottom > innerHeight) s.scrollIntoView({ block: "end" }); }), 350);
   const bp = document.getElementById("pieger");
   if (bp) bp.onclick = () => cartePiege(motId, suite, PRIX_DIRECT);
   document.getElementById("suivant").focus({ preventScroll: true });
@@ -1766,7 +1719,7 @@ function lotsFamille(retour, f) {
   familleAtelier = f;
   $e.innerHTML = `${retour === atelier ? sousOnglets("fabriquer", I) : ""}${enteteEcus(solde(I))}
     <button class="retour-famille" type="button" id="familles" aria-label="Toutes les familles"><span aria-hidden="true">‹</span>${IC[f]}${FAMILLES[f].label}</button>
-    <ul class="lots-atelier apparait">${l.map(x => { const t = titre(S.mots.get(x.id)); return `<li><button class="lot-at" type="button" data-id="${esc(x.id)}" aria-label="${esc(t)} : authentifié"><span class="lot-titre">${esc(t)}</span><span class="estampille authentifie" aria-hidden="true">Authentifié</span></button></li>`; }).join("")}</ul>`;
+    <ul class="lots-atelier">${l.map(x => { const t = titre(S.mots.get(x.id)); return `<li><button class="lot-at" type="button" data-id="${esc(x.id)}" aria-label="${esc(t)} : authentifié"><span class="lot-titre">${esc(t)}</span><span class="estampille authentifie" aria-hidden="true">Authentifié</span></button></li>`; }).join("")}</ul>`;
   $e.querySelectorAll(".lot-at[data-id]").forEach(b => b.onclick = () => cartePiege(b.dataset.id, retour));
   document.getElementById("familles").onclick = () => { familleAtelier = null; choixFamille(retour); };
   if (retour === atelier) lierSous();
@@ -1775,7 +1728,7 @@ function choixFamille(retour) {
   const I = index(), s = solde(I), par = lotsJoues(I);
   if (s < PRIX_PIEGE) {
     $e.innerHTML = `${retour === atelier ? sousOnglets("fabriquer", I) : ""}${enteteEcus(s)}
-      <div class="grosse-ic apparait">${IC.piege}</div>
+      <div class="grosse-ic">${IC.piege}</div>
       ${reserve(s)}
       <button class="bouton plein" type="button" id="retour" style="width:100%">Expertise</button>`;
     document.getElementById("retour").onclick = () => (retour === atelier ? montrer("jouer") : nouvelleSerie()); if (retour === atelier) lierSous(); return;
@@ -1784,7 +1737,7 @@ function choixFamille(retour) {
   if (index().etalPlein) {
     const I2 = index();
     $e.innerHTML = `${retour === atelier ? sousOnglets("fabriquer", I) : ""}${enteteEcus(s)}
-      <div class="etal apparait" role="img" aria-label="Étal plein : ${I2.enVenteMoi} faux sur ${I2.places} places" style="justify-content:center"><span class="cases-etal" aria-hidden="true" style="flex:0 1 auto">${Array.from({length: I2.places}, () => `<i class="pleine"></i>`).join("")}</span><span class="nb-etal">${I2.enVenteMoi}/${I2.places}</span></div>
+      <div class="etal" role="img" aria-label="Étal plein : ${I2.enVenteMoi} faux sur ${I2.places} places" style="justify-content:center"><span class="cases-etal" aria-hidden="true" style="flex:0 1 auto">${Array.from({length: I2.places}, () => `<i class="pleine"></i>`).join("")}</span><span class="nb-etal">${I2.enVenteMoi}/${I2.places}</span></div>
       <p class="centre">Étal plein.</p>
       <button class="bouton plein" type="button" id="versMarche" style="width:100%">Sur le marché</button>`;
     document.getElementById("versMarche").onclick = () => atelier("faux"); if (retour === atelier) lierSous();
@@ -1794,7 +1747,7 @@ function choixFamille(retour) {
   const dansAtelier = retour === atelier;
   const nb = f => par.get(f).length;
   $e.innerHTML = `${dansAtelier ? sousOnglets("fabriquer", I) : ""}${enteteEcus(s)}
-    ${par.size ? "" : `<div class="grosse-ic">${IC.piege}</div><p class="centre">Expertise d'abord des lots : tu contreferas les pièces authentifiées.</p>`}<div class="tuiles apparait">${ORDRE.filter(f => par.has(f)).map(f => `<button class="tuile" type="button" data-f="${f}">${IC[f]}${FAMILLES[f].label}<span class="nb-tuile" aria-label="${nb(f)} pièces authentifiées">${nb(f)}</span></button>`).join("")}${dansAtelier ? "" : `<button class="tuile" type="button" id="retour" aria-label="Retour">${IC.croix}</button>`}</div>`;
+    ${par.size ? "" : `<div class="grosse-ic">${IC.piege}</div><p class="centre">Expertise d'abord des lots : tu contreferas les pièces authentifiées.</p>`}<div class="tuiles">${ORDRE.filter(f => par.has(f)).map(f => `<button class="tuile" type="button" data-f="${f}">${IC[f]}${FAMILLES[f].label}<span class="nb-tuile" aria-label="${nb(f)} pièces authentifiées">${nb(f)}</span></button>`).join("")}${dansAtelier ? "" : `<button class="tuile" type="button" id="retour" aria-label="Retour">${IC.croix}</button>`}</div>`;
   $e.querySelectorAll("[data-f]").forEach(b => b.onclick = () => lotsFamille(retour, b.dataset.f));
   if (dansAtelier) lierSous(); else document.getElementById("retour").onclick = retour;
 }
@@ -1806,8 +1759,8 @@ function cartePiege(motId, retour, prix = PRIX_PIEGE, retouche = null) {
   const m = S.mots.get(motId), F = FAMILLES[famille(m)], direct = prix !== PRIX_PIEGE && !retouche;
   const catDefaut = (retouche && retouche.categorie) || m.categorie || "n. m.";
   $e.innerHTML = `${enteteEcus(solde(index()), prix)}
-    ${lot(m, motId, true)}
-    <div class="original apparait"><span class="chip bon">D'époque</span><span>${esc(formater(m.vraie, famille(m)))}</span></div>
+    ${lot(m, motId)}
+    <div class="original"><span class="chip bon">D'époque</span><span>${esc(formater(m.vraie, famille(m)))}</span></div>
     <p class="titre-apercu">Ta contrefaçon</p>
     <div class="feuillet modele apercu vide" id="apercu" ${attrsFeuillet(m, motId)}>${feuillet(m, motId, formater(m.vraie, famille(m)), m.categorie)}</div>
     ${famille(m) === "definition" ? `<div class="categories" role="radiogroup" aria-label="Catégorie de ton faux">${CATEGORIES.map(c => `<button type="button" role="radio" class="cat" data-cat="${c}" aria-checked="${c === catDefaut}">${c}</button>`).join("")}</div>` : ""}
@@ -1872,8 +1825,7 @@ function cartePiege(motId, retour, prix = PRIX_PIEGE, retouche = null) {
       await db.collection("pieges").add({ mot: motId, texte, auteur: moi, cree: Date.now(), ...(direct ? { prix } : {}), ...(cat ? { categorie: cat.dataset.cat } : {}) });
       if (serie) serie.pieges++;
       const reste = solde(index());
-      /* Mise en vente : la contrefaçon se pose sur la table, signée ; le tampon « En vente » s'abat
-         (la table tressaute), l'étiquette de prix s'y accroche, la pastille des écus bondit
+      /* Mise en vente : la contrefaçon posée sur la table, signée, et le tampon « En vente » qui s'abat
          (docs/direction-artistique.md, « Mise en vente »). */
       $e.innerHTML = `${enteteEcus(reste, prix)}
         <div class="table-vente"><div class="feuillet modele vendu" ${attrsFeuillet(m, motId)}>${feuillet(m, motId, texte, cat ? cat.dataset.cat : m.categorie)}
@@ -1884,7 +1836,6 @@ function cartePiege(motId, retour, prix = PRIX_PIEGE, retouche = null) {
       const enc = document.getElementById("encore"); if (enc) enc.onclick = () => choixFamille(retour);
       document.getElementById("suivant").onclick = retour;
       document.getElementById("suivant").focus({ preventScroll: true });
-      const ch = $e.querySelector(".entete .chip.ecu:last-child"); if (ch) ch.classList.add("bump-vente");
     } catch (e) {
       poser.disabled = false;
       err.innerHTML = e && e.code === "solde" ? reserve(solde(index()), prix) : `<p class="alerte">${e && e.code === "refuse" ? "Texte refusé." : MESSAGES_ERREUR[e && e.code] || "Échec de l'enregistrement."}</p>`;
@@ -1910,7 +1861,7 @@ async function bilan() {
   const dupes = I.victimes.filter(v => mesIds.has(v.piege) && v.joueur !== moi && jourDe(v.t || 0) === j).length;
   const cases = serie.traces.map(n => n ? "🟩" : "🟥").join("");
   const partage = `Bonimenteur, vacation${RATION_ACTIVE ? ` du ${j.split("-").reverse().slice(0, 2).join("/")}` : ""} : +${serie.points} écus\n${cases}${dupes ? `\nMes faux ont dupé ${dupes} joueur${dupes > 1 ? "s" : ""}` : ""}`;
-  $e.innerHTML = `${RATION_ACTIVE ? "" : `<h2 class="apparait">Fin de vacation</h2><div class="gros apparait" style="color:var(--ecu)">+${serie.points}${IC.ecu}</div>`}${RATION_ACTIVE ? `<div class="demain apparait" role="img" aria-label="Prochaine ration dans ${duree(avantMinuit())}"><span class="sablier" aria-hidden="true">${IC.sablier}</span><span id="compteRebours">${duree(avantMinuit())}</span></div>` : ""}
+  $e.innerHTML = `${RATION_ACTIVE ? "" : `<h2>Fin de vacation</h2><div class="gros" style="color:var(--ecu)">+${serie.points}${IC.ecu}</div>`}${RATION_ACTIVE ? `<div class="demain" role="img" aria-label="Prochaine ration dans ${duree(avantMinuit())}"><span class="sablier" aria-hidden="true">${IC.sablier}</span><span id="compteRebours">${duree(avantMinuit())}</span></div>` : ""}
     <div class="cases" aria-hidden="true">${serie.traces.map(n => `<i class="${n ? "v" : ""}"></i>`).join("")}</div>
     <div class="chips">${RATION_ACTIVE ? `<span class="chip ecu" aria-label="${serie.points} écus gagnés aujourd'hui">+${serie.points}${IC.ecu}</span>` : ""}${dupes ? `<span class="chip faux" aria-label="${dupes} joueurs dupés par tes faux aujourd'hui">${IC.joueur} ${dupes}</span>${pastilleEcus(dupes, "+")}` : ""}</div>
     ${pire ? `<div class="chips"><span class="chip faux">${IC.piege} ${esc(nom(pire[0]))} ×${pire[1]}</span></div>` : ""}
@@ -1952,7 +1903,7 @@ async function accueilDefi() {
   await nommer([d.auteur]);
   const I = index(), lots = lotsDefi(I, d.auteur);
   afficher("jeu");
-  $e.innerHTML = `<div class="defi-intro apparait">
+  $e.innerHTML = `<div class="defi-intro">
       <span class="defi-sceau" aria-hidden="true">${sceau(true)}</span>
       <span class="signe-faux defi-nom">${esc(nom(d.auteur))}</span>
       <span class="defi-mot">te met au défi</span>
@@ -1982,7 +1933,7 @@ async function bilanDefi() {
   const d = serie.defi; oublierDefi();
   const dem = serie.traces.filter(x => x === 1).length, n = serie.traces.length;
   const partage = `Bonimenteur : j'ai démasqué ${dem} faux sur ${n} de ${nom(d.auteur)}\n${serie.traces.map(x => x ? "🟩" : "🟥").join("")}`;
-  $e.innerHTML = `<div class="defi-intro apparait"><span class="signe-faux defi-nom">${esc(nom(d.auteur))}</span>
+  $e.innerHTML = `<div class="defi-intro"><span class="signe-faux defi-nom">${esc(nom(d.auteur))}</span>
       <div class="gros" aria-label="${dem} faux démasqués sur ${n}">${dem}<span class="defi-sur">/${n}</span></div></div>
     <div class="cases" aria-hidden="true">${serie.traces.map(x => `<i class="${x ? "v" : ""}"></i>`).join("")}</div>
     <div class="chips">${pastilleEcus(serie.points, "+")}${n - dem ? `<span class="chip faux" aria-label="${n - dem} faux crus">${IC.joueur} ${n - dem}</span>` : ""}</div>
@@ -2117,7 +2068,7 @@ const casesEtal = (n, pleines, neuve = false) => Array.from({length: n}, (_, i) 
 function confirmerPlace() {
   const I = index(), v = document.createElement("div");
   v.className = "confirm-place"; v.setAttribute("role", "dialog"); v.setAttribute("aria-modal", "true"); v.setAttribute("aria-labelledby", "titrePlace");
-  v.innerHTML = `<div class="confirm-carte apparait"><h2 id="titrePlace">Agrandir l'étal</h2>
+  v.innerHTML = `<div class="confirm-carte"><h2 id="titrePlace">Agrandir l'étal</h2>
     <div class="etal" role="img" aria-label="${I.places} places, ${I.places + 1} après l'achat"><span class="cases-etal" aria-hidden="true">${casesEtal(I.places, I.enVenteMoi)}<i class="a-venir"></i></span><span class="nb-etal">${I.places} → ${I.places + 1}</span></div>
     <div class="ligne"><button class="bouton" type="button" id="nonPlace">Annuler</button><button class="bouton piege" type="button" id="ouiPlace">+1 place <span class="prix">−${PRIX_PLACE}${IC.ecu}</span></button></div></div>`;
   document.body.append(v);
@@ -2159,7 +2110,7 @@ async function absence() {
   await nommer(victimes.map(c => c.joueur));
   const initiale = id => esc((nom(id) || "?").charAt(0).toUpperCase());
   $e.innerHTML = `<h2 style="text-align:center">Tes faux ont trouvé preneur</h2>
-    <div class="gros apparait" aria-label="${victimes.length} victimes">${victimes.length}</div>
+    <div class="gros" aria-label="${victimes.length} victimes">${victimes.length}</div>
     <div class="chips">${IC.joueur}${pastilleEcus(victimes.length, "+")}</div>
     <ul class="liste">${[...parPiege].map(([id, js]) => { const p = mesIds.get(id), mot = S.mots.get(p.mot); return `<li><span class="m">${esc(mot ? titre(mot) : p.mot)}</span><span>${esc(formater(p.texte, mot ? famille(mot) : "definition"))}</span><span class="victimes">${[...new Set(js)].map(j => `<span class="victime"><b aria-hidden="true">${initiale(j)}</b>${esc(nom(j))}</span>`).join("")}</span></li>`; }).join("")}</ul>
     <button class="bouton plein" type="button" id="jouerAbsence">Expertise</button>`;

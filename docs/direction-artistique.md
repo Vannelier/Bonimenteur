@@ -32,7 +32,7 @@ foi : `prototype/index.html`, en tête du `<style>`.
   dictionnaire, qui ne disait pas qu'il fallait deviner l'origine) : « Locution »
   et numéro au-dessus d'un filet rouge, la locution entre guillemets,
   « Origine : » puis la réponse sur les lignes réglées, trou de tige en bas.
-  Consigne : « Trouve la vraie origine ».
+  Question : « D'où vient « poser un lapin » ? ».
 - Un artefact par famille (maquette G, 23/11/2026) : page de dictionnaire
   (définition : article seul, titre courant au mot, « 1° », cote au
   crayon), coupure de journal (anecdote : « Faits divers », journaux fictifs,
@@ -60,8 +60,13 @@ foi : `prototype/index.html`, en tête du `<style>`.
   étiquette « Certifié » sur la pièce choisie. La lampe à ultraviolets
   (`LAMPE_UV`) a été essayée puis écartée le 23/11/2026 : « ça ne marche pas »
   en jeu. Le code reste, coupé.
-- Plus de question d'en-tête (23/11/2026) : le feuillet dit tout. Au-dessus,
-  une ligne fine (famille, « Lot C·2912 ») et la consigne « Trouve le vrai ».
+- Question en clair au-dessus des pièces (05/12/2026, demande de l'auteur : « on
+  ne comprend pas bien ce qu'on doit faire ») : icône du thème, question
+  (`QUESTIONS` : « Que veut dire « ripopée » ? », « Que fait-on à Aberdeen ? »,
+  la question des données pour la photo, la commune et les langues), numéro du
+  lot. La zone qui change d'une pièce à l'autre (`.rep`) est surlignée pareil
+  sur les deux. Du 23/11 au 05/12/2026 : pas de question, « le feuillet dit
+  tout », et la consigne « Trouve le vrai… ».
   Région et registre passent dans l'entrée du feuillet, identiques sur les
   deux (« **achaler**, *v., Québec.* »). Photo : chaque feuillet est une
   planche complète, la photo et sa légende (`legende`, `rubrique`), sans la
@@ -80,39 +85,35 @@ foi : `prototype/index.html`, en tête du `<style>`.
 
 ## Révélation
 
-Séquence d'environ 1,3 s, en CSS (classes `revele`, `choisi`, `autre`, `bien`,
-`floue` posées par `repondre`), transform et opacity seulement :
+Deux coups de tampon, ensemble, en 0,3 s (05/12/2026) : « Contrefaçon » sur le
+faux, « D'époque » sur la vraie, et le sceau ou le tampon « Floué » du verdict.
+L'étiquette « Certifié », la signature, le verdict, les écus et la case du lot
+s'affichent d'un coup ; la page descend sans défilement animé jusqu'à « Lot
+suivant » s'il est sous le bord.
 
-| Temps | Ce qui se passe |
-|---|---|
-| 0 | la pièce choisie s'enfonce puis se soulève ; l'étiquette « Certifié » s'épingle |
-| 300 ms | coup de tampon sur la pièce choisie |
-| ≈ 600 ms | impact : la pièce tressaute, un éclat l'illumine (or si d'époque, rouge si faux) ; floué : la pièce secoue, la table tremble, le téléphone vibre (Android) |
-| 750 ms | tampon de l'autre pièce |
-| 1 050 ms | la signature du faussaire apparaît |
-| 1 150 ms | le verdict monte, le gain saute, la pastille des écus bondit, la case du lot se pose |
+Avant : une séquence de 1,45 s et douze animations (la pièce choisie
+s'enfonçait et se soulevait, un éclat l'illuminait, la table tremblait, le
+verdict montait, le gain sautait, la pastille des écus bondissait). Jugée trop
+chargée par l'auteur, qui perdait des images sur son téléphone.
 
-Coût, mesuré au processeur ralenti ×4 (Playwright, 390 × 780, trace
-`devtools.timeline`, moyenne sur 4 révélations, 23/11/2026). Première version :
-chute d'images signalée sur téléphone par l'auteur ; rastérisation 307 ms par
-révélation contre 54 ms sans animation. Trois causes :
+Coût par lot (révélation et lot suivant), processeur ralenti ×4 (Playwright,
+Chromium, 390 × 664, densité 3, trace `devtools.timeline`, 4 lots, moyenne de
+deux mesures, 05/12/2026) :
 
-- les feuillets découpés (`clip-path`) et leurs dégradés étaient repeints à
-  chaque image : ils ont maintenant leur calque dès l'affichage du duel
-  (`will-change: transform`, et `opacity` pour l'éclat) ;
-- deux animations de transform à la fois sur un même feuillet (enfoncement,
-  puis tressautement), plus la transition du bouton : Chrome ne les compose
-  pas (« TargetHasIncompatibleAnimations », trace `blink.animations`) et les
-  fait tourner sur le fil principal ; une seule animation par cas désormais,
-  plus de transition sur les feuillets ;
-- `rotate(var(--r))` dans les keyframes : angles écrits en dur ;
-- le tremblement de toute la carte : seule la table des feuillets tremble.
+| ms | Rastérisation | Peinture | Mise en page | Styles | Script | Total |
+|---|---|---|---|---|---|---|
+| avant | 53 | 29 | 27 | 81 | 28 | 218 |
+| après | 46 | 22 | 24 | 22 | 22 | 136 |
 
-Après : rastérisation 39 ms par révélation (27 ms sans animation), aucune
-animation non composée. Il reste ≈ 250 ms de fil principal par révélation au
-processeur ralenti ×4, répartis sur 1,3 s (moins de 1 ms par image sur un
-téléphone réel) ; images de plus de 34 ms : 2 sur 5 révélations, autant que
-sans animation.
+Les feuillets gardent leur calque (`will-change: transform`) : sans lui, chaque
+image d'un tampon qui tombe rastérise de nouveau le feuillet découpé
+(`clip-path`) qui le porte (rastérisation 80 ms par lot au lieu de 41). Le grain
+de papier (bruit SVG) coûte 7 ms de rastérisation par lot : gardé.
+
+Mesure du 23/11/2026, sur la séquence longue : rastérisation 307 ms par
+révélation dans la première version, 39 ms après calques posés d'avance, une
+seule animation de transform par feuillet et angles écrits en dur dans les
+keyframes (`rotate(var(--r))` n'était pas composé).
 
 ## Icône
 
@@ -131,26 +132,12 @@ l'icône. Discoverium ne le voyait pas : son icône est un carré plein.
 
 ## Mise en vente
 
-Après « Mettre en vente » (25/11/2026, demande de l'auteur), la contrefaçon se
-pose sur la table, signée, et le tampon « En vente » s'abat sur elle. Séquence
-d'environ 1,1 s, en CSS, transform et opacity seulement, une animation de
-transform par élément, rien sous `prefers-reduced-motion` :
-
-| Temps | Ce qui se passe |
-|---|---|
-| 0 | la pièce tombe sur la table (`depose`) |
-| 300 ms | la signature du faussaire apparaît |
-| 450 ms | coup de tampon « En vente » (`coup-vente`) ; à l'impact, la table tressaute (`secousse`) |
-| 800 ms | l'étiquette de prix s'épingle au coin de la pièce, sur la table (la pièce, découpée, la rognait) |
-| 950 ms | la pastille des écus bondit |
-| 1 000 ms | les boutons montent |
-
-Coût, processeur ralenti ×4 (Playwright, 375 × 553, 4 mises en vente de chaque
-sorte, 25/11/2026) : fil principal 467 ms en moyenne contre 275 ms avec
-`prefers-reduced-motion` (sans animation), soit environ 45 ms sur un téléphone
-réel, étalés sur 1,1 s ; une image de plus de 50 ms dans 2 essais sur 4 (77 et
-80 ms), contre 1 sur 4 sans animation (56 ms). Des calques posés d'avance
-(`will-change`) ne changeaient rien : retirés.
+Après « Mettre en vente » (25/11/2026, demande de l'auteur), la contrefaçon est
+posée sur la table, signée, l'étiquette de prix au coin, et le tampon « En
+vente » s'abat sur elle (0,28 s, seule animation depuis le 05/12/2026).
+Avant : séquence de 1,1 s (la pièce tombait, la table tressautait, l'étiquette
+s'épinglait, la pastille des écus bondissait, les boutons montaient), retirée
+avec celle de la révélation.
 
 ## Planche de devises et carte de restaurant
 
@@ -221,9 +208,12 @@ l'empreinte du lot, jamais du texte de la réponse).
 
 ## Mise en page
 
-Écran de duel (23/11/2026) : au-dessus des pièces, une seule ligne de consigne
-(« Trouve la vraie définition », « Trouve le vrai métier »…) et le numéro du
-lot, au lieu de la pastille de famille ; progression et solde sur une ligne.
+Écran de duel (23/11/2026) : au-dessus des pièces, la question en clair et le
+numéro du lot (05/12/2026 ; avant, la consigne « Trouve la vraie définition ») ;
+progression et solde sur une ligne. Bas du second feuillet, pire réponse de
+chaque thème contre son faux de départ le plus long, à 375 × 553 : 645 px au
+plus (carte de restaurant), 644 avant la question ; la photo passe de 537 à
+573 px (question de deux à trois lignes).
 Rien ne grandit au choix : la ligne des tampons de chaque pièce et la zone du
 verdict, des boutons et de « Signaler le lot » (`#suite`, 152 px, 163 px sous
 380 px de large, 8 px entre chaque) sont réservées dès l'affichage.
@@ -292,4 +282,8 @@ Règles communes aux trois jeux (`CLAUDE.md` de Discoverium, « Animations ») :
 seulement `transform` et `opacity`, rien d'animé dans un SVG, rien sous
 `prefers-reduced-motion`. Tampons, timbre et sceau arrivent ainsi.
 
-Pas encore mesuré au processeur ralenti ×4 : à faire avant la mise en ligne.
+Peu d'animations (05/12/2026, demande de l'auteur) : un coup de tampon par
+geste, rien d'autre ; pas de fondu à l'ouverture d'un écran (`.apparait`,
+retiré), pas de défilement animé. Restent : tampons et timbre de la
+révélation, sceau et « Floué » du verdict, « En vente », la place neuve de
+l'étal, la jauge des joueurs de l'accueil.
