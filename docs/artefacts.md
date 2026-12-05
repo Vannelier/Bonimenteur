@@ -15,6 +15,10 @@ Les deux noms peuvent coïncider quand le thème n'a qu'un objet et que l'objet
 ne sert qu'à lui : `devise` est à la fois le thème et le `style` de sa planche
 (demande de l'auteur, 26/11/2026, par simplicité).
 
+Au-dessus des deux pièces, la question en clair (`QUESTIONS`, une entrée par
+thème, 05/12/2026) ; sur les pièces, la réponse (`.rep`) est surlignée pareil
+sur les deux. Un thème nouveau a donc son entrée dans `QUESTIONS`.
+
 Un thème a un ou plusieurs types d'artefacts. Quand il en a plusieurs, le
 type est tiré au sort par lot (le même pour les deux pièces), sauf si la
 question l'impose (champ `ouvrage`). On l'impose quand la réponse est écrite
