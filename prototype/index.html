@@ -1433,7 +1433,7 @@ const QUESTIONS = {
 const questionClaire = m => (QUESTIONS[famille(m)] || QUESTIONS.definition)(m);
 function lot(m, motId) {
   const f = famille(m);
-  return `<div class="lot"><span class="question-lot"><span class="ic-lot" aria-hidden="true">${IC[f] || ""}</span><span>${esc(questionClaire(m))}</span></span><span class="n-lot">${numero(motId)}</span></div>`;
+  return `<div class="lot"><span class="question-lot"><span class="ic-lot" aria-hidden="true">${IC[f] || ""}</span><span>${esc(insecables(questionClaire(m)))}</span></span><span class="n-lot">${numero(motId)}</span></div>`;
 }
 function entreeFeuillet(m, texte, categorie) {
   const f = famille(m), t = esc(texte);
