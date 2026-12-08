@@ -19,7 +19,7 @@ def _faux_de(client, mot):
     return [p["id"] for p in client.get("/api/etat").json()["pieges"] if p["mot"] == mot]
 
 
-def _jouer(client, mot, piege, erreur):
+def _jouer(client, mot, piege, erreur, mise=1):
     """Un duel comme la page le joue : la donne du serveur, puis la pièce certifiée (la vraie si
     erreur est faux). Renvoie la réponse de /api/choix, ou celle de /api/donne si elle échoue."""
     import app.main as m
@@ -27,7 +27,7 @@ def _jouer(client, mot, piege, erreur):
     if d.status_code != 200:
         return d
     vraie = [i for i, p in enumerate(d.json()["pieces"]) if p["texte"] == m.QUESTIONS[mot]["vraie"]][0]
-    return client.post("/api/choix", json={"mot": mot, "k": 1 - vraie if erreur else vraie})
+    return client.post("/api/choix", json={"mot": mot, "k": 1 - vraie if erreur else vraie, "mise": mise})
 
 
 def _authentifier(client, mot):
@@ -231,7 +231,7 @@ def test_etat_allege(client):
     e = client.get("/api/etat").json()
     # Sa propre expertise et le duel où son faux a trompé ; pas le duel de cacochyme.
     assert sorted((c["mot"], c["erreur"]) for c in e["choix"]) == [("sapajou", False), ("sapajou", True)]
-    assert e["stats"][r] == [1, 1, 0] and e["stats"][t] == [1, 0, 1]
+    assert e["stats"][r] == [1, 1, 0, 1] and e["stats"][t] == [1, 0, 1, 0]
     assert len(autres[1].get("/api/etat").json()["choix"]) == 1   # ses propres duels seulement
     for a in autres: a.__exit__(None, None, None)
 
@@ -283,48 +283,121 @@ def test_defi_par_lien(client):
         assert ami.get("/api/etat?defi=inconnu1").json()["defis"] == {}
 
 
-def test_edition_et_etal(client):
-    """Édition de 10 exemplaires, réédition, étal de places, rangement et retouche (docs/conception.md,
-    « Édition et étal ») : prix, auteur et places décidés par le serveur."""
+def test_mise_a_trois_paliers(client):
+    """La mise (docs/economie.md, « La mise ») : juste +1/+2/+3, dupé 0/−2/−6, au faussaire 1/2/6 ;
+    une mise dont on ne pourrait pas payer la perte est refusée."""
     import app.main as m
+    client.get("/api/moi")
+    _authentifier(client, "sapajou")                       # +1, « je crois » par défaut
+    fid = client.post("/api/pieges", json={"mot": "sapajou", "texte": "Ragoût de fèves."}).json()["id"]
+    depart = client.get("/api/moi").json()["solde"]
+    attendu = 0
+    for mise, erreur, gain, rendu in ((1, True, 0, 1), (2, True, -2, 2), (3, True, -6, 6), (3, False, 3, 0)):
+        with TestClient(m.app) as autre:
+            autre.get("/api/moi")
+            r = _jouer(autre, "sapajou", fid, erreur, mise).json()
+            assert (r["gain"], r["mise"]) == (gain, mise)
+            assert autre.get("/api/moi").json()["solde"] == m.ECUS_DEPART + gain
+        attendu += rendu
+    assert client.get("/api/moi").json()["solde"] == depart + attendu
+    assert m.db.execute("SELECT rendu FROM stats WHERE faux = ?", (fid,)).fetchone()[0] == 9
+    # 5 écus : « main au feu » (−6) refusé, « sûr » (−2) accepté.
+    m.ECUS_DEPART = 5
+    with TestClient(m.app) as pauvre:
+        pauvre.get("/api/moi")
+        assert _jouer(pauvre, "cacochyme", _faux_de(pauvre, "cacochyme")[0], True, 3).status_code == 402
+        assert _jouer(pauvre, "cacochyme", _faux_de(pauvre, "cacochyme")[0], True, 2).json()["gain"] == -2
+    assert client.post("/api/choix", json={"mot": "sapajou", "k": 0, "mise": 4}).status_code == 422
+
+
+def test_vitrine(client):
+    """Vitrine (docs/economie.md, « La vitrine ») : places au prix croissant, ranger, remettre (5),
+    retoucher (5), baron (8 pour 10 duels, trois au plus) ; plus de réédition."""
+    import app.main as m
+    assert [m.prix_place(n) for n in range(6, 16)] == [20, 30, 45, 70, 100, 150, 230, 340, 515, 770]
     m.ECUS_DEPART, m.ETAL = 500, 1
     client.get("/api/moi")
-    _authentifier(client, "sapajou"); _authentifier(client, "cacochyme")
-    assert client.post("/api/pieges", json={"mot": "sapajou", "texte": "Ragoût de fèves."}).status_code == 200
-    fid = next(p["id"] for p in client.get("/api/etat").json()["pieges"] if p.get("texte") == "Ragoût de fèves.")
-    # Étal d'une place, plein : pas de faux neuf ; une place de plus (20 écus), et il passe.
+    for mot in ("sapajou", "cacochyme", "tergiverser", "ostrogoth"):
+        _authentifier(client, mot)
+    fid = client.post("/api/pieges", json={"mot": "sapajou", "texte": "Ragoût de fèves."}).json()["id"]
+    # Vitrine d'une place, pleine : pas de faux neuf ; la 2e place (prix_place(2)), et il passe.
     assert client.post("/api/pieges", json={"mot": "cacochyme", "texte": "Plat mijoté."}).status_code == 423
     solde = client.get("/api/moi").json()["solde"]
-    assert client.post("/api/actes", json={"sorte": "place"}).status_code == 200
-    assert client.get("/api/moi").json()["solde"] == solde - 20
+    assert client.post("/api/actes", json={"sorte": "place"}).json()["prix"] == m.prix_place(2)
+    assert client.get("/api/moi").json()["solde"] == solde - m.prix_place(2)
     assert client.post("/api/pieges", json={"mot": "cacochyme", "texte": "Plat mijoté."}).status_code == 200
-    # Ranger libère une place ; remettre en vente en demande une.
+    # Ranger libère une place (gratuit) ; remettre en vente en demande une et coûte 5.
     assert client.post("/api/actes", json={"sorte": "retrait", "faux": fid}).status_code == 200
     assert client.post("/api/actes", json={"sorte": "retrait", "faux": fid}).status_code == 422
     assert m._places(m.db.execute("SELECT auteur FROM faux WHERE id = ?", (fid,)).fetchone()[0]) == (1, 2)
+    solde = client.get("/api/moi").json()["solde"]
     assert client.post("/api/actes", json={"sorte": "remise", "faux": fid}).status_code == 200
+    assert client.get("/api/moi").json()["solde"] == solde - 5
     # Retouche : payée, appliquée au faux, refusée si c'est la vraie réponse.
     assert client.post("/api/actes", json={"sorte": "retouche", "faux": fid, "texte": "Ragoût de lentilles."}).status_code == 200
     assert any(p.get("texte") == "Ragoût de lentilles." for p in client.get("/api/etat").json()["pieges"])
     vraie = m.QUESTIONS["sapajou"]["vraie"]
     assert client.post("/api/actes", json={"sorte": "retouche", "faux": fid, "texte": vraie}).status_code == 422
-    # Pas de réédition avant épuisement ; 10 duels l'épuisent (vendus ou saisis).
     assert client.post("/api/actes", json={"sorte": "reedition", "faux": fid}).status_code == 422
-    for i in range(10):
+    # Baron : un par faux, compté sur les duels du faux, rendu au bout de 10.
+    with TestClient(m.app) as autre:
+        autre.get("/api/moi")
+        _jouer(autre, "sapajou", fid, True)
+    solde = client.get("/api/moi").json()["solde"]
+    assert client.post("/api/actes", json={"sorte": "baron", "faux": fid}).status_code == 200
+    assert client.get("/api/moi").json()["solde"] == solde - 8
+    assert client.post("/api/actes", json={"sorte": "baron", "faux": fid}).status_code == 422
+    assert next(a for a in client.get("/api/etat").json()["actes"] if a["sorte"] == "baron")["vu0"] == 1
+    for _ in range(10):
         with TestClient(m.app) as autre:
             autre.get("/api/moi")
-            assert _jouer(autre, "sapajou", fid, i < 3).status_code == 200
-    assert m._situation(fid)["epuise"]
-    solde = client.get("/api/moi").json()["solde"]
-    assert client.post("/api/actes", json={"sorte": "reedition", "faux": fid}).status_code == 200
-    assert client.get("/api/moi").json()["solde"] == solde - 25
-    s = m._situation(fid)
-    assert s["en_vente"] and not s["epuise"]
-    assert next(a for a in client.get("/api/etat").json()["actes"] if a["sorte"] == "reedition")["base"] == [3, 7]
+            assert _jouer(autre, "sapajou", fid, False).status_code == 200
+    assert m._situation(fid)["baron"] == 0
+    assert client.post("/api/actes", json={"sorte": "baron", "faux": fid}).status_code == 200
+    # Trois barons à la fois au plus.
+    autres = [fid, m.db.execute("SELECT id FROM faux WHERE mot = 'cacochyme'").fetchone()[0]]
+    for _ in range(2):
+        client.post("/api/actes", json={"sorte": "place"})
+    for mot in ("tergiverser", "ostrogoth"):
+        autres.append(client.post("/api/pieges", json={"mot": mot, "texte": "Plat mijoté."}).json()["id"])
+    assert client.post("/api/actes", json={"sorte": "baron", "faux": autres[1]}).status_code == 200
+    assert client.post("/api/actes", json={"sorte": "baron", "faux": autres[2]}).status_code == 200
+    assert client.post("/api/actes", json={"sorte": "baron", "faux": autres[3]}).status_code == 423
     # Le faux d'un autre ne se touche pas.
     with TestClient(m.app) as autre:
         autre.get("/api/moi")
         assert autre.post("/api/actes", json={"sorte": "retrait", "faux": fid}).status_code == 403
+
+
+def test_migration_vers_la_vitrine(tmp_path, monkeypatch):
+    """Base d'avant le 08/12/2026 : un faux épuisé (10 duels) est rangé, les places manquantes sont
+    données pour garder en vente ce qui l'était ; le rendu des faux reprend les dupes (1 chacune)."""
+    import sqlite3
+    monkeypatch.setenv("BONIMENTEUR_DATA_DIR", str(tmp_path))
+    c = sqlite3.connect(tmp_path / "bonimenteur.db")
+    c.executescript("""
+        CREATE TABLE faux (id TEXT PRIMARY KEY, mot TEXT NOT NULL, texte TEXT NOT NULL, auteur TEXT NOT NULL,
+            cree INTEGER NOT NULL, prix INTEGER NOT NULL, categorie TEXT, UNIQUE (mot, auteur));
+        CREATE TABLE choix (id TEXT PRIMARY KEY, mot TEXT NOT NULL, montres TEXT NOT NULL, ordre TEXT NOT NULL,
+            erreur INTEGER NOT NULL, gain INTEGER NOT NULL, joueur TEXT NOT NULL, t INTEGER NOT NULL);
+        CREATE TABLE actes (id INTEGER PRIMARY KEY AUTOINCREMENT, joueur TEXT NOT NULL, sorte TEXT NOT NULL,
+            faux TEXT, prix INTEGER NOT NULL, texte TEXT, categorie TEXT, base_pris INTEGER, base_dem INTEGER, t INTEGER NOT NULL);
+        CREATE TABLE stats (faux TEXT PRIMARY KEY, vu INTEGER NOT NULL DEFAULT 0, pris INTEGER NOT NULL DEFAULT 0,
+            demasque INTEGER NOT NULL DEFAULT 0);
+    """)
+    for i in range(8):
+        c.execute("INSERT INTO faux VALUES (?, ?, 'x', 'a', 0, 10, NULL)", (f"f{i}", f"m{i}"))
+    c.execute("INSERT INTO stats VALUES ('f0', 10, 4, 6)")
+    c.execute("INSERT INTO stats VALUES ('f1', 3, 2, 1)")
+    c.commit(); c.close()
+    import app.main as m
+    importlib.reload(m)
+    assert m._situation("f0")["range"] and m._situation("f1")["en_vente"]
+    assert m._places("a") == (7, 7)
+    assert m.db.execute("SELECT rendu FROM stats WHERE faux = 'f1'").fetchone()[0] == 2
+    assert m._solde("a") == m.ECUS_DEPART + 6 - 80
+    importlib.reload(m)                                   # une seule fois
+    assert m._places("a") == (7, 7)
 
 
 def test_la_vraie_ne_se_trahit_pas_par_sa_longueur():

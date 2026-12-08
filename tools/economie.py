@@ -1,7 +1,8 @@
 """Économie de la mise et de la vitrine : modèle chiffré (docs/economie.md).
 
-Piste, rien n'est branché dans le jeu. Hypothèses en tête, à remplacer par les
-mesures réelles (taux de dupes par faux, joueurs actifs) quand elles existent.
+Branché dans le jeu le 08/12/2026 (app/main.py : MISES, prix_place). Hypothèses en
+tête, à remplacer par les mesures réelles (taux de dupes par faux, joueurs actifs) :
+la base garde la mise de chaque duel (choix.mise) et le rendu de chaque faux (stats.rendu).
 
     python tools/economie.py
 """

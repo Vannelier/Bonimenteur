@@ -1,8 +1,10 @@
-# Économie : la mise et la vitrine (piste)
+# Économie : la mise et la vitrine
 
-Piste du 08/12/2026, rien n'est branché dans le jeu. Chiffres :
-`python tools/economie.py` (modèle et hypothèses en tête du fichier). Les taux
-de dupes et le nombre de joueurs sont supposés : à remplacer par les mesures.
+Validée par l'auteur le 08/12/2026, branchée le même jour (serveur :
+`MISES`, `prix_place`, `PRIX_ACTES`, `BARON_DUELS` ; page : mêmes noms,
+`PRIX_REMISE`, `PRIX_BARON`). Chiffres : `python tools/economie.py` (modèle et
+hypothèses en tête du fichier). Les taux de dupes et le nombre de joueurs sont
+supposés : à remplacer par les mesures (`choix.mise`, `stats.rendu`).
 
 Demandes de l'auteur : un jeu calme et réfléchi (pas de chrono, pas de vies),
 une mise qui apporte au jeu, une vitrine de faux qui devient le cœur de
@@ -84,7 +86,9 @@ faux faible rapporte.
 | Baron | 8, pour 10 duels | voir ci-dessous |
 
 Les exemplaires et les rééditions disparaissent : la place devient la
-ressource rare. Une jauge de dupes sur chaque faux dit s'il est grillé.
+ressource rare. Une jauge de dupes sur chaque faux (dupes sur duels) dit s'il
+est grillé. Bascule des anciennes données : `docs/conception.md`, « Édition et
+étal (remplacé) ».
 
 ### Le baron
 

@@ -16,7 +16,7 @@ branchée sur l'API. Sur claude.ai, `serveur.js` ne fait rien.
 | `app/pseudos.py` | Filtre des pseudos, copie exacte de Vocabulium (`tests/test_copies.py`) : ne pas l'éditer ici. Appliqué aussi aux textes des faux. |
 | `app/main.py` | Serveur : page, API (`/api/moi`, `/api/etat` (avec les classements de la semaine, experts `_experts` et faussaires `_piegeurs`, et la jauge des joueurs, `_communaute`), `/api/pieges`, `/api/donne` (duel distribué, ordre gardé dans `donnes`), `/api/choix` (jugé ici), `/api/contestations`, `/api/signalements`, `/api/pseudo`, `/api/actes` (gestes du faussaire sur son étal, `_situation`, `_places`), `/api/defis` (défi par lien ; `/api/etat?defi=CODE` ne renvoie que ce défi)), SQLite. Identité par cookie HttpOnly posé par le serveur ; auteur d'un faux, gain d'un duel, prix et solde décidés ici. |
 | `prototype/serveur.js` | Interface `window.claude` (collection, doc, user) branchée sur l'API, relue toutes les 20 s et après chaque écriture ; passe à la page les compteurs par faux du serveur (`window.__statsServeur`). |
-| `prototype/index.html` | Le jeu : accueil (canevas des trois autres jeux, les deux podiums de la semaine côte à côte, experts et faussaires, trois places chacun, `majAccueil`, `PODIUM`), classements complets en deux onglets (`ecranClassement`), duels, atelier (Contrefaire : les lots authentifiés seulement, tamponnés « Authentifié » ; Sur le marché : étal, éditions, ranger, rééditer, retoucher, `acte` ; tout bouton d'achat hors de portée est grisé, `.bouton:disabled`), arbitre, bilan. Réglages en tête du script (`TOTAL`, `PRIX_PIEGE`, `PRIX_DIRECT`, `ECUS_DEPART`, `PVQN_VUS`, `CONTEST_MIN`, `EXEMPLAIRES`, `ETAL`, `ETAL_MAX`, `PRIX_REEDITION`, `PRIX_RETOUCHE`, `PRIX_PLACE`, `FAMILLES` et leurs seuils). |
+| `prototype/index.html` | Le jeu : accueil (canevas des trois autres jeux, les deux podiums de la semaine côte à côte, experts et faussaires, trois places chacun, `majAccueil`, `PODIUM`), classements complets en deux onglets (`ecranClassement`), duels, atelier (Contrefaire : les lots authentifiés seulement, tamponnés « Authentifié » ; Sur le marché : vitrine, ranger, remettre, retoucher, baron, jauge de dupes, `acte` ; mise du duel en trois paliers, `pointer`, `MISES` ; tout bouton d'achat hors de portée est grisé, `.bouton:disabled`), arbitre, bilan. Réglages en tête du script (`TOTAL`, `PRIX_PIEGE`, `PRIX_DIRECT`, `ECUS_DEPART`, `PVQN_VUS`, `CONTEST_MIN`, `MISES`, `ETAL`, `ETAL_MAX`, `prixPlace`, `PRIX_RETOUCHE`, `PRIX_REMISE`, `PRIX_BARON`, `BARON_DUELS`, `BARONS_MAX`, `FAMILLES` et leurs seuils). |
 | `prototype/proches/` | Données de l'arbitre du sens, générées par `tools/proches.py` : `index.json` (mots vides) et 32 paquets `p<k>.json`, chargés par la page à la demande (`listeProches`). Ne pas éditer. |
 | `prototype/communes.txt` | Communes de France (geo.api.gouv.fr, 34 969). |
 | `prototype/photos/` | Images des questions photo (Wikimedia Commons, crédits dans les questions). |
@@ -26,15 +26,15 @@ branchée sur l'API. Sur claude.ai, `serveur.js` ne fait rien.
 | `tools/artifact.py` | Construit le dossier de l'artifact claude.ai : page sans `serveur.js`, `donnees.json` (questions et faux de Mr Halifax, lus par la page à la place de la base, `PRET_DONNEES`), paquets de l'arbitre. Photos, icônes et communes publiées à part, quand elles changent. |
 | `tools/proches.py` | Calcule `prototype/proches/` depuis les vecteurs de Vocabulium. |
 | `tools/icones.py` | Favicon et icônes d'application (sceau de cire et plume dorée), sur fond transparent : `prototype/favicon.svg`, `favicon.ico` (frames BMP dont le masque AND porte la même transparence que l'alpha, sans quoi un carré noir entourait le sceau), `img/`. |
-| `tools/economie.py` | Modèle chiffré de la mise à trois paliers et de la vitrine (piste, `docs/economie.md`). |
+| `tools/economie.py` | Modèle chiffré de la mise à trois paliers et de la vitrine (`docs/economie.md`). |
 | `tools/categories.py` | Relève dans le Wiktionnaire la catégorie grammaticale des définitions (`categorie`), à relire. |
-| `docs/` | `artefacts.md` (thèmes de questions et types d'artefacts : à lire avant d'ajouter l'un ou l'autre), `audit.md` (audit du 23/11/2026, points ouverts), `conception.md` (règles, économie, chemin), `economie.md` (piste : mise et vitrine), `questions.md` (charte, familles), `arbitre.md`, `direction-artistique.md`. |
+| `docs/` | `artefacts.md` (thèmes de questions et types d'artefacts : à lire avant d'ajouter l'un ou l'autre), `audit.md` (audit du 23/11/2026, points ouverts), `conception.md` (règles, économie, chemin), `economie.md` (mise et vitrine), `questions.md` (charte, familles), `arbitre.md`, `direction-artistique.md`. |
 
 ## Commandes
 
 ```
 pip install -r requirements-dev.txt
-python -m pytest -q                                    # 24 tests, ~6 s
+python -m pytest -q                                    # 26 tests, ~6 s
 uvicorn app.main:app --reload                          # http://127.0.0.1:8000
 VOCABULIUM_DIR=../Vocabulium python tools/proches.py   # après un ajout de question
 ```
@@ -56,12 +56,14 @@ CI : `.github/workflows/tests.yml` lance `pytest -q` sur chaque PR.
   dire en quoi. Une question tentée ne lui est plus posée.
 - Un faux par joueur et par question ; une question où le joueur a un faux ne
   lui est pas posée.
-- Sur le site, le serveur distribue et juge le duel (`/api/donne`, `/api/choix` avec `k`) ;
+- Sur le site, le serveur distribue et juge le duel (`/api/donne`, `/api/choix` avec `k` et `mise`) ;
   la page ne reçoit ni la vraie ni le texte des faux d'autrui d'une question non jouée
   (`_questions_vues_par`, `_faux_vus_par`). Sur l'artifact claude.ai, sans serveur, la page
   juge encore elle-même (`docs/audit.md`, « Le duel côté serveur »).
-- Étal (`docs/conception.md`, « Édition et étal ») : un faux neuf, une remise en vente ou une
-  réédition exigent une place libre ; le serveur refuse sinon (423). Actes en ajout seul.
+- Vitrine (`docs/economie.md`) : un faux neuf ou une remise en vente exigent une place libre ;
+  le serveur refuse sinon (423), comme un quatrième baron. Actes en ajout seul.
+- Mise (`MISES`) : gain, perte et part du faussaire décidés par le serveur ; une mise dont
+  le joueur ne pourrait pas payer la perte est refusée (402).
 - On ne contrefait que les pièces authentifiées (lot où le joueur a trouvé la vraie) ;
   le serveur refuse les autres (403).
 - Serveur : tout accès à SQLite sous `_verrou` ; limites de débit par IP

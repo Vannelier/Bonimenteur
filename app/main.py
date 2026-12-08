@@ -48,10 +48,21 @@ RATION = 15
 RATION_ACTIVE = True
 PARIS = ZoneInfo("Europe/Paris")
 PRIX = {10, 15}            # atelier, direct (PRIX_PIEGE, PRIX_DIRECT)
-# Édition et étal (décision de l'auteur, 25/11/2026 ; mêmes constantes dans la page ; docs/conception.md,
-# « Édition et étal ») : 10 exemplaires par édition, 10 places d'étal agrandies jusqu'à 20.
-EXEMPLAIRES, ETAL, ETAL_MAX = 10, 10, 20
-PRIX_ACTES = {"place": 20, "reedition": 25, "retouche": 5, "retrait": 0, "remise": 0}
+# La mise (décidée le 08/12/2026, docs/economie.md, « La mise ») : palier -> (juste, dupé, au faussaire).
+# « Sûr » paie mieux que « je crois » au-delà de 2 chances sur 3, « main au feu » au-delà de 4 sur 5.
+MISES = {1: (1, 0, 1), 2: (2, -2, 2), 3: (3, -6, 6)}
+# La vitrine (docs/economie.md, « La vitrine ») : 5 places au départ, 15 au plus ; la n-ième coûte
+# 20 × 1,5^(n−6), arrondi à 5 (20, 30, 45, 70, 100…). Plus d'exemplaires ni de rééditions.
+ETAL, ETAL_MAX = 5, 15
+PRIX_ACTES = {"place": None, "retouche": 5, "retrait": 0, "remise": 5, "baron": 8}
+# Le baron (docs/economie.md) : 8 jetons, le faux passe avant Mr Halifax et les faux sans baron de
+# sa question pour ses 10 prochains duels ; un par faux, trois à la fois au plus.
+BARON_DUELS, BARONS_MAX = 10, 3
+
+
+def prix_place(n: int) -> int:
+    """Prix de la n-ième place de la vitrine (tools/economie.py, prix_place)."""
+    return int(20 * 1.5 ** (n - 6) / 5 + 0.5) * 5
 CONTEST_MIN = 2            # contestations qui retirent un faux du marché (CONTEST_MIN de la page)
 PSEUDO_MIN, PSEUDO_MAX = 2, 16   # PSEUDO_MAX de la page : la signature tient sur une ligne de pièce
 TEXTE_MAX = 200            # au-dessus des maximums par famille de la page (40 à 120)
@@ -117,25 +128,65 @@ def _base():
             vrai INTEGER NOT NULL, t INTEGER NOT NULL, PRIMARY KEY (joueur, mot));
         CREATE TABLE IF NOT EXISTS stats (faux TEXT PRIMARY KEY, vu INTEGER NOT NULL DEFAULT 0,
             pris INTEGER NOT NULL DEFAULT 0, demasque INTEGER NOT NULL DEFAULT 0);
+        CREATE TABLE IF NOT EXISTS migrations (nom TEXT PRIMARY KEY, t INTEGER NOT NULL);
     """)
+    # La mise (08/12/2026) : palier du duel, et ce que chaque faux a rapporté à son auteur (1, 2 ou 6
+    # par dupe selon la mise) ; avant, toujours 1. Le vu du faux au moment d'engager un baron.
+    for table, col, defaut in (("choix", "mise", "1"), ("stats", "rendu", "0"), ("actes", "base_vu", "NULL")):
+        if col not in {r[1] for r in c.execute(f"PRAGMA table_info({table})")}:
+            c.execute(f"ALTER TABLE {table} ADD COLUMN {col} INTEGER" + (f" NOT NULL DEFAULT {defaut}" if defaut != "NULL" else ""))
+            if (table, col) == ("stats", "rendu"):
+                c.execute("UPDATE stats SET rendu = pris")
     # Catégorie grammaticale du faux (définitions), ajoutée le 23/11/2026.
     if "categorie" not in {r[1] for r in c.execute("PRAGMA table_info(faux)")}:
         c.execute("ALTER TABLE faux ADD COLUMN categorie TEXT")
     # Compteurs par faux (ajoutés le 23/11/2026) : reconstruits une fois depuis les duels existants.
     if not c.execute("SELECT 1 FROM stats LIMIT 1").fetchone():
-        for r in c.execute("SELECT montres, ordre, erreur FROM choix").fetchall():
-            _compter(c, json.loads(r["montres"]), json.loads(r["ordre"]), bool(r["erreur"]))
+        for r in c.execute("SELECT montres, ordre, erreur, mise FROM choix").fetchall():
+            _compter(c, json.loads(r["montres"]), json.loads(r["ordre"]), bool(r["erreur"]), r["mise"])
         c.commit()
+    _migrer_vitrine(c)
     return c
 
 
-def _compter(c, montres, ordre, erreur):
+def _migrer_vitrine(c):
+    """Passage des éditions à la vitrine (08/12/2026), une fois : un faux épuisé sous l'ancienne
+    règle (10 exemplaires vendus ou saisis depuis sa dernière réédition) est rangé ; puis chaque
+    joueur reçoit, sans frais, les places qu'il faut pour garder en vente ce qui l'était."""
+    if c.execute("SELECT 1 FROM migrations WHERE nom = 'vitrine'").fetchone():
+        return
+    t = int(time.time() * 1000)
+    ranges = {}
+    for f in c.execute("SELECT f.id, f.auteur, COALESCE(s.pris, 0) AS pris, COALESCE(s.demasque, 0) AS dem "
+                       "FROM faux f LEFT JOIN stats s ON s.faux = f.id").fetchall():
+        base, range_ = (0, 0), False
+        for a in c.execute("SELECT sorte, base_pris, base_dem FROM actes WHERE faux = ? ORDER BY id", (f["id"],)):
+            if a["sorte"] == "reedition":
+                base, range_ = (a["base_pris"] or 0, a["base_dem"] or 0), False
+            elif a["sorte"] in ("retrait", "remise"):
+                range_ = a["sorte"] == "retrait"
+        if not range_ and (f["pris"] - base[0]) + (f["dem"] - base[1]) >= 10:
+            c.execute("INSERT INTO actes (joueur, sorte, faux, prix, t) VALUES (?, 'retrait', ?, 0, ?)", (f["auteur"], f["id"], t))
+            range_ = True
+        ranges.setdefault(f["auteur"], []).append(range_)
+    for auteur, rs in ranges.items():
+        achetees = c.execute("SELECT COUNT(*) FROM actes WHERE joueur = ? AND sorte = 'place'", (auteur,)).fetchone()[0]
+        manque = min(rs.count(False), ETAL_MAX) - ETAL - achetees
+        for _ in range(max(manque, 0)):
+            c.execute("INSERT INTO actes (joueur, sorte, prix, t) VALUES (?, 'place', 0, ?)", (auteur, t))
+    c.execute("INSERT INTO migrations VALUES ('vitrine', ?)", (t,))
+    c.commit()
+
+
+def _compter(c, montres, ordre, erreur, mise=1):
     """Un duel joué : chaque faux montré est vu ; démasqué s'il est dans « ordre », sinon pris
-    si le joueur s'est trompé (même règle que index() dans la page)."""
+    si le joueur s'est trompé (même règle que index() dans la page), et il rapporte à son
+    auteur selon la mise du joueur (MISES)."""
     for f in montres:
         dem, pris = int(f in ordre), int(erreur and f not in ordre)
-        c.execute("INSERT INTO stats (faux, vu, pris, demasque) VALUES (?, 1, ?, ?) ON CONFLICT (faux) DO UPDATE "
-                  "SET vu = vu + 1, pris = pris + excluded.pris, demasque = demasque + excluded.demasque", (f, pris, dem))
+        c.execute("INSERT INTO stats (faux, vu, pris, demasque, rendu) VALUES (?, 1, ?, ?, ?) ON CONFLICT (faux) DO UPDATE "
+                  "SET vu = vu + 1, pris = pris + excluded.pris, demasque = demasque + excluded.demasque, "
+                  "rendu = rendu + excluded.rendu", (f, pris, dem, pris * MISES.get(mise, MISES[1])[2]))
 
 
 db = _base()
@@ -231,31 +282,28 @@ def _classement(j: str) -> dict:
 
 def _solde(joueur: str) -> int:
     gagnes = db.execute("SELECT COALESCE(SUM(gain), 0) FROM choix WHERE joueur = ?", (joueur,)).fetchone()[0]
-    prix, victimes = db.execute("SELECT COALESCE(SUM(f.prix), 0), COALESCE(SUM(s.pris), 0) FROM faux f "
+    prix, victimes = db.execute("SELECT COALESCE(SUM(f.prix), 0), COALESCE(SUM(s.rendu), 0) FROM faux f "
                                 "LEFT JOIN stats s ON s.faux = f.id WHERE f.auteur = ?", (joueur,)).fetchone()
     actes = db.execute("SELECT COALESCE(SUM(prix), 0) FROM actes WHERE joueur = ?", (joueur,)).fetchone()[0]
     return ECUS_DEPART + gagnes + victimes - prix - actes
 
 
 def _situation(fid: str) -> dict:
-    """Où en est un faux de joueur (même règle que index() dans la page) : édition en cours,
-    exemplaires restants, rangé par son auteur, retiré par contestation."""
-    s = db.execute("SELECT pris, demasque FROM stats WHERE faux = ?", (fid,)).fetchone()
-    pris, dem = (s["pris"], s["demasque"]) if s else (0, 0)
-    base, range_ = (0, 0), False
-    for a in db.execute("SELECT sorte, base_pris, base_dem FROM actes WHERE faux = ? ORDER BY id", (fid,)):
-        if a["sorte"] == "reedition":
-            base, range_ = (a["base_pris"], a["base_dem"]), False
-        elif a["sorte"] in ("retrait", "remise"):
+    """Où en est un faux de joueur (même règle que index() dans la page) : rangé par son auteur,
+    retiré par contestation, baron en cours (duels qui lui restent)."""
+    s = db.execute("SELECT vu FROM stats WHERE faux = ?", (fid,)).fetchone()
+    vu, range_, baron = (s["vu"] if s else 0), False, 0
+    for a in db.execute("SELECT sorte, base_vu FROM actes WHERE faux = ? AND sorte IN ('retrait', 'remise', 'baron') ORDER BY id", (fid,)):
+        if a["sorte"] == "baron":
+            baron = max(BARON_DUELS - (vu - (a["base_vu"] or 0)), 0)
+        else:
             range_ = a["sorte"] == "retrait"
-    epuise = (pris - base[0]) + (dem - base[1]) >= EXEMPLAIRES
     conteste = db.execute("SELECT COUNT(*) FROM contestations WHERE piege = ?", (fid,)).fetchone()[0] >= CONTEST_MIN
-    return {"pris": pris, "dem": dem, "epuise": epuise, "range": range_, "conteste": conteste,
-            "en_vente": not (epuise or range_ or conteste)}
+    return {"vu": vu, "range": range_, "conteste": conteste, "baron": baron, "en_vente": not (range_ or conteste)}
 
 
 def _places(joueur: str) -> tuple[int, int]:
-    """(faux en vente, places de l'étal) du joueur."""
+    """(faux en vente, places de la vitrine) du joueur."""
     ids = [r[0] for r in db.execute("SELECT id FROM faux WHERE auteur = ?", (joueur,))]
     places = ETAL + db.execute("SELECT COUNT(*) FROM actes WHERE joueur = ? AND sorte = 'place'", (joueur,)).fetchone()[0]
     return sum(_situation(f)["en_vente"] for f in ids), places
@@ -299,7 +347,7 @@ def _etat(j: str, defi: str = ""):
                         "WHERE f.auteur = ? AND instr(choix.montres, '\"' || f.id || '\"') > 0)", (j, j)).fetchall()
     choix = [{**dict(r), "montres": json.loads(r["montres"]), "ordre": json.loads(r["ordre"]),
               "erreur": bool(r["erreur"])} for r in lignes]
-    stats = {r["faux"]: [r["vu"], r["pris"], r["demasque"]] for r in db.execute("SELECT * FROM stats")}
+    stats = {r["faux"]: [r["vu"], r["pris"], r["demasque"], r["rendu"]] for r in db.execute("SELECT * FROM stats")}
     joues = {r[0] for r in db.execute("SELECT mot FROM choix WHERE joueur = ?", (j,))}
     return {
         "stats": stats,
@@ -307,10 +355,10 @@ def _etat(j: str, defi: str = ""):
         "pieges": _faux_vus_par(j, joues),
         "choix": choix,
         "contestations": [dict(r) for r in db.execute("SELECT piege, joueur, mot, t FROM contestations")],
-        # Actes des faussaires (éditions, rangements, places) : la page en tire l'état de chaque faux.
+        # Actes des faussaires (rangements, places, barons) : la page en tire l'état de chaque faux.
         # Les textes des retouches sont déjà dans les faux.
         "actes": [{"joueur": r["joueur"], "sorte": r["sorte"], "faux": r["faux"], "prix": r["prix"], "t": r["t"],
-                   **({"base": [r["base_pris"], r["base_dem"]]} if r["sorte"] == "reedition" else {})}
+                   **({"vu0": r["base_vu"] or 0} if r["sorte"] == "baron" else {})}
                   for r in db.execute("SELECT * FROM actes WHERE sorte != 'retouche' OR joueur = ? ORDER BY id", (j,))],
         "joueurs": {r["id"]: r["pseudo"] for r in db.execute("SELECT id, pseudo FROM joueurs")},
         # Accueil : podium des faussaires de la semaine et jauge des joueurs (le classement ne
@@ -413,16 +461,16 @@ class Acte(BaseModel):
 
 @app.post("/api/actes")
 def agir(a: Acte, request: Request):
-    """Gestes du faussaire sur son étal : une place de plus, ranger un faux, le remettre en
-    vente, le rééditer une fois épuisé, le retoucher. Prix fixés ici (PRIX_ACTES), auteur
+    """Gestes du faussaire sur sa vitrine : une place de plus, ranger un faux, le remettre en
+    vente, le retoucher, engager un baron. Prix fixés ici (PRIX_ACTES, prix_place), auteur
     vérifié, place libre exigée pour ce qui remet un faux en vente."""
     j = _joueur(request)
     _limiter(request, "ecriture")
     if a.sorte not in PRIX_ACTES:
         raise HTTPException(422, "acte inconnu")
-    prix = PRIX_ACTES[a.sorte]
     with _verrou:
         en_vente, places = _places(j)
+        prix = PRIX_ACTES[a.sorte] if a.sorte != "place" else prix_place(places + 1)
         if a.sorte == "place":
             if places >= ETAL_MAX:
                 raise HTTPException(423, "étal au plus grand")
@@ -436,12 +484,16 @@ def agir(a: Acte, request: Request):
             sit = _situation(f["id"])
             if sit["conteste"]:
                 raise HTTPException(423, "retiré du marché")
-            ok = {"retrait": sit["en_vente"], "remise": sit["range"] and not sit["epuise"],
-                  "reedition": sit["epuise"], "retouche": True}[a.sorte]
+            ok = {"retrait": sit["en_vente"], "remise": sit["range"], "retouche": True,
+                  "baron": sit["en_vente"] and not sit["baron"]}[a.sorte]
             if not ok:
                 raise HTTPException(422, "état du faux")
-            if a.sorte in ("remise", "reedition") and en_vente >= places:
+            if a.sorte == "remise" and en_vente >= places:
                 raise HTTPException(423, "étal plein")
+            if a.sorte == "baron":
+                mes = [r[0] for r in db.execute("SELECT id FROM faux WHERE auteur = ?", (j,))]
+                if sum(_situation(x)["baron"] > 0 for x in mes) >= BARONS_MAX:
+                    raise HTTPException(423, "trois barons déjà")
             if a.sorte == "retouche":
                 texte = (a.texte or "").strip()
                 if len(texte) < 3 or _plat(texte) == _plat(QUESTIONS[f["mot"]]["vraie"]):
@@ -454,12 +506,11 @@ def agir(a: Acte, request: Request):
             raise HTTPException(402, "pas assez d'écus")
         if a.sorte == "retouche":
             db.execute("UPDATE faux SET texte = ?, categorie = COALESCE(?, categorie) WHERE id = ?", (texte, a.categorie, a.faux))
-        base = (sit["pris"], sit["dem"]) if a.sorte == "reedition" else (None, None)
-        db.execute("INSERT INTO actes (joueur, sorte, faux, prix, texte, categorie, base_pris, base_dem, t) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
+        db.execute("INSERT INTO actes (joueur, sorte, faux, prix, texte, categorie, base_vu, t) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
                    (j, a.sorte, a.faux if a.sorte != "place" else None, prix, texte if a.sorte == "retouche" else None,
-                    a.categorie if a.sorte == "retouche" else None, base[0], base[1], _ms()))
+                    a.categorie if a.sorte == "retouche" else None, sit["vu"] if a.sorte == "baron" else None, _ms()))
         db.commit()
-    return {}
+    return {"prix": prix}
 
 
 class Donne(BaseModel):
@@ -499,12 +550,14 @@ def donner(d: Donne, request: Request):
 class Choix(BaseModel):
     mot: str
     k: int = Field(ge=0, le=1)       # la pièce certifiée, dans l'ordre de la donne
+    mise: int = Field(1, ge=1, le=3)  # palier de la mise (MISES)
 
 
 @app.post("/api/choix")
 def choisir(c: Choix, request: Request):
-    """Un duel joué, jugé ici d'après la donne : la pièce certifiée est-elle la vraie ? 1 écu si
-    oui. Renvoie le verdict et la vraie réponse, que la page n'avait pas."""
+    """Un duel joué, jugé ici d'après la donne : la pièce certifiée est-elle la vraie ? Gain ou
+    perte selon la mise (MISES) ; une mise dont on ne pourrait pas payer la perte est refusée.
+    Renvoie le verdict et la vraie réponse, que la page n'avait pas."""
     j = _joueur(request)
     _limiter(request, "ecriture")
     if c.mot not in QUESTIONS:
@@ -517,14 +570,17 @@ def choisir(c: Choix, request: Request):
             raise HTTPException(422, "pas de donne")
         if RATION_ACTIVE and _joues_aujourdhui(j) >= RATION:
             raise HTTPException(429, "ration du jour épuisée")
+        juste, perte, _ = MISES[c.mise]
+        if _solde(j) < -perte:
+            raise HTTPException(402, "pas assez d'écus pour cette mise")
         erreur = c.k != donne["vrai"]
-        montres, ordre, gain = [donne["piege"]], ([] if erreur else [donne["piege"]]), 0 if erreur else 1
-        db.execute("INSERT INTO choix VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+        montres, ordre, gain = [donne["piege"]], ([] if erreur else [donne["piege"]]), perte if erreur else juste
+        db.execute("INSERT INTO choix (id, mot, montres, ordre, erreur, gain, joueur, t, mise) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
                    (secrets.token_urlsafe(12), c.mot, json.dumps(montres), json.dumps(ordre),
-                    int(erreur), gain, j, _ms()))
-        _compter(db, montres, ordre, erreur)
+                    int(erreur), gain, j, _ms(), c.mise))
+        _compter(db, montres, ordre, erreur, c.mise)
         db.commit()
-    return {"gain": gain, "erreur": erreur, "vrai": donne["vrai"], "vraie": QUESTIONS[c.mot]["vraie"],
+    return {"gain": gain, "mise": c.mise, "erreur": erreur, "vrai": donne["vrai"], "vraie": QUESTIONS[c.mot]["vraie"],
             "source": QUESTIONS[c.mot].get("source")}
 
 
