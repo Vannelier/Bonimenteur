@@ -16,7 +16,7 @@ branchée sur l'API. Sur claude.ai, `serveur.js` ne fait rien.
 | `app/pseudos.py` | Filtre des pseudos, copie exacte de Vocabulium (`tests/test_copies.py`) : ne pas l'éditer ici. Appliqué aussi aux textes des faux. |
 | `app/main.py` | Serveur : page, API (`/api/moi`, `/api/etat` (avec les classements de la semaine, experts `_experts` et faussaires `_piegeurs`, et la jauge des joueurs, `_communaute`), `/api/pieges`, `/api/donne` (duel distribué, ordre gardé dans `donnes`), `/api/choix` (jugé ici), `/api/contestations`, `/api/signalements`, `/api/pseudo`, `/api/actes` (gestes du faussaire sur son étal, `_situation`, `_places`), `/api/defis` (défi par lien ; `/api/etat?defi=CODE` ne renvoie que ce défi)), SQLite. Identité par cookie HttpOnly posé par le serveur ; auteur d'un faux, gain d'un duel, prix et solde décidés ici. |
 | `prototype/serveur.js` | Interface `window.claude` (collection, doc, user) branchée sur l'API, relue toutes les 20 s et après chaque écriture ; passe à la page les compteurs par faux du serveur (`window.__statsServeur`). |
-| `prototype/index.html` | Le jeu : accueil (canevas des trois autres jeux, les deux podiums de la semaine côte à côte, experts et faussaires, trois places chacun, `majAccueil`, `PODIUM`), classements complets en deux onglets (`ecranClassement`), duels, atelier (Contrefaire : les lots authentifiés seulement, tamponnés « Authentifié » ; Sur le marché : vitrine, ranger, remettre, retoucher, baron, jauge de dupes, `acte` ; mise du duel en trois paliers, `pointer`, `MISES` ; tout bouton d'achat hors de portée est grisé, `.bouton:disabled`), arbitre, bilan. Réglages en tête du script (`TOTAL`, `PRIX_PIEGE`, `PRIX_DIRECT`, `ECUS_DEPART`, `PVQN_VUS`, `CONTEST_MIN`, `MISES`, `ETAL`, `ETAL_MAX`, `prixPlace`, `PRIX_RETOUCHE`, `PRIX_REMISE`, `PRIX_BARON`, `BARON_DUELS`, `BARONS_MAX`, `FAMILLES` et leurs seuils). |
+| `prototype/index.html` | Le jeu : accueil (canevas des trois autres jeux, les deux podiums de la semaine côte à côte, experts et faussaires, trois places chacun, `majAccueil`, `PODIUM`), classements complets en deux onglets (`ecranClassement`), donnes sur le carton (`afficherDuel`, `carteJeu`, `enFace`, `rueDu`, installation animée une fois, `cartonInstalle`), atelier (Contrefaire : les lots authentifiés seulement, tamponnés « Authentifié » ; Sur le marché : vitrine, ranger, remettre, retoucher, baron, jauge de dupes, `acte` ; mise du duel en trois paliers, jetons posés sur la carte, `pointer`, `MISES` ; tout bouton d'achat hors de portée est grisé, `.bouton:disabled`), arbitre, bilan (guetteur, rue de demain, `guetteur`). Réglages en tête du script (`TOTAL`, `PRIX_PIEGE`, `PRIX_DIRECT`, `ECUS_DEPART`, `PVQN_VUS`, `CONTEST_MIN`, `MISES`, `ETAL`, `ETAL_MAX`, `prixPlace`, `PRIX_RETOUCHE`, `PRIX_REMISE`, `PRIX_BARON`, `BARON_DUELS`, `BARONS_MAX`, `FAMILLES` et leurs seuils). |
 | `prototype/proches/` | Données de l'arbitre du sens, générées par `tools/proches.py` : `index.json` (mots vides) et 32 paquets `p<k>.json`, chargés par la page à la demande (`listeProches`). Ne pas éditer. |
 | `prototype/communes.txt` | Communes de France (geo.api.gouv.fr, 34 969). |
 | `prototype/photos/` | Images des questions photo (Wikimedia Commons, crédits dans les questions). |
@@ -28,7 +28,7 @@ branchée sur l'API. Sur claude.ai, `serveur.js` ne fait rien.
 | `tools/icones.py` | Favicon et icônes d'application (sceau de cire et plume dorée), sur fond transparent : `prototype/favicon.svg`, `favicon.ico` (frames BMP dont le masque AND porte la même transparence que l'alpha, sans quoi un carré noir entourait le sceau), `img/`. |
 | `tools/economie.py` | Modèle chiffré de la mise à trois paliers et de la vitrine (`docs/economie.md`). |
 | `tools/categories.py` | Relève dans le Wiktionnaire la catégorie grammaticale des définitions (`categorie`), à relire. |
-| `docs/` | `artefacts.md` (thèmes de questions et types d'artefacts : à lire avant d'ajouter l'un ou l'autre), `audit.md` (audit du 23/11/2026, points ouverts), `conception.md` (règles, économie, chemin), `economie.md` (mise et vitrine), `questions.md` (charte, familles), `arbitre.md`, `direction-artistique.md`. |
+| `docs/` | `artefacts.md` (thèmes de questions et leur présentation sur les cartes : à lire avant d'en ajouter un), `audit.md` (audit du 23/11/2026, points ouverts), `conception.md` (règles, économie, chemin), `economie.md` (mise et vitrine), `questions.md` (charte, familles), `arbitre.md`, `direction-artistique.md`. |
 
 ## Commandes
 
@@ -75,13 +75,17 @@ CI : `.github/workflows/tests.yml` lance `pytest -q` sur chaque PR.
 ## Vocabulaire
 
 - **Thème** de question (définition, métier, photo…) : champ `type`, `famille` dans le code.
-- **Type d'artefact** (page, panonceau, brevet, livret…) : `style` des `OUVRAGES`. Un thème
-  peut en avoir plusieurs ; la question impose le sien par `ouvrage`. Voir `docs/artefacts.md`.
+- **Dame** : la vraie réponse ; **valet** : un faux (signé de son faussaire). Le **carton** : la
+  table de jeu ; une **donne** : un duel. Fiction et images dans `docs/direction-artistique.md`.
+- Les types d'artefacts (`OUVRAGES`) sont retirés depuis le 09/12/2026 : tous les thèmes se jouent
+  sur les mêmes cartes (`docs/artefacts.md`).
 
 ## Interface
 
 - Explicatif par l'image, pas par le texte : pastilles et icônes plutôt que
   des phrases d'explication.
+- Bonneteau des mots (`docs/direction-artistique.md`) : carton kraft, dame et valet, jetons
+  posés sur la carte, faussaire en face, rue du jour, guetteur en fin de ration.
 - Mise en page et règles d'animation communes aux trois autres jeux
   (`CLAUDE.md` de Discoverium : « Animations », « Mise en page mobile :
   vérifier le pire cas »). Mesurer à 390 × 664, 375 × 553, 360 × 640.

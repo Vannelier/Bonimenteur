@@ -1,79 +1,45 @@
-# Thèmes et types d'artefacts
+# Thèmes et présentation des réponses
 
-Deux notions distinctes (clarifiées le 25/11/2026, demande de l'auteur).
+Depuis le 09/12/2026 (bonneteau, `docs/direction-artistique.md`), tous les
+thèmes se jouent sur les mêmes cartes : la question au feutre sur le carton,
+la réponse sur la carte (`carteJeu`), la photo en tirage scotché au-dessus
+(`lot`). Les types d'artefacts (`OUVRAGES`, `data-style`, une fonction de
+rendu par objet) sont retirés.
 
 - **Thème** : ce que la question demande (une définition, l'origine d'une
   expression, un métier…). Champ `type` de la question (absent pour une
   définition) ; `famille` et `FAMILLES` dans le code ; liste et charte dans
-  `docs/questions.md`.
-- **Type d'artefact** : l'objet sur lequel les deux pièces du lot sont
-  présentées (une page de dictionnaire, un panonceau, un brevet…). Attribut
-  `style` des `OUVRAGES` dans `prototype/index.html`, posé en
-  `data-style` sur chaque pièce ; une fonction de rendu par type.
+  `docs/questions.md`. Un thème nouveau a son entrée dans `QUESTIONS` (la
+  question en clair) et son icône (`IC`).
+- **Définition** : seule à garder une entrée sur la carte, en italique au-dessus
+  de la réponse (catégorie, région, registre : `entreeCarte`), identique sur
+  la dame et le valet ; le faussaire choisit la catégorie de son valet.
+- **Champ `ouvrage`** des questions (`carte`, `brevet`…) : il ne change plus le
+  rendu. Il reste le repère du ton de la réponse (charte, règle 7 : une réponse
+  en réclame, un objet décrit comme un brevet).
 
-Les deux noms peuvent coïncider quand le thème n'a qu'un objet et que l'objet
-ne sert qu'à lui : `devise` est à la fois le thème et le `style` de sa planche
-(demande de l'auteur, 26/11/2026, par simplicité).
+Ajouter un thème : mesurer à 390 × 664, 375 × 553 et 360 × 640, avec la vraie
+et le faux les plus longs : cartes et « Retourne ! » dans l'écran.
 
-Au-dessus des deux pièces, la question en clair (`QUESTIONS`, une entrée par
-thème, 05/12/2026) ; sur les pièces, la réponse (`.rep`) est surlignée pareil
-sur les deux. Un thème nouveau a donc son entrée dans `QUESTIONS`.
-
-Un thème a un ou plusieurs types d'artefacts. Quand il en a plusieurs, le
-type est tiré au sort par lot (le même pour les deux pièces), sauf si la
-question l'impose (champ `ouvrage`). On l'impose quand la réponse est écrite
-dans le ton de l'objet (charte, règle 7 : une carte de visite parle comme une
-réclame, un brevet comme un inventeur).
-
-## Types d'artefacts
-
-| Type (`style`) | Objet | Où va la réponse | Rendu |
-|---|---|---|---|
-| `classique`, `filet` | page de dictionnaire ou d'encyclopédie (deux mises en page) | après le mot défini, « **mot** : » | `feuillet` |
-| `coupure` | coupure de journal, « Faits divers » | à la place de `___` dans la phrase | `coupure` |
-| `guide` | guide de conversation, deux colonnes | colonne du français | `guide` |
-| `fiche` | fiche cartonnée de lexicographe | après « Origine : » | `fiche` |
-| `livret` | livret d'ouvrier | après « Ouvrage » | `livret` |
-| `carte` | carte de visite réclame | le slogan de l'artisan | `carteVisite` |
-| `brevet` | brevet d'invention, avec la planche du dessin | après « Objet : » | `brevet` |
-| `carnet` | carnet de voyage : pays en capitales sous une boussole, ville et jour à la main, timbre du pays oblitéré, dos de cuir à filet doré et cote de folio (Kalam) | à la place de `___` dans la phrase | `carnet` |
-| `plaque` | panonceau de gare ancien | le nom de la commune | `objet` |
-| `devise` | planche de devises : écu sous couronne murale, nom de la ville, banderole | la devise, sur la banderole | `devise` |
-| `menu` | carte d'un restaurant, cadre gravé, plats de décor en gris | la composition, sous le plat en vedette | `menu` |
-| planche gravée | photo dans sa cuvette, « Fig. n. — » (pages `classique`, `filet` du thème photo) | après la rubrique (« Usage : ») | `plancheGravee` |
-
-## Thèmes et leurs artefacts
+## Thèmes
 
 Nombre de questions au 26/11/2026 (650 en tout).
 
-| Thème (`type`) | Questions | Artefacts | Choix |
-|---|---|---|---|
-| définition | 173 | page de dictionnaire (`classique`, `filet`) | au sort |
-| commune | 103 | panonceau de gare | — |
-| anecdote | 75 | coupure de journal | — |
-| métier | 74 | livret d'ouvrier (36), carte de visite réclame (38) | `ouvrage` : `carte` pour les réponses en réclame |
-| coutume | 52 | carnet de voyage | — |
-| expression étrangère (`etrangere`) | 46 | guide de conversation | — |
-| mot étranger (`intraduisible`) | 43 | guide de conversation | — |
-| photo | 39 | planche gravée (31), brevet d'invention (8) | `ouvrage` : `brevet` pour les objets dont la réponse parle comme un brevet |
-| expression | 26 | fiche de lexicographe | — |
-| devise | 10 | planche de devises | — |
-| plat | 9 | carte de restaurant | — |
+| Thème (`type`) | Questions |
+|---|---|
+| définition | 173 |
+| commune | 103 |
+| anecdote | 75 |
+| métier | 74 |
+| coutume | 52 |
+| expression étrangère (`etrangere`) | 46 |
+| mot étranger (`intraduisible`) | 43 |
+| photo | 39 |
+| expression | 26 |
+| devise | 10 |
+| plat | 9 |
 
-## Ajouter un type d'artefact
-
-1. Une entrée dans `OUVRAGES` du thème, avec son `style`.
-2. Sa fonction de rendu, appelée par `feuillet` ; la réponse dans un élément
-   `.rep` (surligné dans l'aperçu de pose, barré quand le faux est démasqué).
-3. Ses styles CSS (`[data-style="…"]`), sans rien d'animé dedans, et son
-   aperçu compact à l'écran de pose (`.feuillet.modele`).
-4. Si la réponse change de ton : `ouvrage` sur les questions concernées,
-   vraies et faux de départ réécrits, faux repassés à l'arbitre.
-5. Mesurer à 390 × 664, 375 × 553 et 360 × 640, avec le faux le plus long :
-   pièces et bouton de pose dans l'écran.
-6. Une ligne dans les deux tableaux ci-dessus.
-
-## Pistes (non faites)
+## Pistes de l'Atelier du faussaire (abandonnées le 09/12/2026)
 
 Maquettes du 26/11/2026, après une planche des douze artefacts rendus côte à
 côte (une capture de duel par type, 360 px, pire texte du thème).

@@ -9,29 +9,26 @@ Le joueur démasque les faux des autres (une vraie réponse contre un faux, à
 chaque duel) et fabrique les siens pour les duper. Fabriquer est le plaisir ;
 démasquer rapporte de quoi fabriquer.
 
-## Lexique : l'expertise
+## Lexique : le bonneteau des mots
 
-Décision de l'auteur, 24/11/2026 (avant, le 23/11 : antiquaire qui achète les
-pièces) : le joueur est expert et faussaire. À l'expertise, il authentifie la
-pièce d'époque sans l'acheter, et son expertise lui rapporte 1 écu ; une pièce
-authentifiée, il l'a eue entre les mains, il peut la contrefaire. Dans son
-atelier, il met ses faux sur le marché ; un faux qui trompe un expert se vend
-comme authentique, d'où l'écu du faussaire. Précédent réel : Abraham Bredius,
-spécialiste de Vermeer, authentifia en 1937 *Les Pèlerins d'Emmaüs*, faux de
-Han van Meegeren.
-
-Seul le vocabulaire a changé : aucune règle, aucun prix.
+Décision de l'auteur, 09/12/2026 (`docs/direction-artistique.md`). Avant : l'expertise
+(24/11 → 09/12/2026 : expert qui authentifie la pièce d'époque, faussaire qui la
+contrefait ; précédent : Bredius et les *Pèlerins d'Emmaüs* de Van Meegeren, 1937),
+et l'antiquaire (23/11/2026). Seuls le vocabulaire et l'image changent : aucune
+règle, aucun prix.
 
 | Jeu | Dans l'interface |
 |---|---|
-| duel | lot (« Lot C·2912 »), « Authentifie la pièce d'époque » ; étiquette « Certifié » sur la pièce choisie (« Authentifié » coupait la signature à 360 px) ; dans l'atelier, lots « Authentifié » ou « Floué » |
-| bonne réponse | « Expertise juste. », sceau de cire |
-| mauvaise réponse | « Tu as certifié un faux. », tampon « Floué » |
-| tournée de 15 duels | vacation (« Fin de vacation », « Nouvelle vacation ») |
-| onglets | Expertise, Atelier ; dans l'atelier : Contrefaire, Sur le marché |
-| poser un faux | « Mettre en vente » ; après : « En vente » |
+| duel | donne : deux cartes sur le carton, « ? » au coin ; la question au feutre |
+| vraie réponse, faux | la dame (cœur), le valet (pique, « valet de *nom* ») |
+| mise | jetons posés sur la carte : « Je crois », « J'en suis sûr », « Main au feu » ; « Retourne ! » |
+| bonne réponse | « La dame ! Bien vu. » |
+| mauvaise réponse | « Le valet… dupé. » ; les jetons filent au faussaire d'en face |
+| auteur du faux | en face, chapeau baissé : « ? ? ? », puis « Démasqué » et son nom |
+| tournée de 15 duels | ration ; à la fin, le guetteur siffle : « Remballe ! », la rue de demain |
+| onglets | Carton, Atelier ; dans l'atelier : Contrefaire, Sur le marché |
+| poser un faux | « Mettre en vente » ; le valet posé sur le carton, « En vente » |
 | gestes sur un faux | « Ranger », « En réserve », « Remettre » ; « Retoucher » ; « Baron » ; contesté : Retiré du marché |
-| mise | « Je crois », « J'en suis sûr », « Main au feu » |
 | plus vrai que nature | Pièce de maître |
 | victimes depuis la dernière visite | « Tes faux ont trouvé preneur » |
 | arbitre | « Trop proche de l'original. » |
