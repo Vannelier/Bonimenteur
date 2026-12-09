@@ -656,10 +656,25 @@ label{color:var(--encre)}
   .revele .carte-jeu{animation:retourne .32s ease-in-out backwards}
   .revele .carte-jeu:nth-child(2){animation-delay:.05s}
   @keyframes retourne{45%{transform:rotate(var(--r)) scaleX(.04)}}
-  .floue .choisi .c-jetons i{animation:file .42s .3s ease-in both}
-  .floue .choisi .c-jetons i:nth-child(2){animation-delay:.36s}.floue .choisi .c-jetons i:nth-child(3){animation-delay:.42s}
-  @keyframes file{to{transform:translate(-100px,34px) scale(.5);opacity:0}}
-}
+  /* Juste : saut de la pile (0,36 s), la banque pose autant de jetons (0,56 s, 0,08 s d'écart), la
+     pile part au solde (1 s, 0,05 s d'écart), qui bondit à l'arrivée (1,3 s). Dupé : la pile tremble
+     (0,36 s), les jetons filent vers la signature (0,72 s, 0,1 s d'écart), sa part y apparaît
+     (0,95 s), le solde tremble. En tout 1,5 s au plus ; « Suivante » reste libre pendant ce temps. */
+  .bien .choisi .c-jetons i{animation:saute .26s calc(.36s + var(--i) * .04s) ease-out,vers .34s calc(1s + var(--i) * .05s) ease-in forwards}
+  .bien .choisi .c-jetons i.gagne{animation:tombe .22s calc(.56s + var(--j) * .08s) cubic-bezier(.2,1.4,.5,1) backwards,vers .34s calc(1s + var(--i) * .05s) ease-in forwards}
+  @keyframes saute{45%{transform:translateY(-14px) rotate(-8deg)}}
+  @keyframes tombe{from{transform:translateY(-56px) scale(1.2);opacity:0}}
+  @keyframes vers{to{transform:translate(var(--dx),calc(var(--dy) + var(--i) * 7px)) scale(.45);opacity:0}}
+  .floue .choisi .c-jetons i{animation:tremble .3s .36s ease-in-out,vers .36s calc(.72s + var(--i) * .1s) ease-in forwards}
+  @keyframes tremble{20%,60%{transform:translateX(-4px) rotate(-7deg)}40%,80%{transform:translateX(4px) rotate(7deg)}}
+  .floue .sf-gain{animation:empoche .3s .95s cubic-bezier(.2,1.6,.5,1) backwards}
+  @keyframes empoche{from{transform:scale(0);opacity:0}}
+  .chip.ecu.encaisse{animation:encaisse .34s 1.3s cubic-bezier(.2,1.6,.5,1)}
+  @keyframes encaisse{40%{transform:scale(1.3) rotate(-4deg)}}
+  .chip.ecu.rendu{animation:encaisse .3s 1s cubic-bezier(.2,1.6,.5,1)}
+  .chip.ecu.secoue{animation:tremble .36s .8s ease-in-out}
+  .verdict .gain{animation:empoche .3s .4s cubic-bezier(.2,1.6,.5,1) backwards}
+  }
 </style>
 
 <div class="accueil" id="accueil">
@@ -1259,6 +1274,8 @@ function afficherDuel(motId, options, piege) {
   }
   $e.querySelectorAll("[data-k]").forEach(b => b.onclick = () => pointer(motId, options, piege, +b.dataset.k));
 }
+// Pile de jetons ; --i, le rang depuis le bas, décale les gestes de chacun.
+const jetons = (n, de = 0, cls = "") => Array.from({ length: n }, (_, j) => `<i class="${cls}" style="--i:${de + j};--j:${j}"></i>`).join("");
 /* La mise (docs/economie.md, « La mise ») : on pose ses jetons sur la carte qu'on croit vraie. Une
    touche, un jeton : 1 = Je crois, 2 = J'en suis sûr, 3 = Main au feu, puis on revient à 1 ; un
    palier dont on ne pourrait pas payer la perte est sauté. Toucher l'autre carte y déplace la mise.
@@ -1272,7 +1289,7 @@ function pointer(motId, options, piege, k) {
   $e.querySelectorAll("[data-k]").forEach(b => {
     const oui = +b.dataset.k === k;
     b.classList.toggle("pointee", oui); b.classList.toggle("pale", !oui); b.setAttribute("aria-pressed", oui);
-    b.querySelector(".c-jetons").innerHTML = oui ? "<i></i>".repeat(p.n) : "";
+    b.querySelector(".c-jetons").innerHTML = oui ? jetons(p.n) : "";
     b.querySelector(".c-palier").innerHTML = oui ? `${P.nom} <b class="plus">+${P.juste}</b><b class="${P.dupe ? "moins" : "nul"}">${P.dupe ? "−" + -P.dupe : "0"}</b>` : "";
   });
   const r = document.getElementById("retourne");
@@ -1281,6 +1298,28 @@ function pointer(motId, options, piege, k) {
   r.onclick = () => repondre(motId, options, piege, k, p.n);
 }
 
+/* Les jetons au verdict (docs/direction-artistique.md, « Révélation ») : juste, ils sautent, la
+   banque en pose autant par-dessus et la pile part au solde, qui bondit ; dupé, ils tremblent puis
+   filent un à un vers la signature du faux, dont la part apparaît à leur arrivée, et le solde
+   tremble. « Je crois » dupé ne coûte rien : le jeton revient au solde. Destinations mesurées ici
+   (--dx, --dy) ; les gestes eux-mêmes sont en CSS, transform et opacité seulement. */
+function ramasse(juste, P) {
+  const pile = $e.querySelector(".choisi .c-jetons"), solde = $e.querySelector(".entete .chip.ecu");
+  if (!pile || !solde) return;
+  if (juste) pile.insertAdjacentHTML("beforeend", jetons(P.juste, P.n, "gagne"));
+  const cible = juste || !P.dupe ? solde : $e.querySelector(".c-faux .sf-gain") || solde;
+  const a = pile.getBoundingClientRect(), c = cible.getBoundingClientRect();
+  pile.style.setProperty("--dx", Math.round(c.left + c.width / 2 - (a.left + a.width / 2)) + "px");
+  pile.style.setProperty("--dy", Math.round(c.top + c.height / 2 - (a.bottom - 6)) + "px");
+  solde.classList.add(juste ? "encaisse" : P.dupe ? "secoue" : "rendu");
+  // Le solde garde l'ancien chiffre jusqu'à l'arrivée des jetons (1,3 s juste, 0,8 s dupé).
+  const gain = juste ? P.juste : P.dupe;
+  if (gain && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const neuf = solde.innerHTML;
+    solde.innerHTML = solde.innerHTML.replace(/^-?\d+/, n => +n - gain);
+    setTimeout(() => { solde.innerHTML = neuf; }, juste ? 1300 : 800);
+  }
+}
 async function repondre(motId, options, piege, k, mise = 1) {
   if (serie.repondu === motId) return; serie.repondu = motId;
   const P = palier(mise);
@@ -1321,6 +1360,7 @@ async function repondre(motId, options, piege, k, mise = 1) {
     ${db ? `<div class="signal"><button class="lien" type="button" id="signaler">Signaler le lot</button><div id="raisons" hidden></div></div>` : ""}`;
   const pr = $e.querySelector(".progres"); if (pr) pr.remove();
   $e.querySelector(".entete").outerHTML = entete(serie.num);
+  ramasse(juste, P);
   // Vibration au retournement (Android ; ignorée ailleurs), plus lourde si on est dupé.
   setTimeout(() => { try { navigator.vibrate && navigator.vibrate(juste ? 18 : [30, 50, 70]); } catch (e) {} }, 200);
   /* Signalement discret. « Un piège dit vrai » conteste le piège du duel ; tout est aussi gardé
