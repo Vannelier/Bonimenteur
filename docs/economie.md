@@ -92,7 +92,8 @@ est grillé. Bascule des anciennes données : `docs/conception.md`, « Édition 
 
 ### Le baron
 
-Au bonneteau, les barons sont les compères qui attirent les joueurs
+Dans le jeu : « Mettre en avant · 10 duels » (10/12/2026 ; « Baron ×10 » n'était
+pas clair). Le nom vient des compères du bonneteau, qui attirent les joueurs
 ([artefake.fr](https://artefake.fr/bonneteau)). Engager un baron (8 jetons) :
 le faux passe avant Mr Halifax et les faux sans baron de sa question, pour ses
 10 prochains duels. Un baron par faux, trois à la fois au plus.

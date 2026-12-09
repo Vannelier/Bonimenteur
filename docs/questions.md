@@ -21,14 +21,19 @@ Décidée avec l'auteur. Une bonne question :
 6. Rien dans la vérité ne la distingue des faux : région et registre vont dans
    la question (`region`, `registre`), jamais entre parenthèses dans la réponse.
 
-7. Amusant à contrefaire : l'objet et le ton de la réponse donnent au faussaire
-   un style à imiter. Une carte de visite parle comme une réclame (« Faites
-   préparer vos peaux fines de mouton et de chèvre par un professionnel ! »),
-   pas comme un dictionnaire (règle de l'auteur, 25/11/2026). La question impose
-   alors son objet (`ouvrage` : `carte` pour un métier, `brevet` pour un objet
-   photographié), et ses faux de départ prennent le ton (`docs/artefacts.md`).
-   Jamais une réponse réduite à un nombre ou à une date : le faussaire n'aurait
-   qu'un nombre voisin à écrire.
+7. Amusant à contrefaire : la réponse a un ton, que le faussaire peut imiter
+   (règle de l'auteur, 25/11/2026). Jamais une réponse réduite à un nombre ou à
+   une date : le faussaire n'aurait qu'un nombre voisin à écrire. Depuis le
+   09/12/2026, plus d'objet autour de la réponse (`docs/artefacts.md`) : le ton
+   vient de la question. Un métier dont la réponse est une réclame (`ouvrage` :
+   `carte`) se demande « Comment le « oublieur » vantait-il son métier ? ».
+8. La question se comprend seule, en une phrase, au-dessus de deux réponses
+   nues (10/12/2026 : « Qu'y a-t-il dans « Salmis de palombes » ? » et
+   « Comment finit l'histoire ? » ne se comprenaient pas). Elle dit ce qu'on
+   demande (« Quelle est la recette de ce plat ancien… »), et tout le contexte
+   y est : une phrase à trou s'affiche entière, le trou en « … » ; une coutume
+   porte son lieu (« À Aberdeen (Écosse), … »). Pas plus de 125 signes : à
+   360 × 640, la question photo la plus longue (123) tient avec ses réponses.
 
 Et il doit être facile d'y inventer des faux (écartés pour cette raison : les
 prix Ig Nobel).
@@ -38,28 +43,32 @@ prix Ig Nobel).
 | `type` | Libellé | Question | Nombre (25/11/2026) |
 |---|---|---|---|
 | absent | Définition | un mot rare (`mot`) | 74 |
-| `anecdote` | Anecdote | une phrase à trou `___` (`question`) | 26 |
-| `coutume` | Coutume | une phrase à trou `___` dans la voix du voyageur (« Ici, … »), avec `lieu` (« Ville, Pays ») et `timbre` (le pays dans sa langue) | 12 |
+| `anecdote` | Anecdote | une phrase à trou `___` (`question`), affichée avec « … » à la place du trou | 26 |
+| `coutume` | Coutume | une phrase à trou `___` qui commence par « Ici, … », avec `lieu` (« Ville, Pays ») : affichée « À Ville (Pays), … » | 12 |
 | `commune` | Commune | une vraie commune au nom étonnant | 18 |
 | `intraduisible` | Mot étranger | un mot sans équivalent | 21 |
 | `photo` | Photo | une image (`image`, `alt`, `credit`) | 19 |
 | `etrangere` | Expression étrangère | une expression traduite mot à mot | 19 |
 | `expression` | Expression | l'origine d'une expression française | 16 |
-| `metier` | Métier | un métier disparu, sa spécialité à deviner (livret d'ouvrier, ou carte de visite réclame : `ouvrage`) | 24 |
-| `devise` | Devise | la devise d'une ville, sur la banderole de son écu (`mot` = la ville, `email` et `meuble` = ses armes) | 10 |
-| `plat` | Plat | la composition d'un plat oublié, sous son nom sur la carte (`mot` = le plat) | 9 |
+| `metier` | Métier | un métier disparu, sa spécialité à deviner ; en réclame si `ouvrage` vaut `carte` (la question change) | 24 |
+| `devise` | Devise | la devise d'une ville (`mot` = la ville) | 10 |
+| `plat` | Plat | la recette d'un plat ancien (`mot` = le plat) | 9 |
 
 Familles faibles : celles dont la réponse se sait souvent (expressions
 françaises, anecdotes connues).
 
+Champs des anciens objets, gardés mais plus affichés depuis le 09/12/2026 :
+`timbre` (coutume), `email` et `meuble` (devise), `legende` et `rubrique`
+(photo), `ouvrage` : `brevet` (photo). Inutile de les remplir.
+
 Définitions : `categorie` (n. m., n. f., n., adj., v., adv., pron.), relevée
 dans le Wiktionnaire par `tools/categories.py` puis relue à la main (le premier
 sens n'est pas toujours celui de la vraie réponse : « cagnard », adjectif,
-est ici un nom). Affichée sur le feuillet de la vraie réponse.
+est ici un nom). Affichée sur les deux réponses ; le faussaire choisit celle de
+son faux.
 
-Photos : `legende` (ce que montre l'image, sans la réponse) et `rubrique`
-(Usage, Bâtisseur…). Le feuillet est une planche complète : la photo et
-« Fig. Pince en métal. *Usage :* à friser les cheveux… », sans la question.
+Photos : la question décrit l'objet (« À quoi servait cette pince en
+métal ? ») ; l'image est au-dessus des deux réponses, `alt` la décrit.
 
 Champs facultatifs : `cadre` (mots communs à une série, ignorés par
 l'arbitre : « peur » pour les phobies), `region`, `registre`, `source`.
@@ -74,22 +83,20 @@ d'affichage, vérifiée par `test_donnees_coherentes` :
 
 - anecdote et coutume : le bout de phrase qui remplace `___`, sans majuscule
   (sauf nom propre) ni point final ;
-- photo : la suite de « Usage : » ou, en brevet, de « Objet : »
-  (« appareil permettant de… »), sans majuscule, avec point final ;
+- photo : la réponse à la question, sans majuscule, avec point final
+  (« à réchauffer le lit… ») ;
 - commune : le nom, sans point ;
 - métier en carte de visite (`ouvrage` : `carte`) : une réclame, ponctuée
   comme une réclame (« … par un professionnel ! ») ;
-- plat : la composition qui suit le nom du plat, sans majuscule ni point final
+- plat : la recette, sans majuscule ni point final
   (« crêtes et rognons de coq, quenelles… ») ;
-- devise : la formule de la banderole, majuscule au début, sans point final
+- devise : la formule, majuscule au début, sans point final
   (« Fluctuat nec mergitur »). Elle est souvent latine : les trois faux de
   Mr Halifax sont dans la langue de la vraie, pour montrer au faussaire le
   style à imiter ;
 - autres familles : une phrase, majuscule et point final.
 
-Seuls retouchés à l'affichage : les espaces en trop, et le point final d'une
-anecdote, d'une commune ou d'un livret d'ouvrier, que la mise en page porte
-déjà.
+Seuls retouchés à l'affichage : les espaces en trop.
 
 ## Faux de départ
 

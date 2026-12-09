@@ -9,9 +9,10 @@ Le joueur démasque les faux des autres (une vraie réponse contre un faux, à
 chaque duel) et fabrique les siens pour les duper. Fabriquer est le plaisir ;
 démasquer rapporte de quoi fabriquer.
 
-## Lexique : le bonneteau des mots
+## Lexique : le plateau de carton
 
-Décision de l'auteur, 09/12/2026 (`docs/direction-artistique.md`). Avant : l'expertise
+Décision de l'auteur, 09/12/2026, termes simplifiés le 10/12/2026
+(`docs/direction-artistique.md`, « Termes »). Avant : l'expertise
 (24/11 → 09/12/2026 : expert qui authentifie la pièce d'époque, faussaire qui la
 contrefait ; précédent : Bredius et les *Pèlerins d'Emmaüs* de Van Meegeren, 1937),
 et l'antiquaire (23/11/2026). Seuls le vocabulaire et l'image changent : aucune
@@ -19,16 +20,16 @@ règle, aucun prix.
 
 | Jeu | Dans l'interface |
 |---|---|
-| duel | donne : deux cartes sur le carton, « ? » au coin ; la question au feutre |
-| vraie réponse, faux | la dame (cœur), le valet (pique, « valet de *nom* ») |
-| mise | jetons posés sur la carte : « Je crois », « J'en suis sûr », « Main au feu » ; « Retourne ! » |
-| bonne réponse | « La dame ! Bien vu. » |
-| mauvaise réponse | « Le valet… dupé. » ; les jetons filent au faussaire d'en face |
-| auteur du faux | en face, chapeau baissé : « ? ? ? », puis « Démasqué » et son nom |
-| tournée de 15 duels | ration ; à la fin, le guetteur siffle : « Remballe ! », la rue de demain |
-| onglets | Carton, Atelier ; dans l'atelier : Contrefaire, Sur le marché |
-| poser un faux | « Mettre en vente » ; le valet posé sur le carton, « En vente » |
-| gestes sur un faux | « Ranger », « En réserve », « Remettre » ; « Retoucher » ; « Baron » ; contesté : Retiré du marché |
+| duel | deux réponses sur le plateau, « ? » au coin ; la question au feutre ; « Suivante » |
+| vraie réponse, faux | coche et « Vraie » ; croix, texte barré, « signé *nom* » |
+| mise | jetons posés sur la réponse : « Je crois », « J'en suis sûr », « Main au feu » ; « Vérifier » |
+| bonne réponse | « Bien vu ! », « C'est la vraie ! » |
+| mauvaise réponse | « Dupé ! », « C'était le faux. » ; les jetons filent à l'auteur du faux |
+| auteur du faux | chapeau baissé : « Qui a écrit le faux ? », puis « Faux écrit par *nom* » |
+| tournée de 15 duels | ration ; à la fin, « À demain ! » et le compte à rebours |
+| onglets | Jouer, Atelier ; dans l'atelier : Contrefaire, Sur le marché |
+| poser un faux | « Mettre en vente » ; le faux posé sur le plateau, « En vente » |
+| gestes sur un faux | « Ranger », « En réserve », « Remettre » ; « Retoucher » ; « Mettre en avant · 10 duels » (baron dans le code) ; contesté : Retiré du marché |
 | plus vrai que nature | Pièce de maître |
 | victimes depuis la dernière visite | « Tes faux ont trouvé preneur » |
 | arbitre | « Trop proche de l'original. » |
