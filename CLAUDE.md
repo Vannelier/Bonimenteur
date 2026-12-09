@@ -16,11 +16,11 @@ branchée sur l'API. Sur claude.ai, `serveur.js` ne fait rien.
 | `app/pseudos.py` | Filtre des pseudos, copie exacte de Vocabulium (`tests/test_copies.py`) : ne pas l'éditer ici. Appliqué aussi aux textes des faux. |
 | `app/main.py` | Serveur : page, API (`/api/moi`, `/api/etat` (avec les classements de la semaine, experts `_experts` et faussaires `_piegeurs`, et la jauge des joueurs, `_communaute`), `/api/pieges`, `/api/donne` (duel distribué, ordre gardé dans `donnes`), `/api/choix` (jugé ici), `/api/contestations`, `/api/signalements`, `/api/pseudo`, `/api/actes` (gestes du faussaire sur son étal, `_situation`, `_places`), `/api/defis` (défi par lien ; `/api/etat?defi=CODE` ne renvoie que ce défi)), SQLite. Identité par cookie HttpOnly posé par le serveur ; auteur d'un faux, gain d'un duel, prix et solde décidés ici. |
 | `prototype/serveur.js` | Interface `window.claude` (collection, doc, user) branchée sur l'API, relue toutes les 20 s et après chaque écriture ; passe à la page les compteurs par faux du serveur (`window.__statsServeur`). |
-| `prototype/index.html` | Le jeu : accueil (canevas des trois autres jeux, les deux podiums de la semaine côte à côte, experts et faussaires, trois places chacun, `majAccueil`, `PODIUM`), classements complets en deux onglets (`ecranClassement`), donnes sur le carton (`afficherDuel`, `carteJeu`, `enFace`, `rueDu`, installation animée une fois, `cartonInstalle`), atelier (Contrefaire : les lots authentifiés seulement, tamponnés « Authentifié » ; Sur le marché : vitrine, ranger, remettre, retoucher, baron, jauge de dupes, `acte` ; mise du duel en trois paliers, jetons posés sur la carte, `pointer`, `MISES` ; tout bouton d'achat hors de portée est grisé, `.bouton:disabled`), arbitre, bilan (guetteur, rue de demain, `guetteur`). Réglages en tête du script (`TOTAL`, `PRIX_PIEGE`, `PRIX_DIRECT`, `ECUS_DEPART`, `PVQN_VUS`, `CONTEST_MIN`, `MISES`, `ETAL`, `ETAL_MAX`, `prixPlace`, `PRIX_RETOUCHE`, `PRIX_REMISE`, `PRIX_BARON`, `BARON_DUELS`, `BARONS_MAX`, `FAMILLES` et leurs seuils). |
+| `prototype/index.html` | Le jeu : accueil (canevas des trois autres jeux, les deux podiums de la semaine côte à côte, experts et faussaires, trois places chacun, `majAccueil`, `PODIUM`), classements complets en deux onglets (`ecranClassement`), duels sur le plateau (`afficherDuel`, `carteJeu`, `enFace`, `questionClaire`, installation animée une fois, `cartonInstalle`), atelier (Contrefaire : les lots authentifiés seulement, tamponnés « Authentifié » ; Sur le marché : vitrine, ranger, remettre, retoucher, baron, jauge de dupes, `acte` ; mise du duel en trois paliers, jetons posés sur la réponse, `pointer`, `MISES` ; « Mettre en avant » (`baron` dans le code) ; tout bouton d'achat hors de portée est grisé, `.bouton:disabled`), arbitre, bilan (« À demain ! », `aDemain`). Réglages en tête du script (`TOTAL`, `PRIX_PIEGE`, `PRIX_DIRECT`, `ECUS_DEPART`, `PVQN_VUS`, `CONTEST_MIN`, `MISES`, `ETAL`, `ETAL_MAX`, `prixPlace`, `PRIX_RETOUCHE`, `PRIX_REMISE`, `PRIX_BARON`, `BARON_DUELS`, `BARONS_MAX`, `FAMILLES` et leurs seuils). |
 | `prototype/proches/` | Données de l'arbitre du sens, générées par `tools/proches.py` : `index.json` (mots vides) et 32 paquets `p<k>.json`, chargés par la page à la demande (`listeProches`). Ne pas éditer. |
 | `prototype/communes.txt` | Communes de France (geo.api.gouv.fr, 34 969). |
 | `prototype/photos/` | Images des questions photo (Wikimedia Commons, crédits dans les questions). |
-| `data/questions.json` | Les questions (`docs/questions.md`). Onze thèmes, dont `devise` (devise d'une ville, sur une planche de devises : le thème et son objet portent le même nom) et `plat` (composition d'un plat oublié, sur une carte de restaurant), ajoutés le 26/11/2026. |
+| `data/questions.json` | Les questions (`docs/questions.md`). Onze thèmes, dont `devise` (devise d'une ville) et `plat` (recette d'un plat ancien), ajoutés le 26/11/2026. |
 | `data/faux-de-depart.json` | Trois faux de Mr Halifax (faussaire maison, identifiant `truffe`) par question, impérissables, en complément tant qu'une question a moins de 3 faux de joueurs en vente (`MELANGE`). |
 | `tools/lot.py` | Import de questions par lots (`tools/lots/*.json`) : contrôle (commune réelle, faux inexistants, forme, source, longueur de la vraie face aux faux), fusion, `--arbitre` (faux de Mr Halifax trop proches). `docs/questions.md`. |
 | `tools/artifact.py` | Construit le dossier de l'artifact claude.ai : page sans `serveur.js`, `donnees.json` (questions et faux de Mr Halifax, lus par la page à la place de la base, `PRET_DONNEES`), paquets de l'arbitre. Photos, icônes et communes publiées à part, quand elles changent. |
@@ -69,14 +69,16 @@ CI : `.github/workflows/tests.yml` lance `pytest -q` sur chaque PR.
 - Serveur : tout accès à SQLite sous `_verrou` ; limites de débit par IP
   (`LIMITES`) ; contestation seulement d'un faux eu en duel ; pseudos uniques,
   « Mr Halifax » et « Truffe » réservés.
-- Toute nouvelle question suit la charte (`docs/questions.md`), dont la règle 7 :
-  amusante à contrefaire, la réponse parle le ton de son objet.
+- Toute nouvelle question suit la charte (`docs/questions.md`), dont les règles 7 (amusante à
+  contrefaire, la réponse a un ton à imiter) et 8 (la question se comprend seule, 125 signes au
+  plus).
 
 ## Vocabulaire
 
 - **Thème** de question (définition, métier, photo…) : champ `type`, `famille` dans le code.
-- **Dame** : la vraie réponse ; **valet** : un faux (signé de son faussaire). Le **carton** : la
-  table de jeu ; une **donne** : un duel. Fiction et images dans `docs/direction-artistique.md`.
+- **Vraie** et **faux** dans les textes du jeu : ni dame, ni valet, ni carton, ni donne (décision
+  de l'auteur, 10/12/2026). Le plateau de carton n'est qu'une image (`docs/direction-artistique.md`).
+- **Baron** dans le code et l'API ; « Mettre en avant » dans le jeu.
 - Les types d'artefacts (`OUVRAGES`) sont retirés depuis le 09/12/2026 : tous les thèmes se jouent
   sur les mêmes cartes (`docs/artefacts.md`).
 
@@ -84,8 +86,8 @@ CI : `.github/workflows/tests.yml` lance `pytest -q` sur chaque PR.
 
 - Explicatif par l'image, pas par le texte : pastilles et icônes plutôt que
   des phrases d'explication.
-- Bonneteau des mots (`docs/direction-artistique.md`) : carton kraft, dame et valet, jetons
-  posés sur la carte, faussaire en face, rue du jour, guetteur en fin de ration.
+- Plateau de carton (`docs/direction-artistique.md`) : réponses sur fond blanc, coche et croix
+  au verdict, jetons posés sur la réponse, auteur du faux sous son chapeau.
 - Mise en page et règles d'animation communes aux trois autres jeux
   (`CLAUDE.md` de Discoverium : « Animations », « Mise en page mobile :
   vérifier le pire cas »). Mesurer à 390 × 664, 375 × 553, 360 × 640.

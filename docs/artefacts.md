@@ -10,13 +10,14 @@ rendu par objet) sont retirés.
   expression, un métier…). Champ `type` de la question (absent pour une
   définition) ; `famille` et `FAMILLES` dans le code ; liste et charte dans
   `docs/questions.md`. Un thème nouveau a son entrée dans `QUESTIONS` (la
-  question en clair) et son icône (`IC`).
+  question en clair, qui doit se comprendre seule : charte, règle 8) et son
+  icône (`IC`).
 - **Définition** : seule à garder une entrée sur la carte, en italique au-dessus
   de la réponse (catégorie, région, registre : `entreeCarte`), identique sur
   la dame et le valet ; le faussaire choisit la catégorie de son valet.
-- **Champ `ouvrage`** des questions (`carte`, `brevet`…) : il ne change plus le
-  rendu. Il reste le repère du ton de la réponse (charte, règle 7 : une réponse
-  en réclame, un objet décrit comme un brevet).
+- **Champ `ouvrage`** des questions : `carte` (métier en réclame) change la
+  question (« Comment le « oublieur » vantait-il son métier ? ») ; `brevet` ne
+  change plus rien.
 
 Ajouter un thème : mesurer à 390 × 664, 375 × 553 et 360 × 640, avec la vraie
 et le faux les plus longs : cartes et « Retourne ! » dans l'écran.

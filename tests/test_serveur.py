@@ -134,6 +134,14 @@ def test_donnees_coherentes():
         # Devise : formule lapidaire de la banderole (majuscule, pas de point).
         if typ == "devise":
             assert t[:1].isupper() and not t.endswith("."), t
+    # Charte, règle 8 : la question se comprend seule. Phrase à trou entière (un seul « ___ »),
+    # coutume « Ici, … » avec son lieu « Ville, Pays », 125 signes au plus (mesuré à 360 × 640).
+    for k, q in questions.items():
+        if q.get("type") in ("anecdote", "coutume"):
+            assert q["question"].count("___") == 1, k
+        if q.get("type") == "coutume":
+            assert q["question"].startswith("Ici") and ", " in q.get("lieu", ""), k
+        assert len(q.get("question", "")) <= 125, k
 
 
 def test_ration_du_jour(client, monkeypatch):
