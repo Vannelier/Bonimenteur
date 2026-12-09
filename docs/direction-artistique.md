@@ -72,8 +72,21 @@ seules (0,2 s, la seconde 0,06 s après).
 ## Révélation
 
 Les deux réponses pivotent sur leur axe (0,32 s, `scaleX`, la seconde 0,05 s
-après) et montrent leur marque : coche ou croix, et la signature du faux. Dupé, les
-jetons filent vers elle (0,42 s). Le verdict (réplique au feutre, gain
+après) et montrent leur marque : coche ou croix, et la signature du faux. Puis les
+jetons (`ramasse`, demande de l'auteur, 09/12/2026) :
+
+| Temps | Juste | Dupé |
+|---|---|---|
+| 0,36 s | la pile saute | la pile tremble |
+| 0,56 s | la banque pose autant de jetons par-dessus (la mise double) | |
+| 0,72 s | | les jetons filent un à un vers la signature du faux |
+| 0,8 s | | le solde tremble et baisse |
+| 0,95 s | | la part du faussaire apparaît (« +2 ») |
+| 1 s | la pile part au solde | |
+| 1,3 s | le solde bondit et monte | |
+
+« Je crois » dupé ne coûte rien : le jeton revient au solde. Le solde garde
+l'ancien chiffre jusqu'à l'arrivée des jetons. « Suivante » reste libre. Le verdict (réplique au feutre, gain
 en vert ou en rouge) et les boutons s'affichent d'un coup.
 
 ## Mise en page
@@ -152,8 +165,8 @@ seulement `transform` et `opacity`, rien d'animé dans un SVG, rien sous
 (`will-change: transform`).
 
 Peu d'animations (05/12/2026, demande de l'auteur), et courtes : pliage du
-carton (une fois, 0,88 s), cartes données, jeton posé (0,18 s), retournement, jetons qui
-filent, « En vente », place neuve de l'étal, jauge des
+carton (une fois, 0,88 s), cartes données, jeton posé (0,18 s), retournement, jetons au
+verdict (1,5 s au plus), « En vente », place neuve de l'étal, jauge des
 joueurs de l'accueil. Pas de fondu à l'ouverture d'un écran, pas de défilement
 animé.
 
