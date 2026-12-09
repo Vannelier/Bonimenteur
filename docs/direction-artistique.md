@@ -49,11 +49,24 @@ Invente les fausses. » et une explication en deux phrases simples.
 
 ## Installation du plateau
 
-Une fois par visite, au premier duel (demande de l'auteur, 09/12/2026) : le
-carton se déplie (0,32 s, `deplie`, rotation en X depuis le bord haut), puis les
-deux réponses tombent dessus (0,2 s, à 0,22 et 0,28 s). Aux duels suivants, les
-réponses seules (0,2 s, la seconde 0,06 s après). `cartonInstalle`, classe
-`installe` retirée à la fin de l'animation.
+Une fois par visite, au premier duel : le patron du carton se plie (demande de
+l'auteur, 10/12/2026, sur un patron de cube sans le fond : le carton est
+retourné, ouvert côté sol). Le dessus à plat, réduit à 72 % pour que le patron
+déplié tienne dans 360 px de large, ses quatre côtés autour (56 px, 44 px sous
+700 px de haut) et deux languettes arrondies au bout des côtés haut et bas.
+
+| Temps | Geste |
+|---|---|
+| 0,05 → 0,2 s | les languettes se rabattent (`scaleX`) |
+| 0,15 → 0,45 s | côtés gauche et droit pliés vers le sol (`rotateY`, perspective 900 px) |
+| 0,28 → 0,58 s | côtés haut et bas (`rotateX`) ; chaque côté s'assombrit en pliant |
+| 0,3 → 0,65 s | le plateau grandit jusqu'à sa taille |
+| 0,62 et 0,68 s | les deux réponses tombent (0,2 s) |
+
+Le patron (`.patron`, quatre `.pli`) est ajouté par `afficherDuel` et retiré à
+la fin du dernier pli ; rien sous `prefers-reduced-motion`. Remplace le
+dépliage en un geste du 09/12/2026 (0,32 s). Aux duels suivants, les réponses
+seules (0,2 s, la seconde 0,06 s après).
 
 ## Révélation
 
@@ -136,8 +149,8 @@ seulement `transform` et `opacity`, rien d'animé dans un SVG, rien sous
 `prefers-reduced-motion`. Chaque carte a son calque dès la donne
 (`will-change: transform`).
 
-Peu d'animations (05/12/2026, demande de l'auteur), et courtes : installation du
-carton (une fois), cartes données, jeton posé (0,18 s), retournement, jetons qui
+Peu d'animations (05/12/2026, demande de l'auteur), et courtes : pliage du
+carton (une fois, 0,88 s), cartes données, jeton posé (0,18 s), retournement, jetons qui
 filent, « En vente », place neuve de l'étal, jauge des
 joueurs de l'accueil. Pas de fondu à l'ouverture d'un écran, pas de défilement
 animé.

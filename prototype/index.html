@@ -616,17 +616,49 @@ label{color:var(--encre)}
   .choix.cartes{gap:10px}
   .question-lot{font-size:16.5px}
 }
-/* L'installation du carton, une fois par visite : il se déplie, les deux cartes tombent dessus
-   (0,32 s puis 0,22 s ; demande de l'auteur, 09/12/2026). Ensuite, chaque duel : les cartes
-   seules (0,2 s). Au retournement, chaque carte pivote sur son axe (0,32 s) ; dupé, les jetons
-   filent en face. */
+/* Le patron du carton (demande de l'auteur, 10/12/2026) : le dessus à plat, ses quatre côtés
+   autour, des languettes aux coins, comme un cube déplié sans le fond (le carton est retourné, ouvert
+   côté sol). Les languettes se rabattent, puis les côtés se plient vers le sol, le plateau grandit
+   jusqu'à sa taille. Ajouté par afficherDuel au premier duel de la visite, retiré à la fin. */
+.patron{position:absolute;inset:0;z-index:-1;perspective:900px;perspective-origin:50% 40%;pointer-events:none}
+.pli{position:absolute;display:block;background:repeating-linear-gradient(90deg,rgba(90,55,20,.09) 0 2px,transparent 2px 7px),#bf914f;will-change:transform}
+.pli b{position:absolute;inset:0;background:#3a2410;opacity:0}
+/* Ligne de pliage en tirets, du côté du plateau. */
+.p-haut,.p-bas{left:0;right:0;height:var(--pli,56px)}
+.p-gauche,.p-droite{top:0;bottom:0;width:var(--pli,56px)}
+.p-haut{bottom:100%;transform-origin:50% 100%;border-bottom:1.5px dashed rgba(60,35,10,.5)}
+.p-bas{top:100%;transform-origin:50% 0;border-top:1.5px dashed rgba(60,35,10,.5)}
+.p-gauche{right:100%;transform-origin:100% 50%;border-right:1.5px dashed rgba(60,35,10,.5)}
+.p-droite{left:100%;transform-origin:0 50%;border-left:1.5px dashed rgba(60,35,10,.5)}
+/* Languettes de collage, aux deux bouts des côtés haut et bas, arrondies comme sur un patron. */
+.p-haut::before,.p-haut::after,.p-bas::before,.p-bas::after{content:"";position:absolute;width:20px;background:#b0844a;will-change:transform}
+.p-haut::before,.p-haut::after{top:8px;bottom:0}
+.p-bas::before,.p-bas::after{top:0;bottom:8px}
+.p-haut::before,.p-bas::before{right:100%;transform-origin:100% 50%;border-radius:12px 0 0 12px}
+.p-haut::after,.p-bas::after{left:100%;transform-origin:0 50%;border-radius:0 12px 12px 0}
+@media (max-height:700px){.patron{--pli:44px}}
+/* L'installation, une fois par visite (0,88 s) : languettes 0,05 → 0,2 s ; côtés gauche et droit
+   0,15 → 0,45 s ; haut et bas 0,28 → 0,58 s ; le plateau passe de 72 % à sa taille de 0,3 à 0,65 s
+   (à 72 %, le patron déplié tient dans 360 px de large) ; puis les deux réponses tombent (0,2 s,
+   à 0,62 et 0,68 s). Ensuite, chaque duel : les réponses seules (0,2 s). Au verdict, chaque carte
+   pivote sur son axe (0,32 s) ; dupé, les jetons filent vers l'auteur du faux. */
 @media (prefers-reduced-motion:no-preference){
-  .carte.installe{transform-origin:50% 0;animation:deplie .32s cubic-bezier(.2,.9,.3,1) backwards}
-  @keyframes deplie{from{transform:perspective(700px) rotateX(70deg) scaleY(.6);opacity:0}}
+  .carte.installe{transform-origin:50% 40%;animation:grandit .35s .3s cubic-bezier(.3,.7,.3,1) backwards}
+  @keyframes grandit{from{transform:scale(.72)}}
+  .p-haut::before,.p-haut::after,.p-bas::before,.p-bas::after{animation:languette .15s .05s ease-in both}
+  @keyframes languette{to{transform:scaleX(0)}}
+  .p-gauche{animation:pli-g .3s .15s ease-in both}.p-droite{animation:pli-d .3s .15s ease-in both}
+  .p-haut{animation:pli-h .3s .28s ease-in both}.p-bas{animation:pli-b .3s .28s ease-in both}
+  .p-gauche b,.p-droite b{animation:ombre .3s .15s ease-in both}.p-haut b,.p-bas b{animation:ombre .3s .28s ease-in both}
+  @keyframes pli-g{85%{opacity:1}to{transform:rotateY(-90deg);opacity:0}}
+  @keyframes pli-d{85%{opacity:1}to{transform:rotateY(90deg);opacity:0}}
+  @keyframes pli-h{85%{opacity:1}to{transform:rotateX(90deg);opacity:0}}
+  @keyframes pli-b{85%{opacity:1}to{transform:rotateX(-90deg);opacity:0}}
+  @keyframes ombre{to{opacity:.55}}
   .cartes .carte-jeu{animation:donne .2s ease-out backwards}
   .cartes .carte-jeu:nth-child(2){animation-delay:.06s}
-  .installe .cartes .carte-jeu{animation-delay:.22s}
-  .installe .cartes .carte-jeu:nth-child(2){animation-delay:.28s}
+  .installe .cartes .carte-jeu{animation-delay:.62s}
+  .installe .cartes .carte-jeu:nth-child(2){animation-delay:.68s}
   @keyframes donne{from{transform:translate(-40px,-60px) rotate(-14deg);opacity:0}}
   .c-jetons i:last-child{animation:jeton .18s cubic-bezier(.2,1.4,.5,1) backwards}
   @keyframes jeton{from{transform:translateY(-16px);opacity:0}}
@@ -1215,9 +1247,9 @@ const enFace = (auteur = null, gain = 0) => `<div class="en-face${auteur ? " dem
 // Typographie française : espace insécable après « et avant » : ; ! ? (le » ne part plus seul à la ligne).
 const insecables = s => String(s).replace(/« /g, "«\u00a0").replace(/ ([»:;!?])/g, "\u00a0$1");
 
-/* Installation du plateau : au premier duel de la page, le carton se déplie et les deux cartes
-   sont jetées dessus (0,5 s en tout, transform et opacité seulement) ; ensuite, seules les cartes
-   arrivent à chaque duel (0,2 s). Demande de l'auteur, 09/12/2026. */
+/* Installation du plateau : au premier duel de la page, le patron du carton se plie et les deux
+   cartes sont jetées dessus (0,88 s en tout, transform et opacité seulement, CSS « .patron ») ;
+   ensuite, seules les cartes arrivent à chaque duel (0,2 s). Demande de l'auteur, 09 et 10/12/2026. */
 let cartonInstalle = false;
 function afficherDuel(motId, options, piege) {
   const m = S.mots.get(motId);
@@ -1228,8 +1260,15 @@ function afficherDuel(motId, options, piege) {
     <div id="suite"><button class="bouton plein retourne" type="button" id="retourne" disabled>Mise sur la vraie</button></div>`;
   if (!cartonInstalle) {
     cartonInstalle = true;
-    $e.classList.add("installe");
-    $e.addEventListener("animationend", function fin(e) { if (e.target === $e) { $e.classList.remove("installe"); $e.removeEventListener("animationend", fin); } });
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      $e.classList.add("installe");
+      $e.insertAdjacentHTML("beforeend", `<div class="patron" aria-hidden="true"><i class="pli p-haut"><b></b></i><i class="pli p-bas"><b></b></i><i class="pli p-gauche"><b></b></i><i class="pli p-droite"><b></b></i></div>`);
+      // Le patron et la classe partent quand le dernier pli est fini (0,58 s), ou au plus tard à 1 s.
+      const fin = () => { $e.classList.remove("installe"); const pt = $e.querySelector(".patron"); if (pt) pt.remove(); };
+      // (Les languettes, pseudo-éléments du côté bas, finissent avant lui : on attend « pli-b ».)
+      $e.querySelector(".p-bas").addEventListener("animationend", e => { if (e.animationName === "pli-b") fin(); });
+      setTimeout(fin, 1000);
+    }
   }
   $e.querySelectorAll("[data-k]").forEach(b => b.onclick = () => pointer(motId, options, piege, +b.dataset.k));
 }
