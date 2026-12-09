@@ -18,15 +18,16 @@ tête du `<style>` et bloc « Bonneteau ».
 - Avant le verdict, les deux réponses portent « ? » au coin ; après, une coche
   (`VRAIE`, vert) sur la vraie, « Vraie » ; une croix (`FAUX`) sur le faux,
   barré et signé « signé *nom* ».
-- L'auteur du faux, chapeau baissé (`enFace`) : « Qui a écrit le faux ? »
-  jusqu'au verdict, puis « Faux écrit par *nom* » et sa part s'il a dupé.
+- L'auteur du faux n'apparaît qu'au verdict, par sa signature sous le faux,
+  suivie de sa part s'il a dupé (« signé *nom* +2 »). Plus de bulle au-dessus
+  du plateau (demande de l'auteur, 09/12/2026).
 - La mise se pose sur la réponse (`pointer`) : une touche, un jeton, jusqu'à
   trois (`MISES`, `docs/economie.md`) ; le palier s'affiche dessus (« J'en
   suis sûr +2 −2 »). « Vérifier » lance le verdict.
 - Fin de la ration : « À demain ! » et le compte à rebours (`aDemain`).
 - Matières : asphalte moucheté (fond), carton kraft cannelé (`--kraft`, le
   plateau de tous les écrans), réponses sur fond blanc, jetons rouges, bandeaux
-  noirs (auteur du faux, verdict, fin de ration). La photo d'une question est un
+  noirs (verdict, fin de ration). La photo d'une question est un
   tirage scotché au-dessus des réponses.
 - Polices : Permanent Marker (titres, question, répliques, boutons d'action),
   Archivo (texte, chiffres), DM Serif Display (« ? » des réponses), Caveat
@@ -71,8 +72,8 @@ seules (0,2 s, la seconde 0,06 s après).
 ## Révélation
 
 Les deux réponses pivotent sur leur axe (0,32 s, `scaleX`, la seconde 0,05 s
-après) et montrent leur marque : coche ou croix. L'auteur du faux apparaît.
-Dupé, les jetons filent vers lui (0,42 s). Le verdict (réplique au feutre, gain
+après) et montrent leur marque : coche ou croix, et la signature du faux. Dupé, les
+jetons filent vers elle (0,42 s). Le verdict (réplique au feutre, gain
 en vert ou en rouge) et les boutons s'affichent d'un coup.
 
 ## Mise en page
@@ -82,14 +83,15 @@ principal dans le premier écran. L'atelier a deux sous-onglets : Contrefaire,
 Sur le marché.
 
 Écran de duel : progression (une case par question, rouge si la vraie a été
-trouvée, noire si dupé) et solde ; l'auteur du faux ; la question ; les deux
+trouvée, noire si dupé) et solde ; la question ; les deux
 réponses ; « Vérifier ». Sous 700 px de haut, le tirage passe à droite de la question ;
 sous 600 px, tout se resserre. Rien ne grandit au retournement (`#suite`
 réservé, 152 px).
 
 Mesuré le 10/12/2026 (Playwright), bas de « Vérifier » après une mise, pire cas
-de chaque thème (question, vraie et faux de départ les plus longs) : 608 px au
-plus à 390 × 664, 545 à 375 × 553, 618 à 360 × 640 (photo dans les trois cas).
+de chaque thème (question, vraie et faux de départ les plus longs) : 554 px au
+plus à 390 × 664, 494 à 375 × 553, 564 à 360 × 640 (photo dans les trois cas,
+sans la bulle de l'auteur).
 Sous 380 px de large, une question à côté d'un tirage passe en 16 px : à
 360 × 640, « Vérifier » finissait à 673 px. Écran de pose, bas de « Mettre en
 vente » : 470 px à 390 × 664, 439 à 375 × 553, 575 à 360 × 640 (09/12/2026).

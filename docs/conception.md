@@ -24,8 +24,8 @@ règle, aucun prix.
 | vraie réponse, faux | coche et « Vraie » ; croix, texte barré, « signé *nom* » |
 | mise | jetons posés sur la réponse : « Je crois », « J'en suis sûr », « Main au feu » ; « Vérifier » |
 | bonne réponse | « Bien vu ! », « C'est la vraie ! » |
-| mauvaise réponse | « Dupé ! », « C'était le faux. » ; les jetons filent à l'auteur du faux |
-| auteur du faux | chapeau baissé : « Qui a écrit le faux ? », puis « Faux écrit par *nom* » |
+| mauvaise réponse | « Dupé ! », « C'était le faux. » ; les jetons filent vers la signature du faux |
+| auteur du faux | au verdict, « signé *nom* » sous le faux, et sa part s'il a dupé |
 | tournée de 15 duels | ration ; à la fin, « À demain ! » et le compte à rebours |
 | onglets | Jouer, Atelier ; dans l'atelier : Contrefaire, Sur le marché |
 | poser un faux | « Mettre en vente » ; le faux posé sur le plateau, « En vente » |
