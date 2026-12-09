@@ -461,8 +461,9 @@ header.vers-accueil{cursor:pointer}
 }
 .classement .t-score.sc-experts{color:var(--vert)}
 /* --- Bonneteau (09/12/2026) ------------------------------------------------------------------
-   Maquettes validées par l'auteur : asphalte, carton kraft, deux cartes, jetons rouges, l'auteur
-   du faux sous son chapeau. Termes simplifiés le 10/12/2026 (ni dame, ni valet, ni rue). */
+   Maquettes validées par l'auteur : asphalte, carton kraft, deux cartes, jetons rouges, la
+   signature du faux. Termes simplifiés le 10/12/2026 (ni dame, ni valet, ni rue) ; plus de bulle
+   de l'auteur au-dessus du plateau (09/12/2026). */
 body{background:var(--cuir);color:var(--encre)}
 body::before{background:radial-gradient(40rem 26rem at 50% -10%,rgba(255,240,210,.07),transparent 70%),
   radial-gradient(circle at 30% 40%,rgba(255,255,255,.06) 0 1px,transparent 2px) 0 0/9px 9px,
@@ -501,17 +502,6 @@ label{color:var(--encre)}
 .polaroid::before{content:"";position:absolute;left:50%;top:-9px;width:64px;height:18px;margin-left:-32px;background:rgba(236,226,196,.85);transform:rotate(3deg)}
 .polaroid img{display:block;width:180px;height:120px;object-fit:cover;background:var(--papier-2)}
 .polaroid .loupe{right:10px;bottom:22px;width:28px;height:28px;font-size:15px;border-radius:50%;background:rgba(21,21,21,.7)}
-/* L'auteur du faux, chapeau baissé jusqu'au verdict. */
-.en-face{display:flex;align-items:center;gap:10px;min-height:52px;padding:6px 10px 6px 8px;border-radius:12px;background:#232224;color:var(--papier)}
-.chapeau{flex:none;width:34px;height:34px;fill:#0b0b0b}
-.en-face.demasque .chapeau{fill:var(--papier)}
-.ef-qui{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
-.ef-lab{font:800 10px/1 var(--texte);letter-spacing:.14em;text-transform:uppercase;color:rgba(244,239,228,.55)}
-.ef-nom{font:700 24px/1 "Caveat",cursive;color:rgba(244,239,228,.6);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.demasque .ef-nom{color:#9db4ff}
-.ef-question{font:700 15px/1.2 var(--texte);color:rgba(244,239,228,.8)}
-.ef-gain{flex:none;display:inline-flex;align-items:center;gap:3px;font:400 20px/1 var(--feutre);color:#ff6b57}
-.ef-gain .ic{width:18px;height:18px;color:var(--or)}
 /* Les deux cartes. Chacune a son calque dès la donne (will-change) : le retournement et le vol des
    jetons ne repeignent rien. */
 .choix.cartes{gap:14px}
@@ -540,6 +530,9 @@ label{color:var(--encre)}
 .c-marque{font:400 15px/1 var(--feutre);color:var(--bon)}
 .c-maitre .ic{width:18px;height:18px;color:var(--or)}
 .carte-jeu .signe-faux{margin-left:auto}
+/* Sa part, s'il a dupé, à côté de sa signature. */
+.sf-gain{display:inline-flex;align-items:center;gap:2px;margin-left:6px;font:400 17px/1 var(--feutre);color:var(--rouge)}
+.sf-gain .ic{width:15px;height:15px;color:var(--or)}
 /* On mise, puis « Vérifier », au feutre, sous le pouce. */
 .bouton.retourne{width:100%;min-height:56px;border-radius:14px;background:var(--papier);color:#1c1c1c;font:400 24px/1 var(--feutre);box-shadow:0 5px 0 #8a8270}
 .bouton.retourne:disabled{font-size:19px;background:rgba(251,250,244,.45);color:var(--doux);box-shadow:0 5px 0 rgba(138,130,112,.45)}
@@ -592,7 +585,6 @@ label{color:var(--encre)}
   header{margin-bottom:6px} h1{font-size:23px}
   .carte{min-height:0;padding:12px 12px 12px;gap:10px}
   .question-lot{font-size:18px;line-height:1.2}
-  .en-face{min-height:44px;padding:4px 10px 4px 8px}.chapeau{width:28px;height:28px}.ef-nom{font-size:21px}
   .carte-jeu{min-height:88px;padding:11px 52px 10px 40px;font-size:16.5px}
   .lot{flex-direction:row;align-items:center}
   .lot .question-lot{flex:1;min-width:0}
@@ -608,7 +600,6 @@ label{color:var(--encre)}
 @media (max-height:600px){
   header{margin-bottom:4px} h1{font-size:21px} h1 span{display:none}
   .carte{gap:8px;padding-top:10px}
-  .en-face{min-height:40px}
   .polaroid{padding:4px 4px 10px}
   .polaroid img{width:96px;height:64px}
   .polaroid .loupe{right:7px;bottom:14px;width:22px;height:22px;font-size:12px}
@@ -641,7 +632,7 @@ label{color:var(--encre)}
    0,15 → 0,45 s ; haut et bas 0,28 → 0,58 s ; le plateau passe de 72 % à sa taille de 0,3 à 0,65 s
    (à 72 %, le patron déplié tient dans 360 px de large) ; puis les deux réponses tombent (0,2 s,
    à 0,62 et 0,68 s). Ensuite, chaque duel : les réponses seules (0,2 s). Au verdict, chaque carte
-   pivote sur son axe (0,32 s) ; dupé, les jetons filent vers l'auteur du faux. */
+   pivote sur son axe (0,32 s) ; dupé, les jetons filent vers la signature du faux. */
 @media (prefers-reduced-motion:no-preference){
   .carte.installe{transform-origin:50% 40%;animation:grandit .35s .3s cubic-bezier(.3,.7,.3,1) backwards}
   @keyframes grandit{from{transform:scale(.72)}}
@@ -667,7 +658,7 @@ label{color:var(--encre)}
   @keyframes retourne{45%{transform:rotate(var(--r)) scaleX(.04)}}
   .floue .choisi .c-jetons i{animation:file .42s .3s ease-in both}
   .floue .choisi .c-jetons i:nth-child(2){animation-delay:.36s}.floue .choisi .c-jetons i:nth-child(3){animation-delay:.42s}
-  @keyframes file{to{transform:translate(30px,-240px) scale(.6);opacity:0}}
+  @keyframes file{to{transform:translate(-100px,34px) scale(.5);opacity:0}}
 }
 </style>
 
@@ -1240,10 +1231,6 @@ const VRAIE = IC.ok, FAUX = IC.croix;
 const entreeCarte = (m, categorie) => famille(m) !== "definition" ? "" :
   `<i class="c-cat">${esc([categorie || m.categorie, m.region, m.registre].filter(Boolean).join(", "))}</i>`;
 const carteJeu = (m, texte, categorie, coin = "?") => `<span class="c-coin" aria-hidden="true">${coin}</span>${entreeCarte(m, categorie)}<span class="c-texte">${esc(insecables(texte))}</span><span class="c-palier"></span><span class="c-jetons" aria-hidden="true"></span>`;
-/* L'auteur du faux, chapeau baissé : « Qui a écrit le faux ? » jusqu'au verdict, puis son nom et
-   sa part s'il a dupé. */
-const CHAPEAU = '<svg class="chapeau" viewBox="0 0 46 46" aria-hidden="true"><path d="M14 3h18l-1 13H15z"/><path d="M6 16c5-2 10-3 17-3s12 1 17 3l-2 3H8z"/><circle cx="23" cy="26" r="8"/><path d="M6 46c1-11 8-16 17-16s16 5 17 16z"/></svg>';
-const enFace = (auteur = null, gain = 0) => `<div class="en-face${auteur ? " demasque" : ""}">${CHAPEAU}<span class="ef-qui">${auteur ? `<span class="ef-lab">Faux écrit par</span><span class="ef-nom">${esc(nom(auteur))}</span>` : `<span class="ef-question">Qui a écrit le faux ?</span>`}</span>${gain ? `<span class="ef-gain" aria-label="${gain} écus pour l'auteur du faux">+${gain}${IC.ecu}</span>` : ""}</div>`;
 // Typographie française : espace insécable après « et avant » : ; ! ? (le » ne part plus seul à la ligne).
 const insecables = s => String(s).replace(/« /g, "«\u00a0").replace(/ ([»:;!?])/g, "\u00a0$1");
 
@@ -1254,7 +1241,7 @@ let cartonInstalle = false;
 function afficherDuel(motId, options, piege) {
   const m = S.mots.get(motId);
   serie.pose = null;
-  $e.innerHTML = `${entete()}${enFace()}
+  $e.innerHTML = `${entete()}
     ${lot(m, motId)}
     <div class="choix duel cartes">${options.map((o, k) => `<button class="carte-jeu" type="button" data-k="${k}" aria-label="Miser sur : ${esc(o.texte)}">${carteJeu(m, o.texte, o.categorie)}<small></small></button>`).join("")}</div>
     <div id="suite"><button class="bouton plein retourne" type="button" id="retourne" disabled>Mise sur la vraie</button></div>`;
@@ -1310,18 +1297,17 @@ async function repondre(motId, options, piege, k, mise = 1) {
   const juste = options[k].id === "vrai", I = index();
   const etoile = I.pvqn.has(piege.id) ? `<span class="c-maitre" title="Pièce de maître">${IC.etoile}</span>` : "";
   /* Le verdict (docs/direction-artistique.md) : les cartes pivotent, coche sur la vraie, croix et
-     signature sur le faux ; l'auteur du faux apparaît et, s'il a dupé, empoche sa part ; les jetons
-     d'une mise perdue filent vers lui. */
+     signature sur le faux, avec sa part s'il a dupé ; les jetons
+     d'une mise perdue filent vers elle. */
   $e.querySelector(".choix.cartes").classList.add("revele", juste ? "bien" : "floue");
   options.forEach((o, i) => {
     const b = $e.querySelector(`[data-k="${i}"]`), vraie = o.id === "vrai";
     b.setAttribute("aria-disabled", "true"); b.classList.remove("pointee", "pale");
     b.classList.add(i === k ? "choisi" : "autre", vraie ? "c-vraie" : "c-faux");
     b.querySelector(".c-coin").innerHTML = vraie ? VRAIE : FAUX;
-    b.querySelector("small").innerHTML = vraie ? `<span class="c-marque">Vraie</span>` : `${etoile}<span class="signe-faux ${juste ? "" : "dupe"}"><i>signé</i> ${esc(nom(o.auteur))}</span>`;
+    b.querySelector("small").innerHTML = vraie ? `<span class="c-marque">Vraie</span>` : `${etoile}<span class="signe-faux ${juste ? "" : "dupe"}"><i>signé</i> ${esc(nom(o.auteur))}</span>${juste ? "" : `<b class="sf-gain" aria-label="${P.faussaire} écus pour l'auteur du faux">+${P.faussaire}${IC.ecu}</b>`}`;
   });
   const gain = juste ? P.juste : P.dupe;
-  $e.querySelector(".en-face").outerHTML = enFace(piege.auteur, juste ? 0 : P.faussaire);
   if (!juste) serie.piegeur.set(piege.auteur, (serie.piegeur.get(piege.auteur) || 0) + 1);
   serie.points += gain;
   vusLocal.add(motId);
