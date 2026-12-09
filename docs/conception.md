@@ -9,28 +9,26 @@ Le joueur démasque les faux des autres (une vraie réponse contre un faux, à
 chaque duel) et fabrique les siens pour les duper. Fabriquer est le plaisir ;
 démasquer rapporte de quoi fabriquer.
 
-## Lexique : l'expertise
+## Lexique : le bonneteau des mots
 
-Décision de l'auteur, 24/11/2026 (avant, le 23/11 : antiquaire qui achète les
-pièces) : le joueur est expert et faussaire. À l'expertise, il authentifie la
-pièce d'époque sans l'acheter, et son expertise lui rapporte 1 écu ; une pièce
-authentifiée, il l'a eue entre les mains, il peut la contrefaire. Dans son
-atelier, il met ses faux sur le marché ; un faux qui trompe un expert se vend
-comme authentique, d'où l'écu du faussaire. Précédent réel : Abraham Bredius,
-spécialiste de Vermeer, authentifia en 1937 *Les Pèlerins d'Emmaüs*, faux de
-Han van Meegeren.
-
-Seul le vocabulaire a changé : aucune règle, aucun prix.
+Décision de l'auteur, 09/12/2026 (`docs/direction-artistique.md`). Avant : l'expertise
+(24/11 → 09/12/2026 : expert qui authentifie la pièce d'époque, faussaire qui la
+contrefait ; précédent : Bredius et les *Pèlerins d'Emmaüs* de Van Meegeren, 1937),
+et l'antiquaire (23/11/2026). Seuls le vocabulaire et l'image changent : aucune
+règle, aucun prix.
 
 | Jeu | Dans l'interface |
 |---|---|
-| duel | lot (« Lot C·2912 »), « Authentifie la pièce d'époque » ; étiquette « Certifié » sur la pièce choisie (« Authentifié » coupait la signature à 360 px) ; dans l'atelier, lots « Authentifié » ou « Floué » |
-| bonne réponse | « Expertise juste. », sceau de cire |
-| mauvaise réponse | « Tu as certifié un faux. », tampon « Floué » |
-| tournée de 15 duels | vacation (« Fin de vacation », « Nouvelle vacation ») |
-| onglets | Expertise, Atelier ; dans l'atelier : Contrefaire, Sur le marché |
-| poser un faux | « Mettre en vente » ; après : « En vente » |
-| exemplaire d'un faux | vendu (victime), saisi (démasqué) ; édition « Épuisé », « Rééditer » ; « Ranger », « En réserve », « Remettre » ; « Retoucher » ; contesté : Retiré du marché |
+| duel | donne : deux cartes sur le carton, « ? » au coin ; la question au feutre |
+| vraie réponse, faux | la dame (cœur), le valet (pique, « valet de *nom* ») |
+| mise | jetons posés sur la carte : « Je crois », « J'en suis sûr », « Main au feu » ; « Retourne ! » |
+| bonne réponse | « La dame ! Bien vu. » |
+| mauvaise réponse | « Le valet… dupé. » ; les jetons filent au faussaire d'en face |
+| auteur du faux | en face, chapeau baissé : « ? ? ? », puis « Démasqué » et son nom |
+| tournée de 15 duels | ration ; à la fin, le guetteur siffle : « Remballe ! », la rue de demain |
+| onglets | Carton, Atelier ; dans l'atelier : Contrefaire, Sur le marché |
+| poser un faux | « Mettre en vente » ; le valet posé sur le carton, « En vente » |
+| gestes sur un faux | « Ranger », « En réserve », « Remettre » ; « Retoucher » ; « Baron » ; contesté : Retiré du marché |
 | plus vrai que nature | Pièce de maître |
 | victimes depuis la dernière visite | « Tes faux ont trouvé preneur » |
 | arbitre | « Trop proche de l'original. » |
@@ -51,8 +49,10 @@ leur poids face aux prix de l'atelier.
   d'appareil ne la remet pas à zéro. Le serveur refuse le 16e duel du jour.
 - Chaque duel montre une question, sa vraie réponse et un faux écrit par un
   autre joueur, dans un ordre tiré au hasard.
-- Bonne réponse : +1 écu. Mauvaise : le joueur est la victime du faux, et
-  l'auteur du faux gagne 1 écu.
+- Le joueur touche la pièce qu'il croit vraie, puis mise : « Je crois » (+1 /
+  0), « J'en suis sûr » (+2 / −2), « Main au feu » (+3 / −6). Dupé, il est la
+  victime du faux, dont l'auteur gagne 1, 2 ou 6 écus (`docs/economie.md`,
+  « La mise » ; décidé le 08/12/2026, avant : +1 et 1).
 - La vraie réponse et l'auteur du faux sont montrés après chaque choix.
 - Un duel affiché mais pas joué survit au passage par l'atelier.
 - Les familles de questions tournent dans un ordre tiré au hasard pour chaque
@@ -72,7 +72,7 @@ Le plus efficace de la question, sauf 4 fois sur 10 un faux encore peu vu
 La monnaie de l'expert (décision de l'auteur, 23/11/2026 ; avant : le
 blop, une tache d'encre). Plus bas, l'historique parle d'écus pour la clarté.
 
-- 20 au départ (`ECUS_DEPART`, 23/11/2026 ; 10 avant) : de quoi poser un faux en direct dès la première partie, +1 par bonne réponse, +1 par victime de ses faux.
+- 20 au départ (`ECUS_DEPART`, 23/11/2026 ; 10 avant) : de quoi poser un faux en direct dès la première partie. Gains et pertes selon la mise (`MISES`).
 - Faux posé dans l'atelier : 10 (`PRIX_PIEGE`). Le joueur choisit la famille ;
   le jeu lui donne la question qui a le moins de faux en vie.
 - Faux posé en direct, juste après un duel, sur cette question : 15
@@ -147,7 +147,7 @@ seulement : sur claude.ai, l'adresse de la page n'est pas partageable.
 
 ## La vie d'un faux
 
-- Édition et étal : voir ci-dessous.
+- Vitrine : `docs/economie.md`.
 - Faux de Mr Halifax (faussaire maison, 26/11/2026 ; « Truffe » avant, identifiant
   `truffe` gardé dans les données) : impérissables, ni édition ni saisie. Ils
   complètent les faux de joueurs d'une question jusqu'à 3 (`MELANGE`, `adverses`),
@@ -159,34 +159,19 @@ seulement : sur claude.ai, l'adresse de la page n'est pas partageable.
 - Contestation « Un faux dit vrai » : 2 joueurs (`CONTEST_MIN`) et il est retiré.
 - Réglages petits pour voir les effets avec quelques testeurs.
 
-## Édition et étal
+## Édition et étal (remplacé)
 
-Décidé le 25/11/2026. Remplace la mèche, jugée peu claire par l'auteur, et
-donne au faussaire de quoi dépenser ses écus une fois ses faux posés.
-
-- Un faux est tiré à 10 exemplaires (`EXEMPLAIRES`). Chaque duel où il paraît
-  en écoule un : vendu s'il dupe le joueur (+1 écu, comme avant), saisi s'il
-  est démasqué. Planche de 10 timbres dans « Sur le marché » : dorés (vendus),
-  barrés (saisis), dentelés (en stock).
-- Édition épuisée : le faux quitte le marché. « Rééditer » : 10 exemplaires de
-  plus pour 25 écus (`PRIX_REEDITION`), plus qu'un faux neuf (10) : un faux qui
-  a fait ses preuves vaut plus. Ses compteurs restent ; la planche repart de zéro.
-- Étal de 10 places (`ETAL`) : un faux en vente en occupe une ; épuisé ou rangé,
-  il la libère. Étal plein : pas de faux neuf, ni de remise en vente ou de
-  réédition. « +1 place » : 20 écus (`PRIX_PLACE`), jusqu'à 20 places (`ETAL_MAX`). Achat
-  confirmé dans une fenêtre (l'étal avant et après) ; la case neuve tombe au bout de l'étal.
-- « Ranger » : gratuit, le faux garde ses exemplaires ; « Remettre » le remet en
-  vente s'il y a une place. Rangé, il bloque toujours sa question : un faux par
-  joueur et par question (confirmé par l'auteur, 26/11/2026).
-- « Retoucher » : 5 écus (`PRIX_RETOUCHE`), même écran que la contrefaçon,
-  arbitre compris ; l'édition en cours et ses compteurs restent.
-- Prix de départ, à régler sur les parties réelles.
+Décidé le 25/11/2026, remplacé le 08/12/2026 par la vitrine (`docs/economie.md`) :
+les exemplaires et les rééditions disparaissent, la place devient la ressource
+rare. À la bascule, un faux épuisé sous l'ancienne règle (10 duels depuis sa
+dernière réédition) est rangé, et chaque joueur reçoit sans frais les places
+qu'il faut pour garder en vente ce qui l'était (`_migrer_vitrine`).
 
 Données : collection `actes` en ajout seul (`place`, `retrait`, `remise`,
-`reedition` avec les compteurs du faux à ce moment, `retouche` avec le texte).
-La page en tire l'état de chaque faux (`index()`). Serveur : table `actes`,
-`POST /api/actes` (auteur, état du faux, place libre et prix vérifiés), étal
-vérifié aussi à la pose (423 si plein), actes payants déduits du solde.
+`baron` avec le vu du faux à ce moment, `retouche` avec le texte). La page en
+tire l'état de chaque faux (`index()`). Serveur : `POST /api/actes` (auteur,
+état du faux, place libre, barons et prix vérifiés), vitrine vérifiée aussi à
+la pose (423 si pleine), actes payants déduits du solde.
 
 ## Autour
 
