@@ -33,8 +33,16 @@ tête du `<style>` et bloc « Bonneteau ».
 - Fin de la ration : « À demain ! » et le compte à rebours (`aDemain`).
 - Matières : asphalte moucheté (fond), carton kraft cannelé (`--kraft`, le
   plateau de tous les écrans), réponses sur fond blanc, jetons rouges, bandeaux
-  noirs (verdict, fin de ration). La photo d'une question est un
+  noirs (verdict, fin de ration). La question est écrite sur une étiquette de
+  papier crème (`--papier-2`) collée sur le carton : au feutre noir à même le
+  kraft, elle se lisait mal (10/12/2026). La photo d'une question est un
   tirage scotché au-dessus des réponses.
+- Contrastes (10/12/2026, mesurés à 390 × 664) : texte 4,5:1 au moins (WCAG AA),
+  contour 3:1. Les boutons papier ont un bord (`#8a8270`), sans quoi ils
+  disparaissaient sur une carte papier ; prix et pertes en `--rouge-encre`
+  (5,4:1 sur le papier, contre 3,9:1 pour `--rouge`) ; texte gris sur le kraft en
+  `--doux-kraft` (6:1 contre 3,4:1). Un bouton hors de portée garde son texte
+  lisible : seul son prix passe au gris.
 - Polices : Permanent Marker (titres, question, répliques, boutons d'action),
   Archivo (texte, chiffres), DM Serif Display (« ? » des réponses), Caveat
   (signatures). Toutes SIL OFL, Google Fonts.

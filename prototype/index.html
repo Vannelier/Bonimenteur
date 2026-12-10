@@ -29,7 +29,7 @@
   --vert:#1d1d1e; --vert-f:#000; --or:#f0c75e; --rouge:#d8402f;
   --carte:var(--papier); --fond:#fbfaf4; --creux:#fbfaf4;
   --accent:var(--vert); --accent-encre:#f4efe4; --surligne:var(--or);
-  --bon:#2e7d4f; --faux:var(--rouge); --piege:#22357a; --ecu:#8a5a12;
+  --bon:#256b42; --rouge-encre:#b52f22; --doux-kraft:#3d2f1f; --faux:var(--rouge); --piege:#22357a; --ecu:#8a5a12;
   --titre:"Archivo","Helvetica Neue",Arial,sans-serif;
   --texte:"Archivo","Helvetica Neue",Arial,sans-serif;
   --tampon:"Permanent Marker","Comic Sans MS",cursive;
@@ -814,6 +814,33 @@ label{color:var(--encre)}
   .chip.ecu.secoue{animation:tremble .36s .8s ease-in-out}
   .verdict .gain{animation:empoche .3s .4s cubic-bezier(.2,1.6,.5,1) backwards}
   }
+/* Lisibilité (demande de l'auteur, 10/12/2026). Mesures à 390 × 664, contraste WCAG (4,5:1 pour le
+   texte, 3:1 pour un contour) : la question au feutre sur le kraft se lisait mal (texture, feutre fin) ;
+   les boutons papier posés sur une carte papier n'avaient pas de bord ; prix rouges 3,9:1 sur le papier,
+   gains de la réglette 1,4 à 3,1:1, liens et comptes gris 3,4:1 sur le kraft, questions « de côté »
+   grisées par opacité 3,0:1. Le vert --bon passe de #2e7d4f (4,4:1) à #256b42 (5,6:1). */
+.question-lot{align-self:flex-start;max-width:100%;padding:8px 12px 9px;border-radius:4px;background:var(--papier-2);
+  box-shadow:0 2px 0 rgba(60,35,10,.35),0 4px 8px rgba(40,20,0,.18);transform:rotate(-.6deg)}
+@media (max-height:700px){.question-lot{padding:5px 10px 6px}}
+.bouton{border:1.5px solid #8a8270}
+.bouton.plein{border-color:#000}.bouton.piege{border-color:#8f2418}
+.bouton:disabled{border-color:rgba(138,130,112,.55)}
+.bouton.retourne{border:1.5px solid #8a8270}
+.bouton.retourne:disabled{border-color:rgba(138,130,112,.55)}
+.lot-at .prix,.bouton .prix,.vt-plus .prix,.fb-m.moins,.bl-gain.moins,.fb-titre.moins,.score-faux .sf-d,.actions-faux .suppr,
+  .chip.faux,.chip.vente,.jauge-dupes span:last-child{color:var(--rouge-encre)}
+.bouton.plein:not(:disabled) .prix{color:#ff8a7a}
+.rg{background:rgba(251,250,244,.72);box-shadow:inset 0 0 0 1.5px rgba(60,35,10,.4)}
+.rg:disabled{opacity:.55}
+.entete,.compte,.centre,.carte > .signal,.carte > .signal .lien{color:var(--doux-kraft)}
+.lot-at{box-shadow:inset 0 0 0 1.5px #8a8270,0 2px 0 rgba(60,35,10,.35)}
+.lot-at:disabled{opacity:1;background:rgba(251,250,244,.6);color:var(--encre)}
+.lot-at:disabled .prix,.lot-at:disabled .prix .ic,.bouton:disabled .prix,.bouton:disabled .prix .ic{color:var(--doux)}
+.vt-plus:disabled{opacity:1;border-color:var(--doux);background:rgba(251,250,244,.35)}
+.vt-plus:disabled b,.vt-plus:disabled .prix,.vt-plus:disabled .prix .ic{color:var(--doux)}
+.menu-play .atelier-acc{border-color:transparent}
+.hn-place.vide .hn-nom,.hn-place.vide .hn-rang{color:var(--doux)}.hn-place.vide .hn-rang{box-shadow:inset 0 0 0 1.5px var(--doux)}
+.vitrine-liste li{box-shadow:inset 0 0 0 1px rgba(60,35,10,.25),0 2px 0 rgba(60,35,10,.35)}
 </style>
 
 <div class="accueil" id="accueil">
@@ -1603,7 +1630,7 @@ function cartePiege(motId, retour, prix = PRIX_PIEGE, retouche = null) {
       <small><label class="signer"><i>signé</i><input id="signeChamp" maxlength="${PSEUDO_MAX}" autocomplete="nickname" aria-label="Ta signature" placeholder="ton nom" value="${esc(signatureProposee())}"></label><span class="compte" id="compte">${fx.length}/${F.max}</span></small></div>
     ${fm === "definition" ? `<div class="categories" role="radiogroup" aria-label="Catégorie de ton faux">${CATEGORIES.map(c => `<button type="button" role="radio" class="cat" data-cat="${c}" aria-checked="${c === catDefaut}">${c}</button>`).join("")}</div>` : ""}
     <div id="erreurPiege"></div>
-    <div class="ligne"><button class="bouton" type="button" id="passer" aria-label="Retour">${IC.croix}</button><button class="bouton piege" type="button" id="poser">${retouche ? "Retoucher" : "Mettre en vente"} <span class="prix">−${prix}${IC.ecu}</span></button></div>`;
+    <div class="ligne"><button class="bouton" type="button" id="passer" aria-label="Retour">${IC.croix}</button><button class="bouton piege" type="button" id="poser">${retouche ? "Enregistrer" : "Mettre en vente"} <span class="prix">−${prix}${IC.ecu}</span></button></div>`;
   const ta = document.getElementById("piegeTexte");
   const apercu = document.getElementById("apercu");
   // La catégorie choisie s'inscrit sur la carte du faux.
@@ -1841,7 +1868,7 @@ function atelier() {
       if (!I.barons.has(p.id)) b.push(`<button class="bouton baron" type="button" data-acte="baron" data-id="${esc(p.id)}" ${I.baronsMoi < BARONS_MAX && s >= PRIX_BARON ? "" : "disabled"} aria-label="Mettre en avant : montré en priorité pendant ${BARON_DUELS} duels, pour ${PRIX_BARON} écus${I.baronsMoi < BARONS_MAX ? "" : ", trois faux déjà en avant"}">${IC.baron} Mettre en avant · ${BARON_DUELS} duels${prixBtn(PRIX_BARON)}</button>`);
       b.push(`<button class="bouton" type="button" data-acte="retrait" data-id="${esc(p.id)}" aria-label="Ranger dans la réserve">${IC.bas} Réserve</button>`);
     }
-    b.push(`<button class="bouton" type="button" data-acte="retouche" data-id="${esc(p.id)}" ${s >= PRIX_RETOUCHE ? "" : "disabled"} aria-label="Retoucher pour ${PRIX_RETOUCHE} écus">${IC.plume}${prixBtn(PRIX_RETOUCHE)}</button>`, suppr);
+    b.push(`<button class="bouton" type="button" data-acte="retouche" data-id="${esc(p.id)}" ${s >= PRIX_RETOUCHE ? "" : "disabled"} aria-label="Éditer pour ${PRIX_RETOUCHE} écus">${IC.plume} Éditer${prixBtn(PRIX_RETOUCHE)}</button>`, suppr);
     return `<div class="actions-faux">${b.join("")}</div>`;
   };
   const carte = p => { const mot = S.mots.get(p.mot); return `<li class="${I.retire.has(p.id) ? "eteint" : ""}"><span class="m">${mot ? `<span class="lot-ic" aria-hidden="true">${IC[famille(mot)] || ""}</span>` : ""}${esc(mot ? titre(mot) : p.mot)}</span><span class="vt-texte">${esc(formater(p.texte, mot ? famille(mot) : "definition"))}</span>${jauge(p)}<span class="chips" style="justify-content:flex-start">${etat(p)}</span>${actions(p)}</li>`; };
@@ -2145,7 +2172,7 @@ function ficheBourse() {
     <ul class="fb-liste">
       ${ligne(`<span class="fb-duo"><i class="ko">${IC.croix}</i></span>`, "Dupé", MISES.map(P => montant(P.dupe, P.dupe ? "moins" : "nul")).join(""))}
       ${ligne(IC.plume, "Créer un faux", montant(-PRIX_PIEGE, "moins"))}
-      ${ligne(IC.plume, "Retoucher", montant(-PRIX_RETOUCHE, "moins"))}
+      ${ligne(IC.plume, "Éditer", montant(-PRIX_RETOUCHE, "moins"))}
       ${ligne(IC.baron, "Mettre en avant", montant(-PRIX_BARON, "moins"))}
       ${ligne(`<span class="fb-case"></span>`, "Place de vitrine", montant(-prixPlace(index().places + 1), "moins"))}
     </ul>
