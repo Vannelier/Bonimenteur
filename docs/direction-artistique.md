@@ -84,11 +84,10 @@ jetons (`ramasse`, demande de l'auteur, 09/12/2026) :
 | Temps | Juste | Dupé |
 |---|---|---|
 | 0,36 s | la pile saute | la pile tremble |
-| 0,56 s | la banque pose autant de jetons par-dessus (la mise double) | |
 | 0,72 s | | les jetons filent un à un vers la signature du faux |
 | 0,8 s | | le solde tremble et baisse |
 | 0,95 s | | la part du faussaire apparaît (« +2 ») |
-| 1 s | les jetons gagnés partent au solde, la mise reste sur la carte | |
+| 1 s | les jetons posés partent au solde (aucun jeton ajouté) | |
 | 1,3 s | le solde bondit et monte | |
 
 « Je crois » dupé ne coûte rien : le jeton tremble puis s'efface sur place (0,72 s),
