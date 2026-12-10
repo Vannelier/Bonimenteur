@@ -456,6 +456,20 @@ def test_duel_juge_par_le_serveur(client):
     assert client.post("/api/choix", json={"mot": "cacochyme", "k": 0}).status_code == 422
 
 
+def test_question_ouverte_revient(client):
+    """Recharger la page ne change pas la question : tant que le duel distribué n'est pas joué,
+    /api/donne le resert, quelle que soit la question demandée (10/12/2026)."""
+    client.get("/api/moi")
+    f1 = _faux_de(client, "sapajou")[0]
+    d1 = client.post("/api/donne", json={"mot": "sapajou", "piege": f1}).json()
+    assert d1["mot"] == "sapajou"
+    d2 = client.post("/api/donne", json={"mot": "cacochyme", "piege": _faux_de(client, "cacochyme")[0]}).json()
+    assert d2 == d1
+    # Jouée, elle laisse la place à la suivante.
+    assert _jouer(client, "sapajou", f1, False).status_code == 200
+    assert client.post("/api/donne", json={"mot": "cacochyme", "piege": _faux_de(client, "cacochyme")[0]}).json()["mot"] == "cacochyme"
+
+
 def test_a_la_volee_de_cote_et_suppression(client):
     """Un faux se crée sur le dernier duel joué, ou sur une question mise de côté (trois au plus) ;
     un faux supprimé sort de la vitrine et du jeu."""
