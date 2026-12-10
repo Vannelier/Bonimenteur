@@ -22,8 +22,14 @@ tête du `<style>` et bloc « Bonneteau ».
   suivie de sa part s'il a dupé (« signé *nom* +2 »). Plus de bulle au-dessus
   du plateau (demande de l'auteur, 09/12/2026).
 - La mise se pose sur la réponse (`pointer`) : une touche, un jeton, jusqu'à
-  trois (`MISES`, `docs/economie.md`) ; le palier s'affiche dessus (« J'en
-  suis sûr +2 −2 »). « Vérifier » lance le verdict.
+  trois (`MISES`, `docs/economie.md`). Sous les cartes, la réglette des trois
+  paliers (`reglette`) : jetons, nom, gain et perte ; le palier choisi en
+  relief, touchable lui aussi (10/12/2026, à la place du palier écrit sur la
+  carte). « Vérifier » lance le verdict.
+- Le solde est la bourse (`bourse`) : pastille noire, chiffre or, la même sur
+  tous les écrans ; la toucher ouvre sa fiche (`ficheBourse`) : la mise, ce
+  qui rapporte, ce qui coûte, en icônes et en chiffres. Les prix ne sont que
+  sur les boutons d'achat.
 - Fin de la ration : « À demain ! » et le compte à rebours (`aDemain`).
 - Matières : asphalte moucheté (fond), carton kraft cannelé (`--kraft`, le
   plateau de tous les écrans), réponses sur fond blanc, jetons rouges, bandeaux
@@ -92,47 +98,62 @@ en vert ou en rouge) et les boutons s'affichent d'un coup.
 ## Mise en page
 
 Celle de Discoverium : en-tête, onglets (Jouer, Atelier), le plateau, le bouton
-principal dans le premier écran. L'atelier a deux sous-onglets : Contrefaire,
-Sur le marché.
+principal dans le premier écran. L'atelier a deux sous-onglets : « Créer »
+(nombre de questions possibles) et « Ma vitrine » (faux en vente / places).
 
-Écran de duel : progression (une case par question, rouge si la vraie a été
-trouvée, noire si dupé) et solde ; la question ; les deux
-réponses ; « Vérifier ». Sous 700 px de haut, le tirage passe à droite de la question ;
+Écran de duel : progression (une case par question, verte si la vraie a été
+trouvée, noire si dupé) et bourse ; la question ; les deux
+réponses ; la réglette ; « Vérifier ». Sous 700 px de haut, le tirage passe à droite de la question ;
 sous 600 px, tout se resserre. Rien ne grandit au retournement (`#suite`
 réservé, 152 px).
 
 Mesuré le 10/12/2026 (Playwright), bas de « Vérifier » après une mise, pire cas
-de chaque thème (question, vraie et faux de départ les plus longs) : 554 px au
-plus à 390 × 664, 494 à 375 × 553, 564 à 360 × 640 (photo dans les trois cas,
-sans la bulle de l'auteur).
+de chaque thème (question, vraie et faux de départ les plus longs), réglette
+comprise : 589 px au plus à 390 × 664, 529 à 375 × 553, 599 à 360 × 640 (photo
+dans les trois cas).
 Sous 380 px de large, une question à côté d'un tirage passe en 16 px : à
-360 × 640, « Vérifier » finissait à 673 px. Écran de pose, bas de « Mettre en
-vente » : 470 px à 390 × 664, 439 à 375 × 553, 575 à 360 × 640 (09/12/2026).
+360 × 640, « Vérifier » finissait à 673 px. Écran d'écriture, bas de « Mettre
+en vente », pire cas par thème : 558 px à 390 × 664, 524 à 375 × 553, 596 à
+360 × 640 (définition dans les trois cas). Fiche de la bourse : 551 px de haut à
+390 × 664, 477 à 375 × 553.
 
 ## Accueil
 
 Même canevas que Discoverium, Snouff et Vocabulium (`CLAUDE.md` de Discoverium,
 « Accueil ») : décor, titre, « Trouve la vraie réponse. Invente les
-fausses. », explication en deux phrases, « Jouer » et « Atelier » côte à côte,
+fausses. », le jeu en trois étapes dessinées (« Mise sur la vraie », « Crée
+tes faux », « Chaque dupé te paie », 10/12/2026, à la place d'un paragraphe),
+« Jouer » et « Atelier » côte à côte,
 « Podium de la semaine » (experts et faussaires, trois places chacun), jauge des
-joueurs, « Nos autres jeux » en bas du premier écran, « Comment jouer » sous le
-bord. Décor : la vraie (coche) et la fausse (croix) réponse de « sapajou » sur le
+joueurs, « Nos autres jeux » en bas du premier écran, « Comment jouer » replié
+sous le bord. Décor : la vraie (coche) et la fausse (croix) réponse de « sapajou » sur le
 carton, deux jetons sur la vraie, rien d'animé.
 
 Mesuré le 10/12/2026, accueil vide : « Nos autres jeux » finit à 638 px sur 664
 (390 × 664), 537 sur 553 (375 × 553), 614 sur 640 (360 × 640) ; pas de
 défilement horizontal.
 
-## Atelier : lots tamponnés
+## Atelier : créer, la vitrine
 
-Contrefaire : une tuile par famille (nombre de pièces authentifiées), puis la liste
-des lots authentifiés de la famille, tamponnés « Authentifié » (vert). Les lots
-floués n'y figurent plus (26/11/2026 : leur ligne grisée n'apprenait rien, on ne les
-contrefait pas) ; une famille sans pièce authentifiée disparaît. Les lots déjà
-contrefaits sont sur le marché, pas dans la liste.
+Demande de l'auteur, 10/12/2026 : « on est un peu perdu sur le fait de gagner ou
+perdre des pièces, le fait de pouvoir créer un faux, l'atelier à faux, la
+vitrine ». Montré, pas écrit :
+
+| Écran | Ce qu'on voit |
+|---|---|
+| verdict juste | « Créer un faux −15 » à côté de « Suivante » ; dupé, pas de bouton |
+| Créer | le cycle en quatre icônes (vraie trouvée › plume › joueur dupé › +écu), puis une seule liste : icône du thème, question, prix ; sans assez d'écus, la jauge et la liste grisée |
+| écrire un faux | la question, la vraie en petit (coche), puis la carte du faux (croix) où l'on écrit et signe ; catégories sur une ligne ; prix dans « Mettre en vente » |
+| faux en vente | la carte tamponnée « En vente », puis ce que paie un joueur dupé (+1, +2, +6) |
+| Ma vitrine | une petite carte par place (croix si un faux y est en vente, pointillé sinon), « + » et le prix d'une place au bout ; chaque faux : dupés (rouge), barre, démasqués, écus gagnés, ou « pas encore joué » |
+| bilan | une ligne par chose : vraies trouvées et écus, dupés par tes faux et écus, qui t'a dupé ; la bourse ; « Créer un faux » et le nombre de questions possibles |
+
+Les questions où l'on a été dupé n'y figurent pas (on ne contrefait que les
+pièces authentifiées, 26/11/2026) ; avant le 10/12/2026, une grille des thèmes
+précédait la liste, chaque ligne tamponnée « Authentifié ».
 
 Hors de portée : un bouton d'achat que les écus ne couvrent pas (Retoucher −5,
-Rééditer −25, +1 place −20, Contrefaire −10 ou −15) se fane — fond crème, texte
++1 place −20, Créer un faux −10 ou −15) se fane — fond crème, texte
 et prix gris, relief à plat (26/11/2026 ; avant, seul l'attribut `disabled` le
 disait, et le bouton gardait ses couleurs). Les gestes gratuits (Ranger,
 Remettre) gardent les leurs.
@@ -166,7 +187,7 @@ seulement `transform` et `opacity`, rien d'animé dans un SVG, rien sous
 
 Peu d'animations (05/12/2026, demande de l'auteur), et courtes : pliage du
 carton (une fois, 0,88 s), cartes données, jeton posé (0,18 s), retournement, jetons au
-verdict (1,5 s au plus), « En vente », place neuve de l'étal, jauge des
+verdict (1,5 s au plus), « En vente », place neuve de la vitrine, jauge des
 joueurs de l'accueil. Pas de fondu à l'ouverture d'un écran, pas de défilement
 animé.
 

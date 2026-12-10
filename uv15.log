@@ -1,0 +1,89 @@
+INFO:     Started server process [2830]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:40454 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40454 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40454 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40454 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:40480 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40480 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/choix HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/choix HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/choix HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/choix HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /proches/p28.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "PUT /api/pseudo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/pieges HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/choix HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/choix HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /photos/chaufferette.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/choix HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/choix HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/choix HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/choix HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/choix HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/choix HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/choix HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/choix HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "POST /api/choix HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40466 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46898 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46898 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46898 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46914 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46898 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46926 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46926 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46914 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56756 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56756 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56772 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56756 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56756 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56778 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56778 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56772 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32890 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32890 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32900 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32890 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32890 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:32902 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32902 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32900 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32900 - "GET /photos/garabit.jpg HTTP/1.1" 200 OK

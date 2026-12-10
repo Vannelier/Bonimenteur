@@ -1,0 +1,184 @@
+INFO:     Started server process [1181]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:57160 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57160 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57160 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57384 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57160 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57388 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57388 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57384 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57384 - "GET /photos/liberte-paris.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57402 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57402 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57402 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57406 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57410 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57402 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57406 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57406 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57406 - "GET /photos/liberte-paris.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57420 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57420 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57420 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57420 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57424 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57430 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57430 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57420 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57420 - "GET /photos/liberte-paris.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57218 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57218 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57230 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57218 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57218 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57232 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57232 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57232 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57242 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57242 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57256 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57242 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57272 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57242 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57242 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57242 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55666 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55666 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55666 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55676 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55666 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55686 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55686 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55686 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55696 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55696 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55702 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55696 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55710 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55696 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55696 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55702 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55728 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55728 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55736 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55728 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55748 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55728 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55748 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55736 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55736 - "GET /photos/montparnasse.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37046 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37046 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37046 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37060 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37046 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:37062 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37062 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37060 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37060 - "GET /proches/p7.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37062 - "GET /proches/p5.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37046 - "GET /proches/p14.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37122 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37122 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37130 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37132 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:37122 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37144 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37144 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37130 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37130 - "GET /photos/garabit.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48042 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48042 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48042 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48048 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48042 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:48050 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48050 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48048 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48048 - "GET /proches/p7.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48042 - "GET /proches/p14.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48050 - "GET /proches/p5.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48110 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48110 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48110 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48112 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48110 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:48120 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48120 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48112 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48134 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48134 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48136 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48134 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48134 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:48142 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48142 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48142 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48134 - "GET /proches/p14.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48136 - "GET /proches/p5.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48142 - "GET /proches/p7.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50718 - "GET /proches/p8.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50734 - "GET /proches/p4.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50812 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50812 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50820 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50812 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50834 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50848 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50848 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50820 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57586 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57586 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57586 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57588 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57586 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57592 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57592 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57588 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57588 - "GET /proches/p5.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44250 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44250 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44262 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44250 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44264 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:44268 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44268 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44262 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44262 - "GET /proches/p7.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44268 - "GET /proches/p5.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44306 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44306 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44306 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44310 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44306 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:44326 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44326 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44310 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44310 - "GET /proches/p7.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44390 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44390 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44404 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44390 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44416 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:44424 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44424 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44404 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44424 - "GET /proches/p5.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44404 - "GET /proches/p7.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44390 - "GET /proches/p8.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36324 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36324 - "GET /serveur.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36324 - "GET /proches/index.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36336 - "GET /communes.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36344 - "GET /api/moi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36324 - "GET /donnees.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36344 - "GET /api/etat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36336 - "POST /api/donne HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36336 - "GET /proches/p5.json HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1181]
