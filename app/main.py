@@ -557,6 +557,22 @@ def agir(a: Acte, request: Request):
 class Donne(BaseModel):
     mot: str
     piege: str
+    defi: str = ""   # code du défi joué, s'il y en a un : ses lots ne passent pas par la donne ouverte
+
+
+def _donne_ouverte(j: str, faux: dict) -> str | None:
+    """La question distribuée au joueur et pas encore jouée (la plus récente) : elle revient tant
+    qu'il n'y a pas répondu. Sans ça, recharger la page tirait une autre question (10/12/2026)."""
+    for r in db.execute("SELECT mot, piege FROM donnes d WHERE joueur = ? AND NOT EXISTS (SELECT 1 FROM choix c "
+                        "WHERE c.joueur = d.joueur AND c.mot = d.mot) ORDER BY t DESC", (j,)):
+        if r["mot"] in QUESTIONS and r["piege"] in faux:
+            return r["mot"]
+    return None
+
+
+def _lot_du_defi(code: str, piege: dict | None) -> bool:
+    """Le faux demandé est-il de l'auteur du défi joué ? Un défi sert ses propres lots."""
+    return bool(piege) and piege["auteur"] == _defi(code).get(code, {}).get("auteur")
 
 
 @app.post("/api/donne")
@@ -564,16 +580,22 @@ def donner(d: Donne, request: Request):
     """Distribue un duel : la vraie et un faux, mélangés, sans dire lequel est vrai. Le faux est
     choisi par la page (mêmes règles qu'avant : adverses, opposer) ; la donne est gardée, et la
     même revient si on la redemande, pour qu'on ne puisse pas croiser deux donnes et trouver
-    la vraie, le texte commun aux deux."""
+    la vraie, le texte commun aux deux. Une question distribuée et pas jouée revient d'abord
+    (`_donne_ouverte`), quelle que soit celle demandée : la réponse dit laquelle (`mot`)."""
     j = _joueur(request)
     _limiter(request, "ecriture")
     if d.mot not in QUESTIONS:
         raise HTTPException(404, "question inconnue")
     with _verrou:
+        tous = {f["id"]: f for f in _tous_les_faux()}
+        if not _lot_du_defi(d.defi, tous.get(d.piege)):
+            ouverte = _donne_ouverte(j, tous)
+            if ouverte and ouverte != d.mot:
+                d = Donne(mot=ouverte, piege="")
         if db.execute("SELECT 1 FROM choix WHERE joueur = ? AND mot = ?", (j, d.mot)).fetchone():
             raise HTTPException(409, "question déjà jouée")
         r = db.execute("SELECT piege, vrai FROM donnes WHERE joueur = ? AND mot = ?", (j, d.mot)).fetchone()
-        faux = {f["id"]: f for f in _tous_les_faux() if f["mot"] == d.mot}
+        faux = {i: f for i, f in tous.items() if f["mot"] == d.mot}
         if r and r["piege"] in faux:
             piege, vrai = r["piege"], r["vrai"]
         else:
@@ -585,7 +607,7 @@ def donner(d: Donne, request: Request):
     q, f = QUESTIONS[d.mot], faux[piege]
     pieces = [{"texte": f["texte"], "categorie": f.get("categorie") or q.get("categorie")}]
     pieces.insert(vrai, {"texte": q["vraie"], "categorie": q.get("categorie")})
-    return {"piege": piege, "auteur": f["auteur"], "pieces": pieces}
+    return {"mot": d.mot, "piege": piege, "auteur": f["auteur"], "pieces": pieces}
 
 
 class Choix(BaseModel):

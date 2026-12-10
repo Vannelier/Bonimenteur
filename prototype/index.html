@@ -1344,17 +1344,23 @@ function adversaire(I, ps) {
 
 
 async function question(motId, I, piegeImpose = null) {
-  const m = S.mots.get(motId);
+  let m = S.mots.get(motId);
   let piege = piegeImpose || opposer(I, adverses(I, motId));
-  const f = famille(m);
+  let f = famille(m);
   let options;
   if (window.__site) {
     /* Sur le site, le serveur distribue le duel (/api/donne) : deux pièces dans un ordre qu'il
        garde, sans dire laquelle est vraie ; il juge le choix (repondre). La page ne reçoit plus
-       les vraies réponses des questions non jouées (docs/audit.md, « Le duel côté serveur »). */
+       les vraies réponses des questions non jouées (docs/audit.md, « Le duel côté serveur »).
+       Une question distribuée et pas jouée revient d'abord (r.mot) : recharger ne la change pas. */
     let r = null;
-    try { r = await fetch("/api/donne", { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ mot: motId, piege: piege.id }) }).then(x => x.ok ? x.json() : null); } catch (e) { r = null; }
+    const corps = { mot: motId, piege: piege.id, ...(serie.defi ? { defi: serie.defi.code } : {}) };
+    try { r = await fetch("/api/donne", { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corps) }).then(x => x.ok ? x.json() : null); } catch (e) { r = null; }
     if (!r) { vusLocal.add(motId); serie.enCours = null; return suite(); }
+    if (r.mot && r.mot !== motId && S.mots.has(r.mot)) {
+      motId = r.mot; m = S.mots.get(motId); f = famille(m); serie.derniere = f;
+      piege = S.pieges.find(p => p.id === r.piege) || {};
+    }
     piege = { ...piege, id: r.piege, auteur: r.auteur };
     options = r.pieces.map((x, i) => ({ id: "piece" + i, texte: formater(x.texte, f), categorie: x.categorie }));
   } else options = melange([{id: "vrai", texte: formater(m.vraie, f), categorie: m.categorie}, {id: piege.id, texte: formater(piege.texte, f), auteur: piege.auteur, categorie: piege.categorie || m.categorie}]);
