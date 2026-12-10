@@ -89,6 +89,12 @@ CI : `.github/workflows/tests.yml` lance `pytest -q` sur chaque PR.
   des phrases d'explication.
 - Plateau de carton (`docs/direction-artistique.md`) : réponses sur fond blanc, coche et croix
   au verdict, jetons posés sur la réponse, signature du faux (et sa part s'il a dupé) au verdict.
+- Contraste et lisibilité (demande de l'auteur, 10/12/2026) : texte à 4,5:1 au moins sur son fond
+  réel (kraft compris), 3:1 pour un contour ou une icône utile (WCAG AA). Pas de texte à lire au
+  feutre à même le kraft : sur une étiquette ou une carte papier. Un bouton clair posé sur du papier
+  a un bord. Un élément hors de portée garde son texte lisible (pas d'opacité sur le texte). Une
+  action a un nom court (« Éditer »), pas une icône seule. Mesurer avant/après
+  (`docs/direction-artistique.md`, « Contrastes »).
 - Mise en page et règles d'animation communes aux trois autres jeux
   (`CLAUDE.md` de Discoverium : « Animations », « Mise en page mobile :
   vérifier le pire cas »). Mesurer à 390 × 664, 375 × 553, 360 × 640.
