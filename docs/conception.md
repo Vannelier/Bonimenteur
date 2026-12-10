@@ -22,14 +22,15 @@ règle, aucun prix.
 |---|---|
 | duel | deux réponses sur le plateau, « ? » au coin ; la question au feutre ; « Suivante » |
 | vraie réponse, faux | coche et « Vraie » ; croix, texte barré, « signé *nom* » |
-| mise | jetons posés sur la réponse : « Je crois », « J'en suis sûr », « Main au feu » ; « Vérifier » |
+| mise | jetons posés sur la réponse ; réglette des trois paliers : « Je crois », « J'en suis sûr », « Main au feu » ; « Vérifier » |
+| solde | la bourse (pastille noire) ; la toucher : gains et dépenses |
 | bonne réponse | « Bien vu ! », « C'est la vraie ! » |
 | mauvaise réponse | « Dupé ! », « C'était le faux. » ; les jetons filent vers la signature du faux |
 | auteur du faux | au verdict, « signé *nom* » sous le faux, et sa part s'il a dupé |
 | tournée de 15 duels | ration ; à la fin, « À demain ! » et le compte à rebours |
-| onglets | Jouer, Atelier ; dans l'atelier : Contrefaire, Sur le marché |
-| poser un faux | « Mettre en vente » ; le faux posé sur le plateau, « En vente » |
-| gestes sur un faux | « Ranger », « En réserve », « Remettre » ; « Retoucher » ; « Mettre en avant · 10 duels » (baron dans le code) ; contesté : Retiré du marché |
+| onglets | Jouer, Atelier ; dans l'atelier : Créer, Ma vitrine |
+| poser un faux | « Créer un faux », « Mettre en vente » ; le faux posé sur le plateau, « En vente » |
+| gestes sur un faux | « Ranger », « En réserve », « Remettre » ; « Retoucher » ; « Mettre en avant · 10 duels » (baron dans le code) ; contesté : Retiré |
 | plus vrai que nature | Pièce de maître |
 | victimes depuis la dernière visite | « Tes faux ont trouvé preneur » |
 | arbitre | « Trop proche de l'original. » |
@@ -135,7 +136,7 @@ Faussaires, 20 premiers et ta place. Classé sans pseudo : « Signe ton nom ».
 
 ## Défi par lien
 
-Décidé le 25/11/2026. Dès 3 faux en vente (`DEFI_MIN`), « Sur le marché »
+Décidé le 25/11/2026. Dès 3 faux en vente (`DEFI_MIN`), « Ma vitrine »
 propose « Défier un ami » ; avant, le bouton est grisé avec la jauge (« 2/3 »).
 Le lien (`?defi=CODE`, code tiré au hasard, 8 caractères) ouvre une invitation
 (« Mlle Rubicon te met au défi », nombre de pièces), puis une tournée sur les lots
@@ -181,7 +182,7 @@ la pose (423 si pleine), actes payants déduits du solde.
   le serveur).
 - Pseudo : un seul par joueur (décision de l'auteur, 23/11/2026). Chaque faux se
   signe au moment de la pose, signature préremplie avec le pseudo ; la changer
-  change le pseudo partout. Modifiable aussi dans « Sur le marché », ligne « Signé »
+  change le pseudo partout. Modifiable aussi dans « Ma vitrine », ligne « Signé »
   (2 à 16 caractères : la signature, en 22 px, tient sur une ligne de pièce à 360 px). Une signature libre par faux casserait le lien entre le
   joueur et ses faux, et permettrait de signer du nom d'un autre.
 - Signalement discret sous chaque duel : un faux dit vrai, la vraie réponse

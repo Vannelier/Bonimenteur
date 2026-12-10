@@ -177,7 +177,7 @@ label{font:700 12px/1.4 var(--titre);letter-spacing:.14em;text-transform:upperca
 .etal .plus-place{min-height:40px;padding:3px 10px;width:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font-size:13px;line-height:1.1}
 .etal .plus-place .prix{position:static;margin:0;font-size:12px}
 .etal .cases-etal i.a-venir{border-color:var(--ecu);border-style:solid;background:rgba(154,116,36,.18)}
-.etal .cases-etal i.neuve{border-color:var(--ecu)}
+.etal .cases-etal i.neuve,.vt-cases i.neuve{border-color:var(--ecu)}
 .confirm-place{position:fixed;inset:0;z-index:50;background:rgba(13,23,18,.72);display:flex;align-items:center;justify-content:center;padding:16px}
 .confirm-carte{width:min(340px,100%);background:var(--papier,#f6f0e0);border:1.5px solid var(--trait);border-radius:4px;padding:18px 16px;display:flex;flex-direction:column;gap:16px;box-shadow:0 12px 40px rgba(0,0,0,.4)}
 .confirm-carte h2{margin:0;text-align:center}
@@ -186,7 +186,7 @@ label{font:700 12px/1.4 var(--titre);letter-spacing:.14em;text-transform:upperca
 .confirm-carte .ligne .prix{position:static;margin-left:6px}
 .signature-bas{margin-top:6px;padding-top:10px;border-top:1px dashed var(--trait)}
 @media (prefers-reduced-motion:no-preference){
-  .etal .cases-etal i.neuve{animation:place-neuve .55s .1s cubic-bezier(.2,1.4,.5,1) both}
+  .etal .cases-etal i.neuve,.vt-cases i.neuve{animation:place-neuve .55s .1s cubic-bezier(.2,1.4,.5,1) both}
   @keyframes place-neuve{from{opacity:0;transform:translateY(-16px) scale(1.9)}to{opacity:1;transform:none}}}
 .alerte{border:1.5px dashed var(--rouge);border-radius:3px;padding:12px;font-size:14px;margin:0;color:var(--rouge);background:#fbefe9}
 .jauge-ecus{display:flex;align-items:center;gap:8px}
@@ -280,7 +280,8 @@ label{font:700 12px/1.4 var(--titre);letter-spacing:.14em;text-transform:upperca
 .sous-saisie .signer{flex:1;margin:0;justify-content:flex-start}
 .sous-saisie #signeChamp{width:auto;flex:1;min-width:0}
 .sous-saisie .compte{margin:0;flex:none}
-@media (max-height:700px){.carte:has(#piegeTexte) .lot{display:none}}
+/* Écrire un faux : la question reste visible (10/12/2026 ; masquée avant sous 700 px), en plus petit. */
+@media (max-height:700px){.carte:has(#piegeTexte) .question-lot{font-size:16px;line-height:1.2}.carte:has(#piegeTexte) .polaroid img{width:84px;height:56px}}
 @media (max-height:600px){
   .carte:has(#piegeTexte){gap:8px}
   .cat{min-height:30px;padding:0 9px;font-size:14px}
@@ -492,7 +493,7 @@ label{color:var(--encre)}
 /* Progression : une petite case par question, rouge (vraie trouvée) ou noire (dupé). */
 .progres{gap:3px}
 .progres i{height:14px;border-radius:2px;background:rgba(251,250,244,.35);outline:0;box-shadow:inset 0 0 0 1px rgba(60,35,10,.3)}
-.progres i.v{background:var(--rouge);box-shadow:none}.progres i.f{background:var(--sombre);box-shadow:none}
+.progres i.v{background:var(--bon);box-shadow:none}.progres i.f{background:var(--sombre);box-shadow:none}
 .score{color:var(--encre)}
 /* La question, au feutre sur le carton ; la photo, un tirage scotché. */
 .lot{flex-direction:column;align-items:stretch;gap:10px;margin:0}
@@ -514,9 +515,6 @@ label{color:var(--encre)}
 .c-coin svg{display:block;width:20px;height:20px}
 .c-cat{display:block;font:italic 400 14px/1.2 var(--texte);color:#6b5d4a}
 .c-texte{display:block}
-.c-palier{display:inline-flex;align-items:center;gap:8px;padding:4px 8px;border-radius:6px;background:var(--sombre);color:var(--papier);font:800 12px/1 var(--texte)}
-.c-palier:empty{display:none}
-.c-palier .plus{color:#8fd19e}.c-palier .moins{color:#ff8a7a}.c-palier .nul{color:#b9b2a3}
 .c-jetons{position:absolute;right:12px;bottom:10px;display:flex;flex-direction:column-reverse;align-items:center}
 .c-jetons i{display:block;width:34px;height:11px;margin-top:-4px;border-radius:50%;background:var(--rouge);box-shadow:0 3px 0 #8f2418}
 .carte-jeu small{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;font-size:13px}
@@ -552,12 +550,138 @@ label{color:var(--encre)}
 .carte-jeu.vendu small{width:100%;justify-content:space-between;margin-top:4px}
 .carte-jeu.vendu .signe-faux{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .signe-faux{color:var(--piege)}
+/* La réglette de mise, sous les cartes. */
+.reglette{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.rg{display:flex;align-items:center;gap:6px;min-height:48px;padding:4px 6px;border:0;border-radius:10px;background:rgba(251,250,244,.45);color:var(--encre);cursor:pointer;
+  box-shadow:inset 0 0 0 1.5px rgba(60,35,10,.25);transition:transform .12s ease-out}
+.rg[aria-checked="true"]{background:var(--papier);box-shadow:inset 0 0 0 3px var(--rouge),0 4px 8px rgba(40,20,0,.3);transform:translateY(-2px)}
+.rg:disabled{opacity:.4;cursor:default}
+.rg .rg-jetons{flex:none;height:30px;justify-content:center}
+.rg-txt{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0}
+.rg-nom{font:800 11px/1.1 var(--texte);white-space:nowrap}
+.rg-ms{display:flex;gap:5px}.rg-ms .fb-m{min-width:0;font-size:13px}
+@media (max-width:380px){.rg{gap:4px;padding:4px}.rg-nom{font-size:10px}.rg .rg-jetons i{width:20px}}
+/* Créer un faux : le cycle, la liste des questions, la carte du faux qu'on écrit. */
+.cycle,.paie{display:flex;align-items:center;justify-content:center;gap:8px;padding:8px;border-radius:10px;background:rgba(21,21,21,.08)}
+.cycle i,.paie i{font:400 18px/1 var(--texte);color:rgba(21,21,21,.45);font-style:normal}
+.cy{display:inline-flex;align-items:center;justify-content:center;gap:1px;min-width:30px;height:30px;padding:0 4px;border-radius:8px;background:var(--papier);color:var(--encre);font:800 14px/1 var(--texte);box-shadow:0 1px 2px rgba(0,0,0,.2)}
+.cy .ic{width:18px;height:18px}
+.cy.ok{color:var(--bon)}.cy.dupe{color:var(--rouge)}.cy.gain{color:var(--bon)}.cy.gain .ic{color:var(--or)}
+.paie .fb-m{min-width:0;font-size:16px}.paie > .ic{width:20px;height:20px;color:var(--or)}
+.lot-at{gap:10px;border:0;border-radius:10px;background:var(--papier);box-shadow:0 2px 0 rgba(60,35,10,.35)}
+.lot-at:disabled{opacity:.5;cursor:default}
+.lot-ic{flex:none;display:inline-flex;color:var(--encre)}.lot-ic .ic{width:22px;height:22px}
+.lot-at .lot-titre{flex:1;min-width:0;font:600 15px/1.25 var(--texte)}
+.lot-at .prix,.bouton .prix,.vt-plus .prix{display:inline-flex;align-items:center;gap:2px;flex:none;font:800 13px/1 var(--texte);color:var(--rouge)}
+.lot-at .prix .ic,.bouton .prix .ic,.vt-plus .prix .ic{width:14px;height:14px;color:var(--or);margin:0}
+.ligne.direct .bouton.piege .prix{margin:0}
+.ligne.direct .bouton.piege{font-size:17px}
+.bouton.piege .prix{margin-left:6px;padding:3px 6px;border-radius:999px;background:var(--papier);font-family:var(--texte);color:var(--rouge)}
+.vide-creer{display:flex;justify-content:center;gap:10px;padding:8px}
+.vide-creer .mini{display:inline-flex;align-items:center;justify-content:center;width:56px;height:72px;border-radius:8px;background:#fff;box-shadow:0 3px 6px rgba(40,20,0,.3);transform:rotate(-4deg)}
+.vide-creer .mini + .mini{transform:rotate(5deg)}
+.vide-creer .ic{width:26px;height:26px}.vide-creer .c-vraie{color:var(--bon)}.vide-creer .c-faux{color:#1d1a20}
+.carte-jeu.ecrire{min-height:0;cursor:text;box-shadow:0 4px 8px rgba(40,20,0,.3),inset 0 0 0 2px var(--rouge)}
+.c-saisie{display:block;width:100%;min-height:50px;margin:0;padding:0 0 2px;border:0;border-bottom:1.5px dashed rgba(21,21,21,.3);border-radius:0;background:transparent;
+  font:600 18px/1.35 var(--texte);font-style:normal;color:var(--encre);resize:none;box-shadow:none;outline:0}
+.c-saisie::placeholder{color:rgba(21,21,21,.38);font-weight:500}
+.carte-jeu.ecrire small{width:100%;justify-content:space-between}
+.carte-jeu.ecrire .signer{display:flex;align-items:center;gap:4px;margin:0;flex:1;min-width:0}
+.carte-jeu.ecrire .signer i{font:italic 400 12px var(--texte);color:var(--doux)}
+.carte-jeu.ecrire #signeChamp{flex:1;min-width:0;max-width:180px;padding:0;border:0;border-bottom:1px dotted rgba(21,21,21,.3);background:transparent;font:700 20px/1.1 "Caveat",cursive;color:var(--piege)}
+.carte-jeu.ecrire .compte{font-size:11px;color:var(--doux)}
+.carte-jeu.modele.c-vraie{min-height:0}
+/* Écrire un faux : la vraie en petit (elle sert de modèle), six catégories sur une ligne, le prix
+   dans le bouton sans le faire passer à la ligne (360 px de large). */
+.modele-vraie{padding-top:10px;padding-bottom:10px;font-size:15px;line-height:1.3;--r:1deg}
+.modele-vraie .c-coin{top:9px}
+.carte-jeu.ecrire{padding-top:10px;padding-bottom:8px}
+.carte:has(#piegeTexte) .categories{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin-top:0}
+.carte:has(#piegeTexte) .cat{min-height:34px;padding:0 2px;font-size:13px;border:0;border-radius:8px;background:rgba(251,250,244,.6)}
+.carte:has(#piegeTexte) .cat[aria-checked="true"]{background:var(--sombre);color:var(--papier)}
+.carte:has(#piegeTexte) .ligne .bouton.piege{white-space:nowrap;font-size:18px;padding-inline:8px}
+/* La vitrine : une petite carte par place, la place à acheter au bout ; le score de chaque faux. */
+.vitrine{display:flex;align-items:center;gap:8px;padding:10px;border-radius:10px;background:rgba(21,21,21,.1)}
+.vt-cases{flex:1;display:flex;flex-wrap:wrap;gap:6px}
+.vt-cases i{display:inline-flex;align-items:center;justify-content:center;width:26px;height:34px;border:1.5px dashed rgba(21,21,21,.4);border-radius:4px}
+.vt-cases i.pleine{border:0;background:#fff;color:#1d1a20;box-shadow:0 2px 3px rgba(40,20,0,.3)}
+.vt-cases i .ic{width:14px;height:14px}
+.vt-cases i.a-venir{border:1.5px solid var(--ecu);background:rgba(154,116,36,.18);color:var(--ecu);font:800 16px/1 var(--texte)}
+.confirm-carte .vitrine .nb-etal{font:800 14px/1 var(--texte)}
+.vt-plus{flex:none;display:flex;flex-direction:column;align-items:center;gap:2px;min-width:52px;min-height:44px;padding:4px 6px;border:1.5px dashed var(--ecu);border-radius:6px;background:rgba(251,250,244,.5);cursor:pointer}
+.vt-plus b{font:800 18px/1 var(--texte);color:var(--ecu)}
+.vt-plus:disabled{opacity:.45;cursor:default}
+.vitrine-liste li{border:0;border-radius:10px;background:var(--papier);box-shadow:0 2px 0 rgba(60,35,10,.35)}
+.vitrine-liste .m{display:flex;align-items:center;gap:6px;font:700 12px/1.25 var(--texte);letter-spacing:.06em;color:var(--doux)}
+.vitrine-liste .m .ic{width:16px;height:16px}
+.vt-texte{font:600 16px/1.35 var(--texte)}
+.score-faux{display:flex;align-items:center;gap:8px;font:800 15px/1 var(--texte);font-variant-numeric:tabular-nums}
+.score-faux .ic{width:16px;height:16px}
+.score-faux .sf-d{display:inline-flex;align-items:center;gap:3px;color:var(--rouge)}
+.score-faux .sf-v{display:inline-flex;align-items:center;gap:3px;color:var(--doux)}
+.score-faux .barre{flex:1;height:8px;border-radius:4px;background:rgba(21,21,21,.15);overflow:hidden}
+.score-faux .barre i{display:block;height:100%;background:var(--rouge);transform-origin:left}
+.score-faux .sf-e{display:inline-flex;align-items:center;gap:2px;color:var(--bon)}.score-faux .sf-e .ic{color:var(--or)}
+.score-faux.attente{gap:6px;font:600 13px/1 var(--texte);color:var(--doux)}
+.chip.vente{color:var(--rouge);border-color:rgba(179,50,42,.45);font-size:12px}
+/* Bilan : une ligne par chose, icône, nom, nombre, écus. */
+.bilan-lignes{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.bilan-lignes li{display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 10px;border-radius:10px;background:var(--papier);box-shadow:0 2px 0 rgba(60,35,10,.35)}
+.bl-nom{flex:1;min-width:0;font:600 14px/1.2 var(--texte)}
+.bilan-lignes b{font:800 17px/1 var(--texte);font-variant-numeric:tabular-nums}
+.bilan-lignes .bl-qui{font:700 22px/1 "Caveat",cursive;color:var(--rouge)}
+.bl-gain{display:inline-flex;align-items:center;gap:2px;min-width:3.4em;justify-content:flex-end;font:800 17px/1 var(--texte)}
+.bl-gain .ic{width:16px;height:16px;color:var(--or)}
+.bl-gain.plus{color:var(--bon)}.bl-gain.moins{color:var(--rouge)}.bl-gain.nul{color:var(--doux)}
+.bl-bourse{display:flex;justify-content:center}
+.bouton .nb{display:inline-block;margin-left:6px;padding:2px 7px;border-radius:999px;background:var(--papier);color:var(--rouge);font:800 13px/1.2 var(--texte)}
+/* Accueil : le jeu en trois étapes. */
+.etapes{list-style:none;margin:4px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%;max-width:380px;counter-reset:etape}
+.etapes li{display:flex;flex-direction:column;align-items:center;gap:6px;counter-increment:etape}
+.etapes b{font:400 15px/1.15 var(--feutre);color:var(--papier);text-align:center}
+.etapes b::before{content:counter(etape);display:block;margin:0 auto 3px;width:18px;height:18px;border-radius:50%;background:var(--or);color:#2a210a;font:800 11px/18px var(--texte)}
+.et-ic{position:relative;display:flex;align-items:center;justify-content:center;width:64px;height:54px}
+.et-carte{position:relative;display:flex;align-items:center;justify-content:center;width:40px;height:50px;border-radius:6px;background:#fff;box-shadow:0 3px 6px rgba(0,0,0,.4);transform:rotate(-4deg)}
+.et-carte svg{width:22px;height:22px}.et-carte.ok{color:var(--bon)}.et-carte.ko{color:#1d1a20;transform:rotate(3deg)}
+.et-jetons{position:absolute;right:-8px;bottom:-4px;display:flex;flex-direction:column-reverse}
+.et-jetons i{display:block;width:20px;height:7px;margin-top:-2px;border-radius:50%;background:var(--rouge);box-shadow:0 2px 0 #8f2418}
+.et-plume{position:absolute;right:2px;top:0;width:26px;height:26px;color:var(--or);transform:rotate(10deg)}
+.et-joueur{width:34px;height:34px;color:#ff8a7a}
+.et-piece{position:absolute;right:4px;bottom:4px;display:flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--or);color:#2a210a;font:800 15px/1 var(--texte);box-shadow:0 2px 0 #7a5a10}
+/* La bourse (solde) : un bouton, pièce d'or et chiffre ; sa fiche des gains et des dépenses. */
+.chip.bourse{cursor:pointer;min-height:30px;padding:3px 10px;border:0;border-radius:999px;background:var(--sombre);color:#f3d27a;font-size:15px;box-shadow:0 2px 0 #000}
+.chip.bourse .ic{color:var(--or)}
+.fiche-bourse{gap:8px;padding:16px 14px;background:var(--papier);border:0;border-radius:14px}
+.fb-solde{align-self:center;display:inline-flex;align-items:center;gap:4px;padding:4px 14px;border-radius:999px;background:var(--sombre);color:#f3d27a;font:700 24px/1.2 var(--texte)}
+.fb-solde .ic{width:22px;height:22px;color:var(--or)}
+.fb-titre{margin:6px 0 0;font:800 11px/1 var(--texte);letter-spacing:.14em;text-transform:uppercase;color:var(--doux)}
+.fb-titre.plus{color:var(--bon)}.fb-titre.moins{color:var(--rouge)}
+.fb-paliers{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.fb-pal{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;border-radius:8px;background:rgba(21,21,21,.06)}
+.fb-jetons,.rg-jetons{display:flex;flex-direction:column-reverse;align-items:center;height:26px;justify-content:flex-start}
+.fb-jetons i,.rg-jetons i{display:block;width:24px;height:8px;margin-top:-3px;border-radius:50%;background:var(--rouge);box-shadow:0 2px 0 #8f2418}
+.fb-pal .fb-m{font-size:14px}
+.fb-liste{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.fb-liste li{display:flex;align-items:center;gap:8px;min-height:30px}
+.fb-ic{flex:none;display:inline-flex;align-items:center;justify-content:center;width:26px;color:var(--encre)}
+.fb-ic .ic{width:20px;height:20px}
+.fb-duo i{display:inline-flex;width:22px;height:22px;align-items:center;justify-content:center;border-radius:5px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25)}
+.fb-duo i .ic{width:15px;height:15px}.fb-duo .ok{color:var(--bon)}.fb-duo .ko{color:#1d1a20}
+.fb-case{display:block;width:14px;height:20px;border:1.5px dashed rgba(21,21,21,.5);border-radius:2px}
+.fb-nom{flex:1;min-width:0;font:600 14px/1.2 var(--texte)}
+.fb-ms{display:flex;align-items:center;gap:6px}
+.fb-m{min-width:2.1em;text-align:right;font:800 14px/1 var(--texte);font-variant-numeric:tabular-nums}
+.fb-m.plus{color:var(--bon)}.fb-m.moins{color:var(--rouge)}.fb-m.nul{color:var(--doux)}
+.fb-ou{font-size:11px;color:var(--doux)}
+.fiche-bourse .bouton{margin-top:6px}
+.confirm-place{overflow-y:auto}
+@media (max-height:600px){.fiche-bourse{gap:5px;padding:10px 12px}.fb-liste li{min-height:26px}.fb-solde{font-size:20px}.fiche-bourse .bouton{min-height:44px}}
 /* Fin de la ration : « À demain ! » et le compte à rebours. */
 .a-demain{display:flex;flex-direction:column;align-items:center;gap:10px;padding:14px 12px;border-radius:12px;background:var(--sombre);color:var(--papier)}
 .g-titre{font:400 30px/1 var(--feutre)}
 .g-rebours{display:flex;align-items:center;gap:8px;font:800 30px/1 var(--texte);font-variant-numeric:lining-nums tabular-nums}
 .g-rebours .ic{width:24px;height:24px;color:rgba(244,239,228,.6)}
-.cases i{border-radius:2px;outline:0;background:var(--sombre)}.cases i.v{background:var(--rouge)}
+.cases i{border-radius:2px;outline:0;background:var(--sombre)}.cases i.v{background:var(--bon)}
 .etal .cases-etal i{border-color:rgba(21,21,21,.45)}.etal .cases-etal i.pleine{background:var(--rouge);border-color:var(--rouge)}
 /* Accueil : la vraie et la fausse réponse d'une même question, deux jetons sur la vraie. */
 .accueil{color:var(--papier)}
@@ -686,7 +810,12 @@ label{color:var(--encre)}
     </div>
     <h1 class="logo">Bonimenteur</h1>
     <p class="tagline">Trouve la vraie réponse. Invente les fausses.</p>
-    <p class="recap">Deux réponses : l'une est vraie, l'autre inventée par un joueur. Mise sur la bonne, puis écris tes propres faux pour <b>piéger les autres</b>.</p>
+    <!-- Le jeu en trois étapes, en images (10/12/2026, à la place d'un paragraphe). -->
+    <ol class="etapes">
+      <li><span class="et-ic"><span class="et-carte ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5 10-11"/></svg><span class="et-jetons"><i></i><i></i></span></span></span><b>Mise sur la vraie</b></li>
+      <li><span class="et-ic"><span class="et-carte ko"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span><svg class="et-plume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4C12 4 7 9 5.5 16.5L4 20"/><path d="M20 4c0 7-4.5 11.5-12 12.5"/><path d="M9 12.5h5"/></svg></span><b>Crée tes faux</b></li>
+      <li><span class="et-ic"><svg class="et-joueur" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="currentColor"/><path fill="currentColor" d="M4 20.5c0-4.2 3.6-7 8-7s8 2.8 8 7z"/></svg><span class="et-piece">+</span></span><b>Chaque dupé te paie</b></li>
+    </ol>
     <!-- Deux boutons côte à côte, comme « Jouer » et « Multijoueur » de Snouff et Vocabulium. -->
     <div class="menu-play"><button class="bouton plein" type="button" id="jouer">Jouer</button><button class="bouton atelier-acc" type="button" id="versAtelierAcc">Atelier</button></div>
     <div class="podium-semaine">
@@ -713,7 +842,7 @@ label{color:var(--encre)}
       <a class="cross-promo" href="https://snouff.fr" target="_blank" rel="noopener">Snouff</a>
     </div>
   </div>
-  <details class="home-about" open>
+  <details class="home-about">
     <summary>Comment jouer</summary>
     <ol class="regles">
       <li>Deux réponses : une vraie, une fausse écrite par un autre joueur. Mise sur la vraie : touche-la une, deux ou trois fois. Juste : <b>+1, +2 ou +3 écus</b> ; dupé : 0, −2 ou −6.</li>
@@ -796,6 +925,10 @@ let ajustement = 0;
 new MutationObserver(() => { cancelAnimationFrame(ajustement); ajustement = requestAnimationFrame(ajusterMots); }).observe($e, { childList: true });
 if (document.fonts) document.fonts.ready.then(ajusterMots);
 const signe = n => n < 0 ? "−" + -n : "+" + n;
+/* La bourse : le solde du joueur, même pastille sur tous les écrans ; la toucher ouvre la fiche des
+   gains et des dépenses (ficheBourse). Demande de l'auteur, 10/12/2026 : « on est un peu perdu sur
+   le fait de gagner ou perdre des pièces ». */
+const bourse = n => `<button class="chip ecu bourse" type="button" aria-label="Ton solde : ${n} écu${Math.abs(n) > 1 ? "s" : ""}. Gains et dépenses">${n}${IC.ecu}</button>`;
 const pastilleEcus = (n, signe = "") => `<span class="chip ecu" aria-label="${signe}${n} écu${Math.abs(n) > 1 ? "s" : ""}">${signe}${n}${IC.ecu}</span>`;
 /* Visionneuse : toucher une photo l'affiche en grand ; toucher n'importe où, × ou Échap la ferme. */
 function fermerVisionneuse() { const v = document.querySelector(".visionneuse"); if (v) { v.remove(); document.removeEventListener("keydown", echap); } }
@@ -1173,7 +1306,7 @@ function entete(q = serie.num + 1) {
   q = Math.min(q, totalSerie());
   // Progression et solde sur une ligne : le gain du lot est déjà dans le verdict (place gagnée pour
   // que « Lot suivant » reste dans l'écran sans que la carte grandisse).
-  return `<div class="haut entete ligne-haut"><div class="progres" role="img" aria-label="Lot ${q} sur ${totalSerie()}, ${serie.points} écus gagnés">${Array.from({length: totalSerie()}, (_, i) => `<i class="${caseDe(serie.traces[i])}"></i>`).join("")}</div>${pastilleEcus(solde(index()))}</div>`;
+  return `<div class="haut entete ligne-haut"><div class="progres" role="img" aria-label="Lot ${q} sur ${totalSerie()}, ${serie.points} écus gagnés">${Array.from({length: totalSerie()}, (_, i) => `<i class="${caseDe(serie.traces[i])}"></i>`).join("")}</div>${bourse(solde(index()))}</div>`;
 }
 
 // Le piège opposé à la vérité : le plus efficace, sauf 4 fois sur 10 un piège encore peu vu (sa chance).
@@ -1245,7 +1378,7 @@ const VRAIE = IC.ok, FAUX = IC.croix;
 // les deux cartes (charte, point 6).
 const entreeCarte = (m, categorie) => famille(m) !== "definition" ? "" :
   `<i class="c-cat">${esc([categorie || m.categorie, m.region, m.registre].filter(Boolean).join(", "))}</i>`;
-const carteJeu = (m, texte, categorie, coin = "?") => `<span class="c-coin" aria-hidden="true">${coin}</span>${entreeCarte(m, categorie)}<span class="c-texte">${esc(insecables(texte))}</span><span class="c-palier"></span><span class="c-jetons" aria-hidden="true"></span>`;
+const carteJeu = (m, texte, categorie, coin = "?") => `<span class="c-coin" aria-hidden="true">${coin}</span>${entreeCarte(m, categorie)}<span class="c-texte">${esc(insecables(texte))}</span><span class="c-jetons" aria-hidden="true"></span>`;
 // Typographie française : espace insécable après « et avant » : ; ! ? (le » ne part plus seul à la ligne).
 const insecables = s => String(s).replace(/« /g, "«\u00a0").replace(/ ([»:;!?])/g, "\u00a0$1");
 
@@ -1259,7 +1392,7 @@ function afficherDuel(motId, options, piege) {
   $e.innerHTML = `${entete()}
     ${lot(m, motId)}
     <div class="choix duel cartes">${options.map((o, k) => `<button class="carte-jeu" type="button" data-k="${k}" aria-label="Miser sur : ${esc(o.texte)}">${carteJeu(m, o.texte, o.categorie)}<small></small></button>`).join("")}</div>
-    <div id="suite"><button class="bouton plein retourne" type="button" id="retourne" disabled>Mise sur la vraie</button></div>`;
+    <div id="suite">${reglette()}<button class="bouton plein retourne" type="button" id="retourne" disabled>Touche la vraie</button></div>`;
   if (!cartonInstalle) {
     cartonInstalle = true;
     if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -1273,6 +1406,14 @@ function afficherDuel(motId, options, piege) {
     }
   }
   $e.querySelectorAll("[data-k]").forEach(b => b.onclick = () => pointer(motId, options, piege, +b.dataset.k));
+  $e.querySelectorAll(".rg").forEach(b => b.onclick = () => pointer(motId, options, piege, -1, +b.dataset.n));
+}
+/* La réglette de mise, sous les cartes : les trois paliers (jetons, gain si juste, perte si dupé),
+   le palier choisi en relief. On la touche, ou on touche la carte encore (1 → 2 → 3 → 1). Un palier
+   dont on ne pourrait pas payer la perte est grisé (MISES, docs/economie.md). */
+function reglette() {
+  const max = MISES.filter(x => solde(index()) >= -x.dupe).length;
+  return `<div class="reglette" role="radiogroup" aria-label="Ta mise">${MISES.map(P => `<button class="rg" type="button" role="radio" data-n="${P.n}" aria-checked="false" ${P.n > max ? "disabled" : ""} aria-label="${P.nom} : plus ${P.juste} si juste, ${P.dupe ? "moins " + -P.dupe : "rien"} si dupé"><span class="rg-jetons" aria-hidden="true">${jetons(P.n)}</span><span class="rg-txt"><span class="rg-nom">${P.nom}</span><span class="rg-ms">${montant(P.juste, "plus")}${montant(P.dupe, P.dupe ? "moins" : "nul")}</span></span></button>`).join("")}</div>`;
 }
 // Pile de jetons ; --i, le rang depuis le bas, décale les gestes de chacun.
 const jetons = (n, de = 0, cls = "") => Array.from({ length: n }, (_, j) => `<i class="${cls}" style="--i:${de + j};--j:${j}"></i>`).join("");
@@ -1280,17 +1421,20 @@ const jetons = (n, de = 0, cls = "") => Array.from({ length: n }, (_, j) => `<i 
    touche, un jeton : 1 = Je crois, 2 = J'en suis sûr, 3 = Main au feu, puis on revient à 1 ; un
    palier dont on ne pourrait pas payer la perte est sauté. Toucher l'autre carte y déplace la mise.
    « Retourne ! » lance le verdict. */
-function pointer(motId, options, piege, k) {
+function pointer(motId, options, piege, k, n = 0) {
   if (serie.repondu === motId) return;
   const s = solde(index()), max = MISES.filter(x => s >= -x.dupe).length;
   const p = serie.pose && serie.pose.mot === motId ? serie.pose : (serie.pose = { mot: motId, k: -1, n: 0 });
-  if (p.k === k) p.n = p.n % max + 1; else { p.k = k; p.n = 1; }
+  if (n) p.n = Math.min(n, max);
+  else if (p.k === k) p.n = p.n % max + 1; else { p.k = k; p.n = p.n || 1; }
   const P = palier(p.n);
+  $e.querySelectorAll(".rg").forEach(b => b.setAttribute("aria-checked", +b.dataset.n === p.n));
+  if (p.k < 0) return;            // palier choisi avant la carte : la carte viendra
+  k = p.k;
   $e.querySelectorAll("[data-k]").forEach(b => {
     const oui = +b.dataset.k === k;
     b.classList.toggle("pointee", oui); b.classList.toggle("pale", !oui); b.setAttribute("aria-pressed", oui);
     b.querySelector(".c-jetons").innerHTML = oui ? jetons(p.n) : "";
-    b.querySelector(".c-palier").innerHTML = oui ? `${P.nom} <b class="plus">+${P.juste}</b><b class="${P.dupe ? "moins" : "nul"}">${P.dupe ? "−" + -P.dupe : "0"}</b>` : "";
   });
   const r = document.getElementById("retourne");
   r.disabled = false; r.textContent = "Vérifier";
@@ -1356,7 +1500,7 @@ async function repondre(motId, options, piege, k, mise = 1) {
   serie.num++; serie.traces.push(juste ? 1 : 0);
   const fin = serie.num >= totalSerie();
   document.getElementById("suite").innerHTML = `<div class="verdict"><p class="dit">${replique(juste ? "juste" : "cru")}</p><span class="gain ${gain > 0 ? "plus" : gain < 0 ? "moins" : "nul"}" aria-label="${gain} écus, mise : ${P.nom}">${gain < 0 ? "−" + -gain : "+" + gain}${IC.ecu}</span></div>
-    <div class="ligne direct">${db ? `<button class="bouton piege" type="button" id="pieger" ${juste && solde(index()) >= PRIX_DIRECT && !index().etalPlein ? "" : "disabled"} aria-label="${!juste ? "Contrefaçon réservée aux pièces authentifiées" : index().etalPlein ? "Étal plein" : `Contrefaire ce lot pour ${PRIX_DIRECT} écus`}">Contrefaire <span class="prix">−${PRIX_DIRECT}${IC.ecu}</span></button>` : ""}<button class="bouton plein" type="button" id="suivant">${fin ? "Bilan" : "Suivante"}</button></div>
+    <div class="ligne direct">${db && juste ? `<button class="bouton piege" type="button" id="pieger" ${solde(index()) >= PRIX_DIRECT && !index().etalPlein ? "" : "disabled"} aria-label="${index().etalPlein ? "Créer un faux : vitrine pleine" : `Créer un faux sur cette question pour ${PRIX_DIRECT} écus`}">Créer un faux <span class="prix">−${PRIX_DIRECT}${IC.ecu}</span></button>` : ""}<button class="bouton plein" type="button" id="suivant">${fin ? "Bilan" : "Suivante"}</button></div>
     ${db ? `<div class="signal"><button class="lien" type="button" id="signaler">Signaler le lot</button><div id="raisons" hidden></div></div>` : ""}`;
   const pr = $e.querySelector(".progres"); if (pr) pr.remove();
   $e.querySelector(".entete").outerHTML = entete(serie.num);
@@ -1388,12 +1532,17 @@ async function repondre(motId, options, piege, k, mise = 1) {
   document.getElementById("suivant").focus({ preventScroll: true });
 }
 
-function enteteEcus(s, cout = PRIX_PIEGE) {
-  return `<div class="haut entete"><span class="chip ecu" aria-label="Un piège coûte ${cout} écus">${IC.piege} −${cout}${IC.ecu}</span>${pastilleEcus(s)}</div>`;
+// En-tête de l'atelier : la bourse seule, à droite ; les prix sont sur les boutons.
+function enteteEcus(s, gauche = "") {
+  return `<div class="haut entete"><span>${gauche}</span>${bourse(s)}</div>`;
 }
 // Réserve d'écus face au prix : une pièce pleine par écu possédé, vide sinon.
 const reserve = (s, cout = PRIX_PIEGE) => `<div class="jauge-ecus" role="img" aria-label="${Math.max(s, 0)} écus sur ${cout}"><span class="barre"><i style="transform:scaleX(${Math.min(Math.max(s, 0) / cout, 1)})"></i></span><span class="chip ecu">${Math.max(s, 0)}/${cout}${IC.ecu}</span></div>`;
 
+/* Le cycle du faussaire, sans phrase : vraie trouvée › faux écrit › joueur dupé › écus. */
+const cycle = () => `<div class="cycle" role="img" aria-label="Vraie trouvée, faux créé, joueur dupé, écus gagnés"><span class="cy ok">${IC.ok}</span><i aria-hidden="true">›</i><span class="cy">${IC.plume}</span><i aria-hidden="true">›</i><span class="cy dupe">${IC.joueur}</span><i aria-hidden="true">›</i><span class="cy gain">+${IC.ecu}</span></div>`;
+// Ce que rapporte un joueur dupé, selon sa mise (MISES).
+const paie = () => `<div class="paie" role="img" aria-label="Chaque joueur dupé te rapporte ${MISES.map(P => P.faussaire).join(", ")} écus selon sa mise"><span class="cy dupe">${IC.joueur}</span><i aria-hidden="true">›</i>${MISES.map(P => montant(P.faussaire, "plus")).join("")}${IC.ecu}</div>`;
 /* Lots authentifiés par famille, sauf ceux déjà contrefaits, le moins de faux en vie en tête.
    Les lots floués restent dehors : on ne les contrefait pas (demande de l'auteur, 26/11/2026 ;
    leur ligne grisée n'apprenait rien). Une famille sans pièce authentifiée disparaît. */
@@ -1408,43 +1557,34 @@ function lotsJoues(I) {
   return par;
 }
 let familleAtelier = null;
-function lotsFamille(retour, f) {
-  const I = index(), l = lotsJoues(I).get(f) || [];
-  if (!l.length) { familleAtelier = null; return choixFamille(retour); }
-  familleAtelier = f;
-  $e.innerHTML = `${retour === atelier ? sousOnglets("fabriquer", I) : ""}${enteteEcus(solde(I))}
-    <button class="retour-famille" type="button" id="familles" aria-label="Toutes les familles"><span aria-hidden="true">‹</span>${IC[f]}${FAMILLES[f].label}</button>
-    <ul class="lots-atelier">${l.map(x => { const t = titre(S.mots.get(x.id)); return `<li><button class="lot-at" type="button" data-id="${esc(x.id)}" aria-label="${esc(t)} : authentifié"><span class="lot-titre">${esc(t)}</span><span class="estampille authentifie" aria-hidden="true">Authentifié</span></button></li>`; }).join("")}</ul>`;
-  $e.querySelectorAll(".lot-at[data-id]").forEach(b => b.onclick = () => cartePiege(b.dataset.id, retour));
-  document.getElementById("familles").onclick = () => { familleAtelier = null; choixFamille(retour); };
-  if (retour === atelier) lierSous();
-}
+/* « Créer » : toutes les questions où le joueur a trouvé la vraie, d'une liste, icône du thème à
+   gauche et prix à droite (avant le 10/12/2026 : une grille des thèmes puis la liste d'un thème).
+   Sans assez d'écus, la liste reste visible, grisée, sous la jauge. */
 function choixFamille(retour) {
-  const I = index(), s = solde(I), par = lotsJoues(I);
-  if (s < PRIX_PIEGE) {
-    $e.innerHTML = `${retour === atelier ? sousOnglets("fabriquer", I) : ""}${enteteEcus(s)}
-      <div class="grosse-ic">${IC.piege}</div>
-      ${reserve(s)}
-      <button class="bouton plein" type="button" id="retour" style="width:100%">Expertise</button>`;
-    document.getElementById("retour").onclick = () => (retour === atelier ? montrer("jouer") : nouvelleSerie()); if (retour === atelier) lierSous(); return;
+  const I = index(), s = solde(I), par = lotsJoues(I), dansAtelier = retour === atelier;
+  const tete = `${dansAtelier ? sousOnglets("fabriquer", I) : ""}${enteteEcus(s)}`;
+  const fin = () => { if (dansAtelier) lierSous(); else { const r = document.getElementById("retour"); if (r) r.onclick = retour; } };
+  const retourBtn = dansAtelier ? "" : `<button class="bouton" type="button" id="retour" aria-label="Retour">${IC.croix}</button>`;
+  // Vitrine pleine : pas de faux neuf ; la vitrine pour ranger ou l'agrandir.
+  if (I.etalPlein) {
+    $e.innerHTML = `${tete}${cycle()}
+      <div class="etal" role="img" aria-label="Vitrine pleine : ${I.enVenteMoi} faux sur ${I.places} places" style="justify-content:center"><span class="cases-etal" aria-hidden="true" style="flex:0 1 auto">${casesEtal(I.places, I.places)}</span><span class="nb-etal">${I.enVenteMoi}/${I.places}</span></div>
+      <button class="bouton plein" type="button" id="versMarche" style="width:100%">Ma vitrine</button>${retourBtn}`;
+    document.getElementById("versMarche").onclick = () => atelier("faux"); return fin();
   }
-  // Étal plein : pas de faux neuf ; le marché pour ranger, rééditer moins, ou agrandir.
-  if (index().etalPlein) {
-    const I2 = index();
-    $e.innerHTML = `${retour === atelier ? sousOnglets("fabriquer", I) : ""}${enteteEcus(s)}
-      <div class="etal" role="img" aria-label="Étal plein : ${I2.enVenteMoi} faux sur ${I2.places} places" style="justify-content:center"><span class="cases-etal" aria-hidden="true" style="flex:0 1 auto">${Array.from({length: I2.places}, () => `<i class="pleine"></i>`).join("")}</span><span class="nb-etal">${I2.enVenteMoi}/${I2.places}</span></div>
-      <p class="centre">Étal plein.</p>
-      <button class="bouton plein" type="button" id="versMarche" style="width:100%">Sur le marché</button>`;
-    document.getElementById("versMarche").onclick = () => atelier("faux"); if (retour === atelier) lierSous();
-    return;
+  const lots = ORDRE.filter(f => par.has(f)).flatMap(f => par.get(f).map(x => ({ ...x, f })));
+  if (!lots.length) {
+    $e.innerHTML = `${tete}${cycle()}
+      <div class="vide-creer" role="img" aria-label="Trouve d'abord la vraie réponse d'une question"><span class="mini c-vraie">${IC.ok}</span><span class="mini c-faux">${IC.croix}</span></div>
+      <p class="centre">Trouve d'abord la vraie.</p>
+      <button class="bouton plein" type="button" id="versJouer" style="width:100%">Jouer</button>${retourBtn}`;
+    document.getElementById("versJouer").onclick = () => montrer("jouer"); return fin();
   }
-  if (familleAtelier && par.has(familleAtelier)) return lotsFamille(retour, familleAtelier);
-  const dansAtelier = retour === atelier;
-  const nb = f => par.get(f).length;
-  $e.innerHTML = `${dansAtelier ? sousOnglets("fabriquer", I) : ""}${enteteEcus(s)}
-    ${par.size ? "" : `<div class="grosse-ic">${IC.piege}</div><p class="centre">Expertise d'abord des lots : tu contreferas les pièces authentifiées.</p>`}<div class="tuiles">${ORDRE.filter(f => par.has(f)).map(f => `<button class="tuile" type="button" data-f="${f}">${IC[f]}${FAMILLES[f].label}<span class="nb-tuile" aria-label="${nb(f)} pièces authentifiées">${nb(f)}</span></button>`).join("")}${dansAtelier ? "" : `<button class="tuile" type="button" id="retour" aria-label="Retour">${IC.croix}</button>`}</div>`;
-  $e.querySelectorAll("[data-f]").forEach(b => b.onclick = () => lotsFamille(retour, b.dataset.f));
-  if (dansAtelier) lierSous(); else document.getElementById("retour").onclick = retour;
+  const peu = s < PRIX_PIEGE;
+  $e.innerHTML = `${tete}${cycle()}${peu ? reserve(s) : ""}
+    <ul class="lots-atelier">${lots.map(x => { const m = S.mots.get(x.id), t = titre(m); return `<li><button class="lot-at" type="button" data-id="${esc(x.id)}" ${peu ? "disabled" : ""} aria-label="Créer un faux : ${esc(t)}, ${PRIX_PIEGE} écus"><span class="lot-ic" aria-hidden="true">${IC[x.f] || ""}</span><span class="lot-titre">${esc(t)}</span><span class="prix">−${PRIX_PIEGE}${IC.ecu}</span></button></li>`; }).join("")}</ul>${retourBtn}`;
+  $e.querySelectorAll(".lot-at[data-id]").forEach(b => b.onclick = () => cartePiege(b.dataset.id, retour));
+  fin();
 }
 
 /* Retouche (retouche = le faux) : même écran, texte du faux à reprendre ; l'arbitre repasse,
@@ -1453,24 +1593,25 @@ function cartePiege(motId, retour, prix = PRIX_PIEGE, retouche = null) {
   listeProches(motId);   // le paquet de l'arbitre arrive pendant que le joueur écrit
   const m = S.mots.get(motId), F = FAMILLES[famille(m)], direct = prix !== PRIX_PIEGE && !retouche;
   const catDefaut = (retouche && retouche.categorie) || m.categorie || "n. m.";
-  $e.innerHTML = `${enteteEcus(solde(index()), prix)}
+  /* Les deux cartes telles qu'elles seront jouées (10/12/2026) : la vraie, coche, puis le faux,
+     croix, qu'on écrit sur sa carte même et qu'on signe ; le prix est sur le bouton. */
+  const fm = famille(m), fx = retouche ? retouche.texte : "";
+  $e.innerHTML = `${enteteEcus(solde(index()))}
     ${lot(m, motId)}
-    <div class="original"><span class="c-coin-mini" aria-label="La vraie réponse">${VRAIE}</span><span>${esc(formater(m.vraie, famille(m)))}</span></div>
-    <div class="carte-jeu modele c-faux apercu vide" id="apercu">${carteJeu(m, formater(m.vraie, famille(m)), m.categorie, FAUX)}</div>
-    ${famille(m) === "definition" ? `<div class="categories" role="radiogroup" aria-label="Catégorie de ton faux">${CATEGORIES.map(c => `<button type="button" role="radio" class="cat" data-cat="${c}" aria-checked="${c === catDefaut}">${c}</button>`).join("")}</div>` : ""}
-    <textarea id="piegeTexte" maxlength="${F.max}" aria-label="${F.champ}" placeholder="${esc(formater(m.vraie, famille(m)))}">${retouche ? esc(retouche.texte) : ""}</textarea>
-    <div class="sous-saisie"><label class="signer"><i>signé</i><input id="signeChamp" maxlength="${PSEUDO_MAX}" autocomplete="nickname" aria-label="Ta signature" placeholder="ton nom de faussaire" value="${esc(signatureProposee())}"></label><span class="compte" id="compte">0 / ${F.max}</span></div>
+    <div class="carte-jeu modele c-vraie modele-vraie" aria-label="La vraie réponse">${carteJeu(m, formater(m.vraie, fm), m.categorie, VRAIE)}</div>
+    <div class="carte-jeu modele c-faux ecrire" id="apercu"><span class="c-coin" aria-hidden="true">${FAUX}</span>${entreeCarte(m, catDefaut)}<textarea id="piegeTexte" class="c-saisie" rows="2" maxlength="${F.max}" aria-label="${F.champ}" placeholder="Écris ton faux ici">${esc(fx)}</textarea>
+      <small><label class="signer"><i>signé</i><input id="signeChamp" maxlength="${PSEUDO_MAX}" autocomplete="nickname" aria-label="Ta signature" placeholder="ton nom" value="${esc(signatureProposee())}"></label><span class="compte" id="compte">${fx.length}/${F.max}</span></small></div>
+    ${fm === "definition" ? `<div class="categories" role="radiogroup" aria-label="Catégorie de ton faux">${CATEGORIES.map(c => `<button type="button" role="radio" class="cat" data-cat="${c}" aria-checked="${c === catDefaut}">${c}</button>`).join("")}</div>` : ""}
     <div id="erreurPiege"></div>
-    <div class="ligne"><button class="bouton" type="button" id="passer" aria-label="Retour">${IC.croix}</button><button class="bouton piege" type="button" id="poser">${retouche ? "Retoucher" : "Mettre en vente"}</button></div>`;
+    <div class="ligne"><button class="bouton" type="button" id="passer" aria-label="Retour">${IC.croix}</button><button class="bouton piege" type="button" id="poser">${retouche ? "Retoucher" : "Mettre en vente"} <span class="prix">−${prix}${IC.ecu}</span></button></div>`;
   const ta = document.getElementById("piegeTexte");
-  // Aperçu : le faux s'écrit sur une carte vierge, sous la vraie qu'on a vue.
-  const apercu = document.getElementById("apercu"); let rafApercu = 0;
-  const majApercu = () => { cancelAnimationFrame(rafApercu); rafApercu = requestAnimationFrame(() => {
-    const cat = $e.querySelector('.cat[aria-checked="true"]');
-    // Champ vide : le texte d'origine, grisé, à l'emplacement qu'il va remplacer.
-    const vide = !ta.value.trim(); apercu.classList.toggle("vide", vide);
-    apercu.innerHTML = carteJeu(m, formater(vide ? m.vraie : ta.value, famille(m)), cat ? cat.dataset.cat : m.categorie, FAUX); }); };
-  ta.oninput = () => { document.getElementById("compte").textContent = `${ta.value.length} / ${F.max}`; majApercu(); };
+  const apercu = document.getElementById("apercu");
+  // La catégorie choisie s'inscrit sur la carte du faux.
+  const majApercu = () => { const cat = $e.querySelector('.cat[aria-checked="true"]'), cc = apercu.querySelector(".c-cat"); if (cc) cc.outerHTML = entreeCarte(m, cat ? cat.dataset.cat : m.categorie); };
+  // La carte du faux grandit avec le texte (pas d'ascenseur dans la saisie).
+  const ajuste = () => { ta.style.height = "auto"; ta.style.height = ta.scrollHeight + "px"; };
+  ta.oninput = () => { document.getElementById("compte").textContent = `${ta.value.length}/${F.max}`; ajuste(); };
+  ajuste();
   document.getElementById("signeChamp").oninput = e => e.target.classList.remove("refus");
   // Catégorie du faux : le faussaire peut la fausser aussi (« sapajou, adj. »).
   $e.querySelectorAll(".cat").forEach(b => b.onclick = () => { $e.querySelectorAll(".cat").forEach(x => x.setAttribute("aria-checked", x === b ? "true" : "false")); majApercu(); });
@@ -1483,7 +1624,7 @@ function cartePiege(motId, retour, prix = PRIX_PIEGE, retouche = null) {
     if (texte.length < (commune ? 3 : 8)) { err.innerHTML = `<p class="alerte">Trop court.</p>`; return; }
     const catChoisie = ($e.querySelector('.cat[aria-checked="true"]') || {}).dataset;
     if (retouche && texte === retouche.texte && (!catChoisie || catChoisie.cat === retouche.categorie)) { err.innerHTML = `<p class="alerte">Rien de changé.</p>`; return; }
-    if (!retouche && index().etalPlein) { err.innerHTML = `<p class="alerte">Étal plein : range un faux ou agrandis l'étal.</p>`; return; }
+    if (!retouche && index().etalPlein) { err.innerHTML = `<p class="alerte">Vitrine pleine : range un faux ou ajoute une place.</p>`; return; }
     if (commune && COMMUNES && COMMUNES.has(nomCommune(texte))) {
       if (nomCommune(texte) === nomCommune(m.vraie)) {
         vusLocal.add(motId);
@@ -1521,12 +1662,12 @@ function cartePiege(motId, retour, prix = PRIX_PIEGE, retouche = null) {
       const reste = solde(index());
       /* Mise en vente : le faux posé sur le plateau, signé, et le tampon « En vente » qui s'abat
          (docs/direction-artistique.md, « Mise en vente »). */
-      $e.innerHTML = `${enteteEcus(reste, prix)}
+      $e.innerHTML = `${enteteEcus(reste)}
         <div class="table-vente"><div class="carte-jeu modele c-faux vendu">${carteJeu(m, texte, cat ? cat.dataset.cat : m.categorie, FAUX)}
-          <small><span class="tampon-vente" aria-hidden="true">En vente</span><span class="signe-faux"><i>signé</i> ${esc(monPseudo() || sig)}</span></small></div>
-          <span class="etiquette prix-vente">${pastilleEcus(prix, "−")}</span></div>
-        <p class="sr-only" role="status">Contrefaçon mise en vente pour ${écus(prix)}.</p>
-        <div class="ligne apres-vente">${!direct && reste >= PRIX_PIEGE ? `<button class="bouton piege" type="button" id="encore">Encore</button>` : ""}<button class="bouton plein" type="button" id="suivant">Continuer</button></div>`;
+          <small><span class="tampon-vente" aria-hidden="true">En vente</span><span class="signe-faux"><i>signé</i> ${esc(monPseudo() || sig)}</span></small></div></div>
+        ${paie()}
+        <p class="sr-only" role="status">Faux mis en vente pour ${écus(prix)}.</p>
+        <div class="ligne apres-vente">${!direct && reste >= PRIX_PIEGE ? `<button class="bouton piege" type="button" id="encore">${IC.plume} Encore un</button>` : ""}<button class="bouton plein" type="button" id="suivant">Continuer</button></div>`;
       const enc = document.getElementById("encore"); if (enc) enc.onclick = () => choixFamille(retour);
       document.getElementById("suivant").onclick = retour;
       document.getElementById("suivant").focus({ preventScroll: true });
@@ -1538,6 +1679,8 @@ function cartePiege(motId, retour, prix = PRIX_PIEGE, retouche = null) {
   ta.focus();
 }
 
+// Un gain ou une perte d'écus, en vert ou en rouge.
+const gainEcus = n => `<span class="bl-gain ${n > 0 ? "plus" : n < 0 ? "moins" : "nul"}">${n > 0 ? "+" + n : n < 0 ? "−" + -n : "0"}${IC.ecu}</span>`;
 // Secondes avant minuit à Paris.
 function avantMinuit() {
   const p = Object.fromEntries(new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23" })
@@ -1560,13 +1703,17 @@ async function bilan() {
   const duJourMoi = I.victimes.filter(v => mesIds.has(v.piege) && v.joueur !== moi && jourDe(v.t || 0) === j);
   const dupes = duJourMoi.length, rendus = duJourMoi.reduce((t, v) => t + palier(v.mise).faussaire, 0);
   const cases = serie.traces.map(n => n ? "🟩" : "🟥").join("");
+  const trouvees = serie.traces.filter(Boolean).length, possibles = [...lotsJoues(I).values()].reduce((t, l) => t + l.length, 0);
   const partage = `Bonimenteur, vacation${RATION_ACTIVE ? ` du ${j.split("-").reverse().slice(0, 2).join("/")}` : ""} : ${signe(serie.points)} écus\n${cases}${dupes ? `\nMes faux ont dupé ${dupes} joueur${dupes > 1 ? "s" : ""}` : ""}`;
   $e.innerHTML = `${RATION_ACTIVE ? "" : `<h2>Fin de vacation</h2><div class="gros" style="color:${serie.points < 0 ? "var(--faux)" : "var(--ecu)"}">${signe(serie.points)}${IC.ecu}</div>`}${RATION_ACTIVE ? aDemain() : ""}
     <div class="cases" aria-hidden="true">${serie.traces.map(n => `<i class="${n ? "v" : ""}"></i>`).join("")}</div>
-    <div class="chips">${RATION_ACTIVE ? `<span class="chip ecu" aria-label="${serie.points} écus gagnés aujourd'hui">${signe(serie.points)}${IC.ecu}</span>` : ""}${dupes ? `<span class="chip faux" aria-label="${dupes} joueurs dupés par tes faux aujourd'hui">${IC.joueur} ${dupes}</span>${pastilleEcus(rendus, "+")}` : ""}</div>
-    ${pire ? `<div class="chips"><span class="chip faux">${IC.piege} ${esc(nom(pire[0]))} ×${pire[1]}</span></div>` : ""}
-    <div class="haut entete" style="justify-content:center">${pastilleEcus(solde(I))}</div>
-    <button class="bouton piege" type="button" id="versAtelier">Passer à l'atelier</button>
+    <ul class="bilan-lignes">
+      <li><span class="cy ok">${IC.ok}</span><span class="bl-nom">Vraies trouvées</span><b>${trouvees}/${serie.traces.length}</b>${gainEcus(serie.points)}</li>
+      ${dupes ? `<li><span class="cy dupe">${IC.joueur}</span><span class="bl-nom">Dupés par tes faux</span><b>${dupes}</b>${gainEcus(rendus)}</li>` : ""}
+      ${pire ? `<li><span class="cy">${IC.croix}</span><span class="bl-nom">T'a dupé</span><b class="bl-qui">${esc(nom(pire[0]))} ×${pire[1]}</b></li>` : ""}
+    </ul>
+    <div class="bl-bourse">${bourse(solde(I))}</div>
+    <button class="bouton piege" type="button" id="versAtelier">${IC.plume} Créer un faux${possibles ? ` <span class="nb">${possibles}</span>` : ""}</button>
     ${RATION_ACTIVE ? "" : `<button class="bouton plein" type="button" id="encore">Nouvelle vacation</button>`}
     <button class="bouton" type="button" id="copier">Partager</button>`;
   const enc = document.getElementById("encore"); if (enc) enc.onclick = nouvelleSerie;
@@ -1586,7 +1733,7 @@ async function bilan() {
 
 function plusDeMots() {
   $e.innerHTML = `${serie ? entete() : ""}<div class="grosse-ic">${IC.definition}</div><p class="centre">Plus aucun lot à expertiser.</p>
-    <div class="ligne"><button class="bouton piege" type="button" id="versAtelier">Contrefaire</button>${serie && serie.num ? `<button class="bouton" type="button" id="bilanBtn">Bilan</button>` : ""}</div>`;
+    <div class="ligne"><button class="bouton piege" type="button" id="versAtelier">${IC.plume} Créer un faux</button>${serie && serie.num ? `<button class="bouton" type="button" id="bilanBtn">Bilan</button>` : ""}</div>`;
   document.getElementById("versAtelier").onclick = () => { sousAtelier = "fabriquer"; montrer("atelier"); };
   const b = document.getElementById("bilanBtn"); if (b) b.onclick = bilan;
 }
@@ -1610,7 +1757,7 @@ async function accueilDefi() {
       <div class="gros" aria-label="${lots.length} pièces à expertiser">${lots.length}<span class="defi-unite">${IC.piege}</span></div>
     </div>
     ${lots.length ? `<button class="bouton plein" type="button" id="releverDefi">Relever le défi</button>` : ""}
-    <button class="bouton" type="button" id="sansDefi">${lots.length ? "Plus tard" : "Expertiser"}</button>`;
+    <button class="bouton" type="button" id="sansDefi">${lots.length ? "Plus tard" : "Jouer"}</button>`;
   const go = document.getElementById("releverDefi");
   if (go) go.onclick = () => {
     serie = { jour: aujourdhui(), num: 0, points: 0, serie: 0, meilleure: 0, traces: [], pieges: 0, piegeur: new Map(), derniere: null, tour: [],
@@ -1638,7 +1785,7 @@ async function bilanDefi() {
     <div class="cases" aria-hidden="true">${serie.traces.map(x => `<i class="${x ? "v" : ""}"></i>`).join("")}</div>
     <div class="chips"><span class="chip ecu">${signe(serie.points)}${IC.ecu}</span>${n - dem ? `<span class="chip faux" aria-label="${n - dem} faux crus">${IC.joueur} ${n - dem}</span>` : ""}</div>
     ${window.__site ? `<button class="bouton piege" type="button" id="defierAussi">${IC.piege} Défier à mon tour</button>` : ""}
-    <button class="bouton plein" type="button" id="expertiser">Expertiser</button>
+    <button class="bouton plein" type="button" id="expertiser">Jouer</button>
     <button class="bouton" type="button" id="copier">Partager</button>`;
   serie = null;
   const da = document.getElementById("defierAussi"); if (da) da.onclick = () => { sousAtelier = "faux"; montrer("atelier"); };
@@ -1672,8 +1819,8 @@ async function defier() {
    si le joueur a de quoi payer un faux, sinon Mes faux. */
 let sousAtelier = null;
 function sousOnglets(actif, I) {
-  const n = I.piegesMoi.length;
-  return `<div class="sous-onglets" role="tablist" aria-label="Atelier"><button type="button" role="tab" data-sous="fabriquer" aria-selected="${actif === "fabriquer"}">${IC.piege} Contrefaire</button><button type="button" role="tab" data-sous="faux" aria-selected="${actif === "faux"}">Sur le marché <span class="nb">${n}</span></button></div>`;
+  const possibles = [...lotsJoues(I).values()].reduce((t, l) => t + l.length, 0);
+  return `<div class="sous-onglets" role="tablist" aria-label="Atelier"><button type="button" role="tab" data-sous="fabriquer" aria-selected="${actif === "fabriquer"}" aria-label="Créer un faux : ${possibles} questions possibles">${IC.plume} Créer <span class="nb">${possibles}</span></button><button type="button" role="tab" data-sous="faux" aria-selected="${actif === "faux"}" aria-label="Ma vitrine : ${I.enVenteMoi} faux en vente sur ${I.places} places">Ma vitrine <span class="nb">${I.enVenteMoi}/${I.places}</span></button></div>`;
 }
 function lierSous() { $e.querySelectorAll("[data-sous]").forEach(b => b.onclick = () => { familleAtelier = null; atelier(b.dataset.sous); }); }
 async function atelier(sous) {
@@ -1690,13 +1837,16 @@ async function atelier(sous) {
   const galerie = S.pieges.filter(p => I.pvqn.has(p.id) && p.texte).sort((a, b) => taux(I, b.id) - taux(I, a.id));
   await nommer(galerie.map(p => p.auteur));
   // Jauge de dupes : la part des duels où le faux a dupé ; elle dit s'il vaut un baron ou une retouche.
-  const jauge = p => { const v = I.vu.get(p.id) || 0, n = I.pris.get(p.id) || 0; if (!v) return "";
-    const r = n / v; return `<div class="jauge-dupes" role="img" aria-label="${n} dupés sur ${v} duels"><span class="barre"><i style="transform:scaleX(${r})"></i></span><span>${Math.round(r * 100)} %</span></div>`; };
+  /* Le score d'un faux, d'un coup d'œil (10/12/2026) : joueurs dupés à gauche (rouge), démasqués à
+     droite, la barre entre les deux ; ce qu'il a rapporté au bout. Pas encore joué : un sablier. */
+  const jauge = p => { const n = I.pris.get(p.id) || 0, v = I.demasque.get(p.id) || 0, e = I.rendu.get(p.id) || 0;
+    if (!n && !v) return `<div class="score-faux attente" role="img" aria-label="Pas encore joué">${IC.sablier}<span>pas encore joué</span></div>`;
+    return `<div class="score-faux" role="img" aria-label="${n} joueurs dupés, ${v} l'ont démasqué${e ? `, ${e} écus gagnés` : ""}"><span class="sf-d">${IC.joueur}<b>${n}</b></span><span class="barre"><i style="transform:scaleX(${n / (n + v)})"></i></span><span class="sf-v"><b>${v}</b>${IC.oeil}</span>${e ? `<span class="sf-e">+${e}${IC.ecu}</span>` : ""}</div>`; };
   const etat = p => {
-    if (I.retire.has(p.id)) return `<span class="chip faux">${IC.croix} Retiré du marché</span>`;
+    if (I.retire.has(p.id)) return `<span class="chip faux">${IC.croix} Retiré</span>`;
     if (I.range.has(p.id)) return `<span class="chip">En réserve</span>`;
     const b = I.barons.get(p.id);
-    return `${b ? `<span class="chip baron" aria-label="Mis en avant : encore ${b} duels">${IC.baron} En avant · ${b} duels</span>` : ""}${I.pvqn.has(p.id) ? `<span class="chip ecu">${IC.etoile} Pièce de maître</span>` : ""}`;
+    return `<span class="chip vente">En vente</span>${b ? `<span class="chip baron" aria-label="Mis en avant : encore ${b} duels">${IC.baron} En avant · ${b} duels</span>` : ""}${I.pvqn.has(p.id) ? `<span class="chip ecu">${IC.etoile} Pièce de maître</span>` : ""}`;
   };
   // Gestes du faussaire sur un faux : retoucher (toujours), ranger ou remettre, engager un baron.
   const prixBtn = n => `<span class="prix">−${n}${IC.ecu}</span>`;
@@ -1711,16 +1861,19 @@ async function atelier(sous) {
     return `<div class="actions-faux">${b.join("")}</div>`;
   };
   const neuve = nouvellePlace; nouvellePlace = false;
-  const etal = `<div class="etal" role="group" aria-label="Étal : ${I.enVenteMoi} faux en vente sur ${I.places} places"><span class="cases-etal" aria-hidden="true">${casesEtal(I.places, I.enVenteMoi, neuve)}</span><span class="nb-etal${neuve ? " bondit" : ""}">${I.enVenteMoi}/${I.places}</span>${I.places < ETAL_MAX ? `<button class="bouton plus-place" type="button" id="agrandir" ${s >= prixPlace(I.places + 1) ? "" : "disabled"} aria-label="Agrandir la vitrine d'une place pour ${prixPlace(I.places + 1)} écus"><span>+1 place</span>${prixBtn(prixPlace(I.places + 1))}</button>` : ""}</div>${neuve ? `<p class="sr-only" role="status">Une place de plus à l'étal.</p>` : ""}`;
-  $e.innerHTML = `${sousOnglets("faux", I)}<div class="haut entete"><span class="chip" aria-label="${mes.length} pièges posés">${IC.piege} ${mes.length}</span><span class="chip faux" aria-label="${total} joueurs piégés">${IC.joueur} ${total}</span>${pastilleEcus(s)}</div>
+  /* La vitrine : une petite carte par place, pleine (croix du faux) si un faux y est en vente, en
+     pointillé sinon, et la place à acheter au bout, « + » et son prix. */
+  const etal = `<div class="vitrine" role="group" aria-label="Vitrine : ${I.enVenteMoi} faux en vente sur ${I.places} places"><span class="vt-cases" aria-hidden="true">${Array.from({ length: I.places }, (_, i) => `<i class="${i < I.enVenteMoi ? "pleine" : ""}${neuve && i === I.places - 1 ? " neuve" : ""}">${i < I.enVenteMoi ? IC.croix : ""}</i>`).join("")}</span>${I.places < ETAL_MAX ? `<button class="vt-plus" type="button" id="agrandir" ${s >= prixPlace(I.places + 1) ? "" : "disabled"} aria-label="Agrandir la vitrine d'une place pour ${prixPlace(I.places + 1)} écus"><b>+</b><span class="prix">−${prixPlace(I.places + 1)}${IC.ecu}</span></button>` : ""}</div>${neuve ? `<p class="sr-only" role="status">Une place de plus dans la vitrine.</p>` : ""}`;
+  $e.innerHTML = `${sousOnglets("faux", I)}${enteteEcus(s, total ? `<span class="chip faux" aria-label="${total} joueurs dupés par tes faux">${IC.joueur} ${total}</span>` : "")}
     ${etal}
     <div id="erreurActe"></div>
+    ${mes.length ? `<ul class="liste vitrine-liste">${mes.map(p => { const mot = S.mots.get(p.mot); return `<li class="${I.horsVente.has(p.id) ? "eteint" : ""}"><span class="m">${mot ? `<span class="lot-ic" aria-hidden="true">${IC[famille(mot)] || ""}</span>` : ""}${esc(mot ? titre(mot) : p.mot)}</span><span class="vt-texte">${esc(formater(p.texte, mot ? famille(mot) : "definition"))}</span>${jauge(p)}<span class="chips" style="justify-content:flex-start">${etat(p)}</span>${actions(p)}</li>`; }).join("")}</ul>`
+      : `${cycle()}<button class="bouton piege" type="button" id="versCreer" style="width:100%">${IC.plume} Créer un faux</button>`}
     ${blocDefi(I)}
-    ${mes.length ? `<ul class="liste">${mes.map(p => { const v = I.demasque.get(p.id) || 0, n = I.pris.get(p.id) || 0; const mot = S.mots.get(p.mot); return `<li class="${I.horsVente.has(p.id) ? "eteint" : ""}"><span class="m">${esc(mot ? titre(mot) : p.mot)}</span><span>${esc(formater(p.texte, mot ? famille(mot) : "definition"))}</span>${jauge(p)}<span class="chips" style="justify-content:flex-start">${etat(p)}<span class="chip" aria-label="${v} joueurs l'ont démasqué">${IC.oeil} ${v}</span><span class="chip faux" aria-label="${n} joueurs piégés">${IC.joueur} ${n}</span>${I.rendu.get(p.id) ? pastilleEcus(I.rendu.get(p.id), "+") : ""}</span>${actions(p)}</li>`; }).join("")}</ul>`
-      : `<div class="grosse-ic">${IC.piege}</div>`}
     ${galerie.length ? `<h2>${IC.etoile} Pièces de maître</h2><ul class="liste">${galerie.map(p => { const mot = S.mots.get(p.mot); return `<li><span class="m">${esc(mot ? titre(mot) : p.mot)}</span><span>« ${esc(formater(p.texte, mot ? famille(mot) : "definition"))} »</span><span class="chips" style="justify-content:flex-start"><span class="chip">${IC.piege} ${esc(nom(p.auteur))}</span><span class="chip faux" aria-label="joueurs piégés">${IC.joueur} ${I.pris.get(p.id) || 0}</span></span></li>`; }).join("")}</ul>` : ""}
     <div class="signature signature-bas" id="signature"><span class="signe">Signé</span><button class="nom-signe" type="button" id="pseudoBtn" aria-label="Changer de pseudo">${monPseudo() ? esc(monPseudo()) : "ton pseudo"}${IC.plume}</button></div>`;
   lierSous();
+  const vc = document.getElementById("versCreer"); if (vc) vc.onclick = () => atelier("fabriquer");
   document.getElementById("pseudoBtn").onclick = editerPseudo;
   const bd = document.getElementById("defier"); if (bd) bd.onclick = defier;
   const ld = $e.querySelector(".lien-defi"); if (ld) ld.onclick = () => ld.select();
@@ -1769,8 +1922,8 @@ const casesEtal = (n, pleines, neuve = false) => Array.from({length: n}, (_, i) 
 function confirmerPlace() {
   const I = index(), v = document.createElement("div");
   v.className = "confirm-place"; v.setAttribute("role", "dialog"); v.setAttribute("aria-modal", "true"); v.setAttribute("aria-labelledby", "titrePlace");
-  v.innerHTML = `<div class="confirm-carte"><h2 id="titrePlace">Agrandir l'étal</h2>
-    <div class="etal" role="img" aria-label="${I.places} places, ${I.places + 1} après l'achat"><span class="cases-etal" aria-hidden="true">${casesEtal(I.places, I.enVenteMoi)}<i class="a-venir"></i></span><span class="nb-etal">${I.places} → ${I.places + 1}</span></div>
+  v.innerHTML = `<div class="confirm-carte"><h2 id="titrePlace">+1 place de vitrine</h2>
+    <div class="vitrine" role="img" aria-label="${I.places} places, ${I.places + 1} après l'achat"><span class="vt-cases" aria-hidden="true">${Array.from({ length: I.places }, (_, i) => `<i class="${i < I.enVenteMoi ? "pleine" : ""}">${i < I.enVenteMoi ? IC.croix : ""}</i>`).join("")}<i class="a-venir">+</i></span><span class="nb-etal">${I.places} → ${I.places + 1}</span></div>
     <div class="ligne"><button class="bouton" type="button" id="nonPlace">Annuler</button><button class="bouton piege" type="button" id="ouiPlace">+1 place <span class="prix">−${prixPlace(I.places + 1)}${IC.ecu}</span></button></div></div>`;
   document.body.append(v);
   const fermer = () => { v.remove(); document.removeEventListener("keydown", touche); const b = document.getElementById("agrandir"); if (b) b.focus(); };
@@ -1812,9 +1965,9 @@ async function absence() {
   const initiale = id => esc((nom(id) || "?").charAt(0).toUpperCase());
   $e.innerHTML = `<h2 style="text-align:center">Tes faux ont trouvé preneur</h2>
     <div class="gros" aria-label="${victimes.length} victimes">${victimes.length}</div>
-    <div class="chips">${IC.joueur}${pastilleEcus(victimes.length, "+")}</div>
+    <div class="chips"><span class="cy dupe">${IC.joueur}</span>${gainEcus(victimes.reduce((t, v) => t + palier(v.mise).faussaire, 0))}</div>
     <ul class="liste">${[...parPiege].map(([id, js]) => { const p = mesIds.get(id), mot = S.mots.get(p.mot); return `<li><span class="m">${esc(mot ? titre(mot) : p.mot)}</span><span>${esc(formater(p.texte, mot ? famille(mot) : "definition"))}</span><span class="victimes">${[...new Set(js)].map(j => `<span class="victime"><b aria-hidden="true">${initiale(j)}</b>${esc(nom(j))}</span>`).join("")}</span></li>`; }).join("")}</ul>
-    <button class="bouton plein" type="button" id="jouerAbsence">Expertise</button>`;
+    <button class="bouton plein" type="button" id="jouerAbsence">Jouer</button>`;
   document.getElementById("jouerAbsence").onclick = () => montrer("jouer");
   return true;
 }
@@ -1927,13 +2080,13 @@ async function ecranClassement(onglet) {
   const horsTop = C.moi && C.moi.rang > C.semaine.length ? ligne({ id: moi, n: C.moi.n }, C.moi.rang) : "";
   const onglets = `<div class="sous-onglets" role="tablist" aria-label="Classements">${Object.keys(CATS).map(c => `<button type="button" role="tab" data-cl="${c}" aria-selected="${c === k}">${c === "experts" ? IC.ok : IC.piege} ${CATS[c].titre}</button>`).join("")}</div>`;
   TAB.innerHTML = `<main class="carte">
-    <div class="haut"><button class="retour-famille" type="button" id="retourAcc"><span aria-hidden="true">‹</span>Accueil</button>${pastilleEcus(solde(index()))}</div>
+    <div class="haut"><button class="retour-famille" type="button" id="retourAcc"><span aria-hidden="true">‹</span>Accueil</button>${bourse(solde(index()))}</div>
     ${onglets}
     <h2>${CATS[k].titre} de la semaine</h2>
     ${C.semaine.length ? `<ol class="classement">${C.semaine.map((r, i) => ligne(r, i + 1)).join("")}${horsTop}</ol>`
       : `<div class="grosse-ic">${k === "experts" ? IC.ok : IC.piege}</div><p class="champ-passe">${k === "experts" ? "Aucune pièce authentifiée cette semaine." : "Personne n'a encore été dupé cette semaine."}</p>`}
     ${C.passee ? `<p class="champ-passe">Semaine dernière : <b>${esc(nomClasse(C.passee.id))}</b>, ${CATS[k].dit(C.passee.n)}</p>` : ""}
-    <button class="bouton plein" type="button" id="jouerTab">Expertiser</button>
+    <button class="bouton plein" type="button" id="jouerTab">Jouer</button>
   </main>`;
   document.getElementById("retourAcc").onclick = versAccueil;
   document.getElementById("jouerTab").onclick = jouer;
@@ -1956,6 +2109,42 @@ document.getElementById("versAtelierAcc").insertAdjacentHTML("afterbegin", IC.pi
 document.getElementById("voirTout").onclick = () => ecranClassement();
 document.getElementById("versAccueil").onclick = versAccueil;
 document.getElementById("versAccueil").onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); versAccueil(); } };
+
+/* Fiche de la bourse : d'où viennent les écus et où ils vont, en icônes et en chiffres (les mêmes
+   que MISES et les prix en tête du script). Ouverte en touchant la bourse, n'importe où. */
+const montant = (n, cls) => `<b class="fb-m ${cls}">${n > 0 ? "+" + n : n < 0 ? "−" + -n : "0"}</b>`;
+function ficheBourse() {
+  const s = solde(index()), v = document.createElement("div");
+  v.className = "confirm-place"; v.setAttribute("role", "dialog"); v.setAttribute("aria-modal", "true"); v.setAttribute("aria-label", "Gains et dépenses");
+  const ligne = (ic, nom, montants) => `<li><span class="fb-ic">${ic}</span><span class="fb-nom">${nom}</span><span class="fb-ms">${montants}</span></li>`;
+  const paliers = MISES.map(P => `<span class="fb-pal"><span class="fb-jetons">${jetons(P.n)}</span><span class="rg-nom">${P.nom}</span>${montant(P.juste, "plus")}${montant(P.dupe, P.dupe ? "moins" : "nul")}</span>`).join("");
+  v.innerHTML = `<div class="confirm-carte fiche-bourse">
+    <div class="fb-solde">${s}${IC.ecu}</div>
+    <p class="fb-titre">Ta mise</p>
+    <div class="fb-paliers">${paliers}</div>
+    <p class="fb-titre plus">Gagner</p>
+    <ul class="fb-liste">
+      ${ligne(`<span class="fb-duo"><i class="ok">${IC.ok}</i></span>`, "Vraie trouvée", MISES.map(P => montant(P.juste, "plus")).join(""))}
+      ${ligne(IC.joueur, "Joueur dupé par ton faux", MISES.map(P => montant(P.faussaire, "plus")).join(""))}
+    </ul>
+    <p class="fb-titre moins">Dépenser</p>
+    <ul class="fb-liste">
+      ${ligne(`<span class="fb-duo"><i class="ko">${IC.croix}</i></span>`, "Dupé", MISES.map(P => montant(P.dupe, P.dupe ? "moins" : "nul")).join(""))}
+      ${ligne(IC.plume, "Créer un faux", montant(-PRIX_PIEGE, "moins") + `<span class="fb-ou">ou</span>` + montant(-PRIX_DIRECT, "moins"))}
+      ${ligne(IC.plume, "Retoucher", montant(-PRIX_RETOUCHE, "moins"))}
+      ${ligne(IC.baron, "Mettre en avant", montant(-PRIX_BARON, "moins"))}
+      ${ligne(`<span class="fb-case"></span>`, "Place de vitrine", montant(-prixPlace(index().places + 1), "moins"))}
+    </ul>
+    <button class="bouton plein" type="button" id="fermerBourse">OK</button></div>`;
+  document.body.append(v);
+  const fermer = () => { v.remove(); document.removeEventListener("keydown", touche); };
+  const touche = e => { if (e.key === "Escape") fermer(); };
+  document.addEventListener("keydown", touche);
+  v.onclick = e => { if (e.target === v) fermer(); };
+  document.getElementById("fermerBourse").onclick = fermer;
+  document.getElementById("fermerBourse").focus();
+}
+document.addEventListener("click", e => { if (e.target.closest(".bourse")) ficheBourse(); });
 
 /* Navigation */
 function montrer(nom) {
