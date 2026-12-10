@@ -52,7 +52,7 @@
     // Le serveur juge le duel d'après sa donne (/api/donne) : la page n'envoie que la pièce certifiée.
     choix: d => ecrire("POST", "/api/choix", { mot: d.mot, k: d.k, mise: d.mise || 1 }),
     // Prix, vu du faux au moment du baron et horodatage décidés par le serveur.
-    actes: d => ecrire("POST", "/api/actes", { sorte: d.sorte, ...(d.faux ? { faux: d.faux } : {}), ...(d.texte ? { texte: d.texte } : {}), ...(d.categorie ? { categorie: d.categorie } : {}) }),
+    actes: d => ecrire("POST", "/api/actes", { sorte: d.sorte, ...(d.faux ? { faux: d.faux } : {}), ...(d.mot ? { mot: d.mot } : {}), ...(d.texte ? { texte: d.texte } : {}), ...(d.categorie ? { categorie: d.categorie } : {}) }),
     signalements: d => ecrire("POST", "/api/signalements", { mot: d.mot, raison: d.raison, pieges: d.pieges || [] }),
   };
   const collection = nom => ({
