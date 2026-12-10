@@ -97,9 +97,10 @@ en vert ou en rouge) et les boutons s'affichent d'un coup.
 
 ## Mise en page
 
-Celle de Discoverium : en-tête, onglets (Jouer, Atelier), le plateau, le bouton
-principal dans le premier écran. L'atelier a deux sous-onglets : « Créer »
-(nombre de questions possibles) et « Ma vitrine » (faux en vente / places).
+Celle de Discoverium : en-tête, onglets (Jouer, Mes faux), le plateau, le bouton
+principal dans le premier écran. Mes faux (l'ancien Atelier, 10/12/2026) : trois blocs titrés
+d'une icône et d'un compte, Vitrine (places, faux en vente), De côté (questions gardées, n/3),
+Réserve (faux rangés).
 
 Écran de duel : progression (une case par question, verte si la vraie a été
 trouvée, noire si dupé) et bourse ; la question ; les deux
@@ -123,7 +124,7 @@ Même canevas que Discoverium, Snouff et Vocabulium (`CLAUDE.md` de Discoverium,
 « Accueil ») : décor, titre, « Trouve la vraie réponse. Invente les
 fausses. », le jeu en trois étapes dessinées (« Mise sur la vraie », « Crée
 tes faux », « Chaque dupé te paie », 10/12/2026, à la place d'un paragraphe),
-« Jouer » et « Atelier » côte à côte,
+« Jouer » et « Mes faux » côte à côte,
 « Podium de la semaine » (experts et faussaires, trois places chacun), jauge des
 joueurs, « Nos autres jeux » en bas du premier écran, « Comment jouer » replié
 sous le bord. Décor : la vraie (coche) et la fausse (croix) réponse de « sapajou » sur le
@@ -133,7 +134,7 @@ Mesuré le 10/12/2026, accueil vide : « Nos autres jeux » finit à 638 px sur 
 (390 × 664), 537 sur 553 (375 × 553), 614 sur 640 (360 × 640) ; pas de
 défilement horizontal.
 
-## Atelier : créer, la vitrine
+## Mes faux : la vitrine, la réserve
 
 Demande de l'auteur, 10/12/2026 : « on est un peu perdu sur le fait de gagner ou
 perdre des pièces, le fait de pouvoir créer un faux, l'atelier à faux, la
@@ -141,12 +142,16 @@ vitrine ». Montré, pas écrit :
 
 | Écran | Ce qu'on voit |
 |---|---|
-| verdict juste | « Créer un faux −15 » à côté de « Suivante » ; dupé, pas de bouton |
-| Créer | le cycle en quatre icônes (vraie trouvée › plume › joueur dupé › +écu), puis une seule liste : icône du thème, question, prix ; sans assez d'écus, la jauge et la liste grisée |
+| verdict juste | signet (mettre de côté), « Créer un faux −10 », « Suivante » ; sans écus ni place, « Créer » grisé et le signet doré ; dupé, pas de bouton |
 | écrire un faux | la question, la vraie en petit (coche), puis la carte du faux (croix) où l'on écrit et signe ; catégories sur une ligne ; prix dans « Mettre en vente » |
-| faux en vente | la carte tamponnée « En vente », puis ce que paie un joueur dupé (+1, +2, +6) |
-| Ma vitrine | une petite carte par place (croix si un faux y est en vente, pointillé sinon), « + » et le prix d'une place au bout ; chaque faux : dupés (rouge), barre, démasqués, écus gagnés, ou « pas encore joué » |
-| bilan | une ligne par chose : vraies trouvées et écus, dupés par tes faux et écus, qui t'a dupé ; la bourse ; « Créer un faux » et le nombre de questions possibles |
+| faux en vente | la carte tamponnée « En vente » |
+| Vitrine | une petite carte par place (croix si un faux y est en vente, pointillé sinon), « + » et le prix d'une place au bout ; chaque faux : dupés (rouge), barre, démasqués, écus gagnés, ou « pas encore joué » ; « Mettre en avant », « ↓ Réserve », plume −5, corbeille |
+| De côté | une ligne par question : icône du thème, question, plume −10 ; croix pour l'oublier ; sans assez d'écus, la jauge et les lignes grisées |
+| Réserve | les faux rangés ou retirés : « ↑ Vitrine −5 », plume −5, corbeille |
+| bilan | une ligne par chose : vraies trouvées et écus, dupés par tes faux et écus, qui t'a dupé ; la bourse ; « Mes faux » et le nombre de questions de côté |
+
+Plus de cycle en icônes séparées par « › » ni de liste « Créer » (10/12/2026) : le joueur
+découvre la création au verdict, la vitrine en y posant son premier faux.
 
 Les questions où l'on a été dupé n'y figurent pas (on ne contrefait que les
 pièces authentifiées, 26/11/2026) ; avant le 10/12/2026, une grille des thèmes

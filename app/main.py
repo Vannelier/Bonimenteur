@@ -47,14 +47,18 @@ RATION = 15
 # Même réglage dans la page (RATION_ACTIVE).
 RATION_ACTIVE = True
 PARIS = ZoneInfo("Europe/Paris")
-PRIX = {10, 15}            # atelier, direct (PRIX_PIEGE, PRIX_DIRECT)
+PRIX = {10, 15}            # PRIX_PIEGE ; 15 : l'ancien prix « en direct », avant le 10/12/2026
 # La mise (décidée le 08/12/2026, docs/economie.md, « La mise ») : palier -> (juste, dupé, au faussaire).
 # « Sûr » paie mieux que « je crois » au-delà de 2 chances sur 3, « main au feu » au-delà de 4 sur 5.
 MISES = {1: (1, 0, 1), 2: (2, -2, 2), 3: (3, -6, 6)}
 # La vitrine (docs/economie.md, « La vitrine ») : 5 places au départ, 15 au plus ; la n-ième coûte
 # 20 × 1,5^(n−6), arrondi à 5 (20, 30, 45, 70, 100…). Plus d'exemplaires ni de rééditions.
 ETAL, ETAL_MAX = 5, 15
-PRIX_ACTES = {"place": None, "retouche": 5, "retrait": 0, "remise": 5, "baron": 8}
+PRIX_ACTES = {"place": None, "retouche": 5, "retrait": 0, "remise": 5, "baron": 8, "suppression": 0, "cote": 0, "oubli": 0}
+# Le faux se crée à la volée, juste après la vraie trouvée (10/12/2026) ; à court d'écus ou de places,
+# on met la question de côté (« cote », gratuit) pour la falsifier plus tard, COTE_MAX à la fois.
+COTE_MAX = 3
+ACTES_DE_QUESTION = {"cote", "oubli"}
 # Le baron (docs/economie.md) : 8 jetons, le faux passe avant Mr Halifax et les faux sans baron de
 # sa question pour ses 10 prochains duels ; un par faux, trois à la fois au plus.
 BARON_DUELS, BARONS_MAX = 10, 3
@@ -132,9 +136,9 @@ def _base():
     """)
     # La mise (08/12/2026) : palier du duel, et ce que chaque faux a rapporté à son auteur (1, 2 ou 6
     # par dupe selon la mise) ; avant, toujours 1. Le vu du faux au moment d'engager un baron.
-    for table, col, defaut in (("choix", "mise", "1"), ("stats", "rendu", "0"), ("actes", "base_vu", "NULL")):
+    for table, col, defaut in (("choix", "mise", "1"), ("stats", "rendu", "0"), ("actes", "base_vu", "NULL"), ("actes", "mot", "NULL")):
         if col not in {r[1] for r in c.execute(f"PRAGMA table_info({table})")}:
-            c.execute(f"ALTER TABLE {table} ADD COLUMN {col} INTEGER" + (f" NOT NULL DEFAULT {defaut}" if defaut != "NULL" else ""))
+            c.execute(f"ALTER TABLE {table} ADD COLUMN {col} {'TEXT' if col == 'mot' else 'INTEGER'}" + (f" NOT NULL DEFAULT {defaut}" if defaut != "NULL" else ""))
             if (table, col) == ("stats", "rendu"):
                 c.execute("UPDATE stats SET rendu = pris")
     # Catégorie grammaticale du faux (définitions), ajoutée le 23/11/2026.
@@ -292,14 +296,26 @@ def _situation(fid: str) -> dict:
     """Où en est un faux de joueur (même règle que index() dans la page) : rangé par son auteur,
     retiré par contestation, baron en cours (duels qui lui restent)."""
     s = db.execute("SELECT vu FROM stats WHERE faux = ?", (fid,)).fetchone()
-    vu, range_, baron = (s["vu"] if s else 0), False, 0
-    for a in db.execute("SELECT sorte, base_vu FROM actes WHERE faux = ? AND sorte IN ('retrait', 'remise', 'baron') ORDER BY id", (fid,)):
-        if a["sorte"] == "baron":
+    vu, range_, baron, supprime = (s["vu"] if s else 0), False, 0, False
+    for a in db.execute("SELECT sorte, base_vu FROM actes WHERE faux = ? AND sorte IN ('retrait', 'remise', 'baron', 'suppression') ORDER BY id", (fid,)):
+        if a["sorte"] == "suppression":
+            supprime = True
+        elif a["sorte"] == "baron":
             baron = max(BARON_DUELS - (vu - (a["base_vu"] or 0)), 0)
         else:
             range_ = a["sorte"] == "retrait"
     conteste = db.execute("SELECT COUNT(*) FROM contestations WHERE piege = ?", (fid,)).fetchone()[0] >= CONTEST_MIN
-    return {"vu": vu, "range": range_, "conteste": conteste, "baron": baron, "en_vente": not (range_ or conteste)}
+    return {"vu": vu, "range": range_, "conteste": conteste, "baron": baron, "supprime": supprime,
+            "en_vente": not (range_ or conteste or supprime)}
+
+
+def _de_cote(joueur: str) -> list:
+    """Questions que le joueur a mises de côté et pas encore falsifiées (ni oubliées)."""
+    etat = {}
+    for a in db.execute("SELECT sorte, mot FROM actes WHERE joueur = ? AND sorte IN ('cote', 'oubli') ORDER BY id", (joueur,)):
+        etat[a["mot"]] = a["sorte"] == "cote"
+    faits = {r[0] for r in db.execute("SELECT mot FROM faux WHERE auteur = ?", (joueur,))}
+    return [m for m, c in etat.items() if c and m not in faits]
 
 
 def _places(joueur: str) -> tuple[int, int]:
@@ -358,8 +374,10 @@ def _etat(j: str, defi: str = ""):
         # Actes des faussaires (rangements, places, barons) : la page en tire l'état de chaque faux.
         # Les textes des retouches sont déjà dans les faux.
         "actes": [{"joueur": r["joueur"], "sorte": r["sorte"], "faux": r["faux"], "prix": r["prix"], "t": r["t"],
-                   **({"vu0": r["base_vu"] or 0} if r["sorte"] == "baron" else {})}
-                  for r in db.execute("SELECT * FROM actes WHERE sorte != 'retouche' OR joueur = ? ORDER BY id", (j,))],
+                   **({"vu0": r["base_vu"] or 0} if r["sorte"] == "baron" else {}),
+                   **({"mot": r["mot"]} if r["sorte"] in ACTES_DE_QUESTION else {})}
+                  for r in db.execute("SELECT * FROM actes WHERE sorte != 'retouche' AND sorte NOT IN ('cote', 'oubli') "
+                                      "OR joueur = ? ORDER BY id", (j,))],
         "joueurs": {r["id"]: r["pseudo"] for r in db.execute("SELECT id, pseudo FROM joueurs")},
         # Accueil : podium des faussaires de la semaine et jauge des joueurs (le classement ne
         # peut pas se calculer dans la page, qui ne reçoit que les duels du joueur).
@@ -437,6 +455,10 @@ def poser(f: Faux, request: Request):
         # l'auteur, 24/11/2026) : pas de faux sur un lot jamais joué ni sur un lot où l'on a été floué.
         if not db.execute("SELECT 1 FROM choix WHERE joueur = ? AND mot = ? AND erreur = 0", (j, f.mot)).fetchone():
             raise HTTPException(403, "pièce non authentifiée")
+        # À la volée (le dernier duel joué) ou depuis une question mise de côté (10/12/2026).
+        dernier = db.execute("SELECT mot FROM choix WHERE joueur = ? ORDER BY t DESC, rowid DESC LIMIT 1", (j,)).fetchone()
+        if not (dernier and dernier["mot"] == f.mot) and f.mot not in _de_cote(j):
+            raise HTTPException(403, "ni à la volée ni de côté")
         if _solde(j) < f.prix:
             raise HTTPException(402, "pas assez d'écus")
         en_vente, places = _places(j)
@@ -455,6 +477,7 @@ def poser(f: Faux, request: Request):
 class Acte(BaseModel):
     sorte: str
     faux: str | None = None
+    mot: str | None = None
     texte: str | None = Field(default=None, min_length=3, max_length=TEXTE_MAX)
     categorie: str | None = None
 
@@ -462,7 +485,8 @@ class Acte(BaseModel):
 @app.post("/api/actes")
 def agir(a: Acte, request: Request):
     """Gestes du faussaire sur sa vitrine : une place de plus, ranger un faux, le remettre en
-    vente, le retoucher, engager un baron. Prix fixés ici (PRIX_ACTES, prix_place), auteur
+    vente, le retoucher, engager un baron, le supprimer ; mettre une question de côté ou
+    l'oublier. Prix fixés ici (PRIX_ACTES, prix_place), auteur
     vérifié, place libre exigée pour ce qui remet un faux en vente."""
     j = _joueur(request)
     _limiter(request, "ecriture")
@@ -475,6 +499,20 @@ def agir(a: Acte, request: Request):
             if places >= ETAL_MAX:
                 raise HTTPException(423, "étal au plus grand")
             sit = None
+        elif a.sorte in ACTES_DE_QUESTION:
+            sit, cote = None, _de_cote(j)
+            if a.mot not in QUESTIONS:
+                raise HTTPException(404, "question inconnue")
+            if a.sorte == "oubli":
+                if a.mot not in cote:
+                    raise HTTPException(422, "pas de côté")
+            else:
+                if not db.execute("SELECT 1 FROM choix WHERE joueur = ? AND mot = ? AND erreur = 0", (j, a.mot)).fetchone():
+                    raise HTTPException(403, "pièce non authentifiée")
+                if a.mot in cote or db.execute("SELECT 1 FROM faux WHERE auteur = ? AND mot = ?", (j, a.mot)).fetchone():
+                    raise HTTPException(409, "déjà de côté")
+                if len(cote) >= COTE_MAX:
+                    raise HTTPException(423, "trois questions de côté déjà")
         else:
             f = db.execute("SELECT * FROM faux WHERE id = ?", (a.faux or "",)).fetchone()
             if not f:
@@ -482,10 +520,12 @@ def agir(a: Acte, request: Request):
             if f["auteur"] != j:
                 raise HTTPException(403, "pas ton faux")
             sit = _situation(f["id"])
-            if sit["conteste"]:
+            if sit["supprime"]:
+                raise HTTPException(404, "faux supprimé")
+            if sit["conteste"] and a.sorte != "suppression":
                 raise HTTPException(423, "retiré du marché")
             ok = {"retrait": sit["en_vente"], "remise": sit["range"], "retouche": True,
-                  "baron": sit["en_vente"] and not sit["baron"]}[a.sorte]
+                  "baron": sit["en_vente"] and not sit["baron"], "suppression": True}[a.sorte]
             if not ok:
                 raise HTTPException(422, "état du faux")
             if a.sorte == "remise" and en_vente >= places:
@@ -506,9 +546,10 @@ def agir(a: Acte, request: Request):
             raise HTTPException(402, "pas assez d'écus")
         if a.sorte == "retouche":
             db.execute("UPDATE faux SET texte = ?, categorie = COALESCE(?, categorie) WHERE id = ?", (texte, a.categorie, a.faux))
-        db.execute("INSERT INTO actes (joueur, sorte, faux, prix, texte, categorie, base_vu, t) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
-                   (j, a.sorte, a.faux if a.sorte != "place" else None, prix, texte if a.sorte == "retouche" else None,
-                    a.categorie if a.sorte == "retouche" else None, sit["vu"] if a.sorte == "baron" else None, _ms()))
+        db.execute("INSERT INTO actes (joueur, sorte, faux, mot, prix, texte, categorie, base_vu, t) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                   (j, a.sorte, a.faux if sit else None, a.mot if a.sorte in ACTES_DE_QUESTION else None, prix,
+                    texte if a.sorte == "retouche" else None, a.categorie if a.sorte == "retouche" else None,
+                    sit["vu"] if a.sorte == "baron" else None, _ms()))
         db.commit()
     return {"prix": prix}
 
@@ -536,7 +577,7 @@ def donner(d: Donne, request: Request):
         if r and r["piege"] in faux:
             piege, vrai = r["piege"], r["vrai"]
         else:
-            if d.piege not in faux or faux[d.piege]["auteur"] == j:
+            if d.piege not in faux or faux[d.piege]["auteur"] == j or (faux[d.piege]["auteur"] != "truffe" and _situation(d.piege)["supprime"]):
                 raise HTTPException(422, "faux inconnu")
             piege, vrai = d.piege, secrets.randbelow(2)
             db.execute("INSERT OR REPLACE INTO donnes VALUES (?, ?, ?, ?, ?)", (j, d.mot, piege, vrai, _ms()))

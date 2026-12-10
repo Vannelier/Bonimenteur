@@ -37,6 +37,11 @@ def _authentifier(client, mot):
     return f
 
 
+def _cote(client, mot):
+    """Met la question de côté, pour la falsifier plus tard qu'à la volée."""
+    assert client.post("/api/actes", json={"sorte": "cote", "mot": mot}).status_code == 200
+
+
 def test_page_et_donnees_servies(client):
     assert "Bonimenteur" in client.get("/").text
     assert client.get("/serveur.js").status_code == 200
@@ -79,8 +84,8 @@ def test_faux_inconnu_refuse(client):
 
 def test_poser_un_faux_paye_et_rapporte(client, tmp_path):
     client.get("/api/moi")
-    _authentifier(client, "sapajou"); _authentifier(client, "cacochyme")
-    # 20 au départ + 2 expertises justes : un faux en direct (15) passe, le suivant à 10 n'a plus de quoi payer.
+    _authentifier(client, "cacochyme"); _cote(client, "cacochyme"); _authentifier(client, "sapajou")
+    # 20 au départ + 2 expertises justes : un faux à 15 passe, le suivant à 10 n'a plus de quoi payer.
     r = client.post("/api/pieges", json={"mot": "sapajou", "texte": "Ragoût de fèves.", "prix": 15})
     assert r.status_code == 200
     assert client.get("/api/moi").json()["solde"] == 7
@@ -274,6 +279,8 @@ def test_defi_par_lien(client):
     for m in mots:
         _authentifier(client, m)
     import app.main as m
+    for mot in mots:
+        _cote(client, mot)
     for mot in mots[:2]:   # 20 écus de départ + 3 expertises justes : deux faux à 10
         assert client.post("/api/pieges", json={"mot": mot, "texte": "Ragoût de fèves au lard.", "prix": 10}).status_code == 200
     assert client.post("/api/defis", json={"code": "abc12345"}).status_code == 403   # deux faux seulement
@@ -327,6 +334,9 @@ def test_vitrine(client):
     client.get("/api/moi")
     for mot in ("sapajou", "cacochyme", "tergiverser", "ostrogoth"):
         _authentifier(client, mot)
+    m.COTE_MAX = 4
+    for mot in ("sapajou", "cacochyme", "tergiverser", "ostrogoth"):
+        _cote(client, mot)
     fid = client.post("/api/pieges", json={"mot": "sapajou", "texte": "Ragoût de fèves."}).json()["id"]
     # Vitrine d'une place, pleine : pas de faux neuf ; la 2e place (prix_place(2)), et il passe.
     assert client.post("/api/pieges", json={"mot": "cacochyme", "texte": "Plat mijoté."}).status_code == 423
@@ -444,3 +454,39 @@ def test_duel_juge_par_le_serveur(client):
     assert client.get("/api/etat").json()["mots"]["sapajou"]["vraie"]
     # Une question sans donne ne se joue pas.
     assert client.post("/api/choix", json={"mot": "cacochyme", "k": 0}).status_code == 422
+
+
+def test_a_la_volee_de_cote_et_suppression(client):
+    """Un faux se crée sur le dernier duel joué, ou sur une question mise de côté (trois au plus) ;
+    un faux supprimé sort de la vitrine et du jeu."""
+    import app.main as m
+    m.ECUS_DEPART = 500
+    client.get("/api/moi")
+    mots = ["sapajou", "cacochyme", "cuistre", "degun", "drache"]
+    for mot in mots:
+        _authentifier(client, mot)
+    # Seul le dernier duel se falsifie à la volée.
+    assert client.post("/api/pieges", json={"mot": "sapajou", "texte": "Ragoût de fèves."}).status_code == 403
+    for mot in mots[:3]:
+        _cote(client, mot)
+    assert client.post("/api/actes", json={"sorte": "cote", "mot": "degun"}).status_code == 423   # trois déjà
+    assert client.post("/api/actes", json={"sorte": "cote", "mot": "sapajou"}).status_code == 409
+    assert client.post("/api/actes", json={"sorte": "oubli", "mot": "cuistre"}).status_code == 200
+    assert client.post("/api/actes", json={"sorte": "oubli", "mot": "cuistre"}).status_code == 422
+    assert client.post("/api/pieges", json={"mot": "cuistre", "texte": "Ragoût de fèves."}).status_code == 403
+    fid = client.post("/api/pieges", json={"mot": "sapajou", "texte": "Ragoût de fèves."}).json()["id"]
+    assert m._de_cote(m.db.execute("SELECT auteur FROM faux WHERE id = ?", (fid,)).fetchone()[0]) == ["cacochyme"]
+    assert client.post("/api/pieges", json={"mot": "drache", "texte": "Pluie de fèves."}).status_code == 200
+    cotes = [a for a in client.get("/api/etat").json()["actes"] if a["sorte"] in ("cote", "oubli")]
+    assert {a["mot"] for a in cotes} == {"sapajou", "cacochyme", "cuistre"}
+    # Les questions mises de côté ne se voient pas chez les autres joueurs.
+    with TestClient(m.app) as autre:
+        autre.get("/api/moi")
+        assert not [a for a in autre.get("/api/etat").json()["actes"] if a["sorte"] in ("cote", "oubli")]
+    # Supprimer : gratuit, définitif, la place se libère, le faux ne se distribue plus.
+    assert client.post("/api/actes", json={"sorte": "suppression", "faux": fid}).status_code == 200
+    assert client.post("/api/actes", json={"sorte": "retrait", "faux": fid}).status_code == 404
+    assert m._situation(fid)["en_vente"] is False
+    with TestClient(m.app) as autre:
+        autre.get("/api/moi")
+        assert autre.post("/api/donne", json={"mot": "sapajou", "piege": fid}).status_code == 422

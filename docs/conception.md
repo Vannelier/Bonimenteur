@@ -28,9 +28,10 @@ règle, aucun prix.
 | mauvaise réponse | « Dupé ! », « C'était le faux. » ; les jetons filent vers la signature du faux |
 | auteur du faux | au verdict, « signé *nom* » sous le faux, et sa part s'il a dupé |
 | tournée de 15 duels | ration ; à la fin, « À demain ! » et le compte à rebours |
-| onglets | Jouer, Atelier ; dans l'atelier : Créer, Ma vitrine |
+| onglets | Jouer, Mes faux (l'ancien Atelier, 10/12/2026) ; dans Mes faux : Vitrine, De côté, Réserve |
 | poser un faux | « Créer un faux », « Mettre en vente » ; le faux posé sur le plateau, « En vente » |
-| gestes sur un faux | « Ranger », « En réserve », « Remettre » ; « Retoucher » ; « Mettre en avant · 10 duels » (baron dans le code) ; contesté : Retiré |
+| garder une question pour plus tard | signet « Mettre de côté » au verdict ; bloc « De côté » dans Mes faux |
+| gestes sur un faux | « ↓ Réserve », « ↑ Vitrine » ; plume « Retoucher » ; « Mettre en avant · 10 duels » (baron dans le code) ; corbeille « Supprimer » ; contesté : Retiré |
 | plus vrai que nature | Pièce de maître |
 | victimes depuis la dernière visite | « Tes faux ont trouvé preneur » |
 | arbitre | « Trop proche de l'original. » |
@@ -74,20 +75,27 @@ Le plus efficace de la question, sauf 4 fois sur 10 un faux encore peu vu
 La monnaie de l'expert (décision de l'auteur, 23/11/2026 ; avant : le
 blop, une tache d'encre). Plus bas, l'historique parle d'écus pour la clarté.
 
-- 20 au départ (`ECUS_DEPART`, 23/11/2026 ; 10 avant) : de quoi poser un faux en direct dès la première partie. Gains et pertes selon la mise (`MISES`).
-- Faux posé dans l'atelier : 10 (`PRIX_PIEGE`). Le joueur choisit la famille ;
-  le jeu lui donne la question qui a le moins de faux en vie.
-- Faux posé en direct, juste après un duel, sur cette question : 15
-  (`PRIX_DIRECT`). Le prix est gardé avec le faux (`prix`).
+- 20 au départ (`ECUS_DEPART`, 23/11/2026 ; 10 avant) : de quoi poser un faux dès la première partie. Gains et pertes selon la mise (`MISES`).
+- Un faux : 10 (`PRIX_PIEGE`), un seul prix depuis le 10/12/2026 (avant : 10 dans la liste de
+  l'atelier, 15 en direct, `PRIX_DIRECT`). Le prix est gardé avec le faux (`prix`).
 - La pastille de l'écu est une pièce frappée d'un fleuron.
 
 ## Fabriquer un faux
 
+- À la volée (décision de l'auteur, 10/12/2026) : le faux se crée juste après la vraie trouvée,
+  sur cette question, et nulle part ailleurs. Plus de liste des questions authentifiées : la
+  question à falsifier arrive au hasard du duel (« effet gacha »), et l'écran reste lisible.
+- Sans les écus ou sans place libre, le signet du verdict met la question de côté (gratuit,
+  `COTE_MAX` = 3 à la fois). Elle attend dans Mes faux, bloc « De côté » : « −10 » pour la
+  falsifier, croix pour l'oublier. Le serveur refuse un faux qui n'est ni du dernier duel ni
+  d'une question de côté (403).
+- Supprimer un faux (corbeille, confirmé) : définitif, gratuit, la place se libère ; ses écus
+  restent acquis et la question ne se refalsifie pas (un faux par joueur et par question).
+
 - On ne contrefait que les pièces authentifiées, c'est-à-dire les lots où l'on a
   trouvé la vraie (24/11/2026) : on les a eues entre les mains. Le
-  joueur floué ne peut pas contrefaire ce lot : en direct le bouton −15 est grisé,
-  et dans l'atelier le lot n'est plus listé du tout (26/11/2026) ; le serveur
-  refuse aussi (403). Le 23/11/2026, l'atelier
+  joueur floué ne peut pas contrefaire ce lot : pas de bouton au verdict ; le
+  serveur refuse aussi (403). Le 23/11/2026, l'atelier
   ne proposait déjà que des lots expertisés : avant, on pouvait faire défiler
   une famille rare (les métiers) et apprendre toutes ses réponses. Un lot neuf
   se contrefait en direct, juste après l'avoir authentifié. Familles vides
@@ -136,7 +144,7 @@ Faussaires, 20 premiers et ta place. Classé sans pseudo : « Signe ton nom ».
 
 ## Défi par lien
 
-Décidé le 25/11/2026. Dès 3 faux en vente (`DEFI_MIN`), « Ma vitrine »
+Décidé le 25/11/2026. Dès 3 faux en vente (`DEFI_MIN`), « Mes faux »
 propose « Défier un ami » ; avant, le bouton est grisé avec la jauge (« 2/3 »).
 Le lien (`?defi=CODE`, code tiré au hasard, 8 caractères) ouvre une invitation
 (« Mlle Rubicon te met au défi », nombre de pièces), puis une tournée sur les lots
@@ -182,7 +190,7 @@ la pose (423 si pleine), actes payants déduits du solde.
   le serveur).
 - Pseudo : un seul par joueur (décision de l'auteur, 23/11/2026). Chaque faux se
   signe au moment de la pose, signature préremplie avec le pseudo ; la changer
-  change le pseudo partout. Modifiable aussi dans « Ma vitrine », ligne « Signé »
+  change le pseudo partout. Modifiable aussi dans « Mes faux », ligne « Signé »
   (2 à 16 caractères : la signature, en 22 px, tient sur une ligne de pièce à 360 px). Une signature libre par faux casserait le lien entre le
   joueur et ses faux, et permettrait de signer du nom d'un autre.
 - Signalement discret sous chaque duel : un faux dit vrai, la vraie réponse
