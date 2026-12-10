@@ -10,6 +10,9 @@ Données : SQLite dans BONIMENTEUR_DATA_DIR, à défaut le volume Railway
 (RAILWAY_VOLUME_MOUNT_PATH), puis var/ en local. Questions et faux de départ :
 data/ du dépôt, lus au démarrage.
 """
+import base64
+import hashlib
+import hmac
 import json
 import os
 import re
@@ -26,7 +29,7 @@ from collections import defaultdict, deque
 
 from fastapi import FastAPI, HTTPException, Request, Response
 from fastapi.middleware.gzip import GZipMiddleware
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
@@ -92,8 +95,10 @@ _compteurs: dict = defaultdict(deque)
 
 
 def _ip(request: Request) -> str:
-    fwd = request.headers.get("x-forwarded-for", "")
-    return fwd.split(",")[0].strip() or (request.client.host if request.client else "?")
+    """Adresse du joueur : X-Real-IP, posé par le bord de Railway (docs.railway.com, « Public
+    Networking > Specs & Limits »). Le premier élément de X-Forwarded-For, lu avant le 10/12/2026,
+    vient du client : en le changeant à chaque requête, on passait toutes les limites (LIMITES)."""
+    return request.headers.get("x-real-ip", "").strip() or (request.client.host if request.client else "?")
 
 
 def _limiter(request: Request, sorte: str):
@@ -196,6 +201,27 @@ def _compter(c, montres, ordre, erreur, mise=1):
 db = _base()
 
 
+def _sel() -> bytes:
+    """Clé secrète du serveur, tirée une fois et gardée avec la base : elle sert à dériver
+    l'identifiant public d'un joueur (_public) de son identifiant secret (le cookie)."""
+    f = DONNEES / "sel"
+    if not f.exists():
+        f.write_text(secrets.token_hex(32))
+    return bytes.fromhex(f.read_text().strip())
+
+
+SEL = _sel()
+
+
+def _public(j: str) -> str:
+    """Identifiant public d'un joueur, seul montré aux autres (auteur d'un faux, classements,
+    pseudos). Avant le 10/12/2026, l'API montrait la valeur même du cookie : la copier dans son
+    navigateur suffisait à jouer, dépenser et supprimer à la place d'un autre."""
+    if not IDENTIFIANT.match(j or ""):
+        return j
+    return "p_" + base64.urlsafe_b64encode(hmac.new(SEL, j.encode(), hashlib.sha256).digest())[:22].decode()
+
+
 def _ms():
     return int(time.time() * 1000)
 
@@ -210,8 +236,7 @@ def _joueur(request: Request, response: Response | None = None) -> str:
         raise HTTPException(401, "joueur inconnu")
     _limiter(request, "identite")
     j = "j_" + secrets.token_urlsafe(16)[:22]
-    response.set_cookie(COOKIE, j, max_age=COOKIE_AGE, httponly=True, samesite="lax",
-                        secure=request.url.scheme == "https" or request.headers.get("x-forwarded-proto") == "https")
+    _poser_cookie(request, response, j)
     return j
 
 
@@ -273,15 +298,27 @@ def _communaute() -> dict:
     return {"joueurs": n, "objectif": next((p for p in PALIERS if p > n), n + 1)}
 
 
+# Classements recalculés au plus toutes les 30 s : chaque page relit l'état toutes les 20 s, et le
+# calcul (tous les duels de la semaine) prenait 100 ms sur 2 000 joueurs et 60 000 duels, sous le
+# verrou de la base (mesure du 10/12/2026). Assez pour saturer le serveur à 200 joueurs en ligne.
+CLASSEMENT_S = 30
+_cache_classement: dict = {}
+
+
 def _classement(j: str) -> dict:
     """Deux classements de la semaine (demande de l'auteur, 25/11/2026) : les experts (pièces
     authentifiées) et les faussaires (joueurs dupés). Pour chacun : les 20 premiers, le premier
-    de la semaine passée et la place du joueur."""
-    def un(compter):
-        semaine, passee = compter(_lundi_ms()), compter(_lundi_ms(1), _lundi_ms())
+    de la semaine passée et la place du joueur. Identifiants publics (_public)."""
+    lundi, maintenant = _lundi_ms(), time.monotonic()
+    if _cache_classement.get("cle") != lundi or maintenant - _cache_classement.get("t", -1e9) > CLASSEMENT_S:
+        _cache_classement.update(cle=lundi, t=maintenant, listes={
+            nom: (compter(lundi), compter(_lundi_ms(1), lundi)) for nom, compter in (("experts", _experts), ("faussaires", _piegeurs))})
+
+    def un(semaine, passee):
         moi = next(({"rang": i + 1, "n": r["n"]} for i, r in enumerate(semaine) if r["id"] == j), None)
-        return {"semaine": semaine[:20], "passee": passee[0] if passee else None, "moi": moi}
-    return {"experts": un(_experts), "faussaires": un(_piegeurs)}
+        return {"semaine": [{"id": _public(r["id"]), "n": r["n"]} for r in semaine[:20]],
+                "passee": {"id": _public(passee[0]["id"]), "n": passee[0]["n"]} if passee else None, "moi": moi}
+    return {nom: un(*l) for nom, l in _cache_classement["listes"].items()}
 
 
 def _solde(joueur: str) -> int:
@@ -325,11 +362,35 @@ def _places(joueur: str) -> tuple[int, int]:
     return sum(_situation(f)["en_vente"] for f in ids), places
 
 
+def _poser_cookie(request: Request, response: Response, j: str):
+    response.set_cookie(COOKIE, j, max_age=COOKIE_AGE, httponly=True, samesite="lax",
+                        secure=request.url.scheme == "https" or request.headers.get("x-forwarded-proto") == "https")
+
+
 @app.get("/api/moi")
 def moi(request: Request, response: Response):
     j = _joueur(request, response)
+    # Cookie renouvelé à chaque visite : sans ça, il expirait 400 jours après la première, partie perdue.
+    _poser_cookie(request, response, j)
     with _verrou:
-        return {"id": j, "solde": _solde(j), "ration": RATION - _joues_aujourdhui(j)}
+        return {"id": _public(j), "solde": _solde(j), "ration": RATION - _joues_aujourdhui(j)}
+
+
+@app.get("/api/sauvegarde")
+def sauvegarde(request: Request):
+    """Lien de reprise : ouvert sur un autre appareil (ou après avoir effacé ses cookies), il y
+    remet la partie. C'est la clé du joueur : la page ne le montre qu'à sa demande."""
+    j = _joueur(request)
+    return {"lien": str(request.base_url).rstrip("/") + "/reprendre?cle=" + j}
+
+
+@app.get("/reprendre")
+def reprendre(request: Request, cle: str = ""):
+    _limiter(request, "identite")
+    r = RedirectResponse("/", status_code=303)
+    if IDENTIFIANT.match(cle):
+        _poser_cookie(request, r, cle)
+    return r
 
 
 @app.get("/api/etat")
@@ -354,15 +415,15 @@ def _questions_vues_par(j: str, joues: set) -> dict:
 def _faux_vus_par(j: str, joues: set) -> list:
     """Les faux, sans le texte de ceux d'autrui sur les questions que le joueur n'a pas jouées :
     sinon la vraie se devinait en retirant les textes connus des deux pièces du duel."""
-    return [f if (f["mot"] in joues or f["auteur"] == j) else {c: v for c, v in f.items() if c not in ("texte", "categorie")}
-            for f in _tous_les_faux()]
+    return [{**(f if (f["mot"] in joues or f["auteur"] == j) else {c: v for c, v in f.items() if c not in ("texte", "categorie")}),
+             "auteur": _public(f["auteur"])} for f in _tous_les_faux()]
 
 
 def _etat(j: str, defi: str = ""):
     lignes = db.execute("SELECT * FROM choix WHERE joueur = ? OR erreur = 1 AND EXISTS (SELECT 1 FROM faux f "
                         "WHERE f.auteur = ? AND instr(choix.montres, '\"' || f.id || '\"') > 0)", (j, j)).fetchall()
     choix = [{**dict(r), "montres": json.loads(r["montres"]), "ordre": json.loads(r["ordre"]),
-              "erreur": bool(r["erreur"])} for r in lignes]
+              "erreur": bool(r["erreur"]), "joueur": _public(r["joueur"])} for r in lignes]
     stats = {r["faux"]: [r["vu"], r["pris"], r["demasque"], r["rendu"]] for r in db.execute("SELECT * FROM stats")}
     joues = {r[0] for r in db.execute("SELECT mot FROM choix WHERE joueur = ?", (j,))}
     return {
@@ -370,15 +431,15 @@ def _etat(j: str, defi: str = ""):
         "mots": _questions_vues_par(j, joues),
         "pieges": _faux_vus_par(j, joues),
         "choix": choix,
-        "contestations": [dict(r) for r in db.execute("SELECT piege, joueur, mot, t FROM contestations")],
+        "contestations": [{**dict(r), "joueur": _public(r["joueur"])} for r in db.execute("SELECT piege, joueur, mot, t FROM contestations")],
         # Actes des faussaires (rangements, places, barons) : la page en tire l'état de chaque faux.
         # Les textes des retouches sont déjà dans les faux.
-        "actes": [{"joueur": r["joueur"], "sorte": r["sorte"], "faux": r["faux"], "prix": r["prix"], "t": r["t"],
+        "actes": [{"joueur": _public(r["joueur"]), "sorte": r["sorte"], "faux": r["faux"], "prix": r["prix"], "t": r["t"],
                    **({"vu0": r["base_vu"] or 0} if r["sorte"] == "baron" else {}),
                    **({"mot": r["mot"]} if r["sorte"] in ACTES_DE_QUESTION else {})}
                   for r in db.execute("SELECT * FROM actes WHERE sorte != 'retouche' AND sorte NOT IN ('cote', 'oubli') "
                                       "OR joueur = ? ORDER BY id", (j,))],
-        "joueurs": {r["id"]: r["pseudo"] for r in db.execute("SELECT id, pseudo FROM joueurs")},
+        "joueurs": {_public(r["id"]): r["pseudo"] for r in db.execute("SELECT id, pseudo FROM joueurs")},
         # Accueil : podium des faussaires de la semaine et jauge des joueurs (le classement ne
         # peut pas se calculer dans la page, qui ne reçoit que les duels du joueur).
         "classement": _classement(j),
@@ -398,7 +459,7 @@ def _defi(code: str) -> dict:
     if not CODE_DEFI.match(code or ""):
         return {}
     r = db.execute("SELECT code, auteur, t FROM defis WHERE code = ?", (code,)).fetchone()
-    return {r["code"]: {"auteur": r["auteur"], "t": r["t"]}} if r else {}
+    return {r["code"]: {"auteur": _public(r["auteur"]), "t": r["t"]}} if r else {}
 
 
 class Defi(BaseModel):
@@ -572,7 +633,7 @@ def _donne_ouverte(j: str, faux: dict) -> str | None:
 
 def _lot_du_defi(code: str, piege: dict | None) -> bool:
     """Le faux demandé est-il de l'auteur du défi joué ? Un défi sert ses propres lots."""
-    return bool(piege) and piege["auteur"] == _defi(code).get(code, {}).get("auteur")
+    return bool(piege) and _public(piege["auteur"]) == _defi(code).get(code, {}).get("auteur")
 
 
 @app.post("/api/donne")
@@ -607,7 +668,7 @@ def donner(d: Donne, request: Request):
     q, f = QUESTIONS[d.mot], faux[piege]
     pieces = [{"texte": f["texte"], "categorie": f.get("categorie") or q.get("categorie")}]
     pieces.insert(vrai, {"texte": q["vraie"], "categorie": q.get("categorie")})
-    return {"mot": d.mot, "piege": piege, "auteur": f["auteur"], "pieces": pieces}
+    return {"mot": d.mot, "piege": piege, "auteur": _public(f["auteur"]), "pieces": pieces}
 
 
 class Choix(BaseModel):

@@ -149,7 +149,6 @@ label{font:700 12px/1.4 var(--titre);letter-spacing:.14em;text-transform:upperca
 .liste li.eteint > :not(.actions-faux){opacity:.55}
 .barre{height:6px;border-radius:1px;background:var(--papier-2);overflow:hidden}
 .barre i{display:block;height:100%;background:var(--piege);transform-origin:left}
-.note{font:11px/1.4 var(--titre);color:#8fa596;margin:10px 0 0;text-align:center;letter-spacing:.18em;text-transform:uppercase}
 .etat{font-size:12.5px;font-weight:700;color:var(--vert)}
 .etat.mort{color:var(--rouge)} .etat.star{color:var(--piege)}
 .victimes{display:flex;flex-wrap:wrap;gap:6px}
@@ -335,7 +334,7 @@ label{font:700 12px/1.4 var(--titre);letter-spacing:.14em;text-transform:upperca
    de la place libre va sous le podium, autres jeux et jauge alignés en bas (comme Discoverium). */
 .accueil-haut::before{content:"";flex:0 0 clamp(0px,4svh - 24px,24px)}
 .accueil-haut::after{content:"";flex:1 1 0}
-.accueil-haut > .communaute,.accueil-haut > .cross-titre,.accueil-haut > .cross-promos{order:1}
+.accueil-haut > .communaute,.accueil-haut > .sauver,.accueil-haut > .cross-titre,.accueil-haut > .cross-promos{order:1}
 .decor{position:relative;width:100%;max-width:330px;height:138px}
 .accueil h1.logo{font-size:34px;letter-spacing:.08em;line-height:1.1}
 .tagline{margin:0;font:700 18px/1.3 var(--titre);letter-spacing:.05em;color:#e7d6a0}
@@ -373,6 +372,11 @@ label{font:700 12px/1.4 var(--titre);letter-spacing:.14em;text-transform:upperca
 .cross-promos{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
 .cross-promo{display:flex;align-items:center;height:28px;padding:0 13px;border:1.5px solid rgba(233,226,200,.25);border-radius:999px;color:#e9e2c8;text-decoration:none;font:600 13px/1 var(--texte)}
 .cross-promo:hover{border-color:#e7d6a0}
+/* Garder sa partie (10/12/2026) : le lien de reprise, pour un autre appareil ou des cookies effacés. */
+.sauver{width:100%;max-width:380px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px}
+.sauver .cross-promo{background:none;cursor:pointer;gap:6px;height:34px;border-color:rgba(233,226,200,.6)}
+.sauver .cross-promo svg{width:16px;height:16px}
+.sauver input{flex:1;min-width:0;height:34px;padding:2px 8px;font:13px var(--texte);border:1.5px solid var(--or);border-radius:3px;background:var(--creux);color:var(--encre)}
 .home-about{width:100%;max-width:460px;margin-top:26px;/* + 8 px d'espacement : « Comment jouer » commence 8 px sous le bord */padding:14px 16px;text-align:left;border-radius:6px;background:var(--papier);color:var(--encre)}
 .home-about summary{font:700 15px/1.3 var(--titre);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
 .regles{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:15px}
@@ -877,6 +881,7 @@ label{color:var(--encre)}
     <div class="communaute" id="communaute" hidden>
       <div class="communaute-ligne"><span class="communaute-txt"><b id="commN">0</b> joueurs, objectif <span id="commObj">10</span></span><span class="communaute-barre" aria-hidden="true"><i id="commBarre"></i></span></div>
     </div>
+    <div class="sauver" id="sauver" hidden><button class="cross-promo" type="button" id="sauverBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M14 9l2 2"/></svg>Garder ma partie</button></div>
     <p class="cross-titre">Nos autres jeux</p>
     <div class="cross-promos">
       <a class="cross-promo" href="https://www.discoverium.fr" target="_blank" rel="noopener">Discoverium</a>
@@ -907,7 +912,6 @@ label{color:var(--encre)}
     <button id="o-atelier" role="tab" aria-selected="false" data-ecran="atelier">Mes faux</button>
   </nav>
   <main id="ecran" class="carte" aria-live="polite"><p class="centre">Chargement…</p></main>
-  <p class="note">Prototype</p>
 </div>
 
 <script src="serveur.js"></script>
@@ -2096,6 +2100,20 @@ async function majAccueil() {
     document.getElementById("commN").textContent = cm.joueurs; document.getElementById("commObj").textContent = cm.objectif;
     requestAnimationFrame(() => { document.getElementById("commBarre").style.transform = `scaleX(${Math.min(cm.joueurs / cm.objectif, 1)})`; });
   }
+  // Lien de reprise (site seulement : sur claude.ai, la partie suit le compte claude.ai).
+  const sv = document.getElementById("sauver"), svb = document.getElementById("sauverBtn");
+  sv.hidden = !(window.__site && aJoue);
+  if (svb) svb.onclick = garderPartie;
+}
+async function garderPartie() {
+  const sv = document.getElementById("sauver");
+  let lien = "";
+  try { lien = (await fetch("/api/sauvegarde", { credentials: "same-origin" }).then(r => r.json())).lien; } catch (e) {}
+  if (!lien) return;
+  sv.innerHTML = `<input id="sauverLien" readonly aria-label="Lien de ta partie" value="${esc(lien)}"><button class="cross-promo" type="button" id="sauverCopie">Copier</button>`;
+  const ch = document.getElementById("sauverLien"), bc = document.getElementById("sauverCopie");
+  ch.onfocus = () => ch.select();
+  bc.onclick = () => { try { navigator.clipboard.writeText(lien).then(() => { bc.textContent = "Copié"; }, () => { ch.select(); }); } catch (e) { ch.select(); } };
 }
 function signerAccueil() {
   const pm = document.getElementById("pdMoi");
@@ -2199,8 +2217,9 @@ document.querySelectorAll(".onglets button").forEach(b => b.onclick = () => mont
 const pret = () => S.charge.mots && S.charge.pieges && S.charge.choix;
 /* Sur claude.ai, questions et faux de Mr Halifax sont publiés avec la page (donnees.json, construit
    depuis data/) : ils ne changent jamais en jeu, la base ne garde que ce qu'écrivent les joueurs. Sur
-   Railway, pas de fichier : le serveur les fournit par /api/etat (serveur.js). */
-const PRET_DONNEES = fetch("donnees.json").then(r => r.ok ? r.json() : null).catch(() => null);
+   Railway, pas de fichier : le serveur les fournit par /api/etat (serveur.js), et la page ne le
+   demande pas (une erreur 404 dans la console et une requête de plus avant le démarrage). */
+const PRET_DONNEES = window.__site ? Promise.resolve(null) : fetch("donnees.json").then(r => r.ok ? r.json() : null).catch(() => null);
 (async () => {
   const minuteur = setTimeout(() => { if (!pret()) { afficher("jeu"); $e.innerHTML = `<p class="alerte">Les mots ne répondent pas encore. Vérifie ta connexion : il faut être connecté à claude.ai pour jouer.</p>`; } }, 10000);
   try { [db, user] = await Promise.all([window.claude?.use?.("db") ?? null, window.claude?.use?.("user") ?? null]); } catch (e) { db = null; }
