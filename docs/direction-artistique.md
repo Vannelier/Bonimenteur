@@ -88,10 +88,11 @@ jetons (`ramasse`, demande de l'auteur, 09/12/2026) :
 | 0,72 s | | les jetons filent un à un vers la signature du faux |
 | 0,8 s | | le solde tremble et baisse |
 | 0,95 s | | la part du faussaire apparaît (« +2 ») |
-| 1 s | la pile part au solde | |
+| 1 s | les jetons gagnés partent au solde, la mise reste sur la carte | |
 | 1,3 s | le solde bondit et monte | |
 
-« Je crois » dupé ne coûte rien : le jeton revient au solde. Le solde garde
+« Je crois » dupé ne coûte rien : le jeton tremble puis s'efface sur place (0,72 s),
+le solde ne bouge pas (10/12/2026). Le solde garde
 l'ancien chiffre jusqu'à l'arrivée des jetons. « Suivante » reste libre. Le verdict (réplique au feutre, gain
 en vert ou en rouge) et les boutons s'affichent d'un coup.
 
