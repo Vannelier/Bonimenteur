@@ -109,8 +109,9 @@ bouton d'action visible.
 
 Ouvert, après le lancement :
 
-- Volume Railway sans sauvegarde planifiée (constaté le 10/12/2026 : aucune sauvegarde, aucun
-  calendrier).
+- Volume Railway sans sauvegarde planifiée (constaté le 10/12/2026). Les sauvegardes Railway
+  demandent le plan Pro : fait le 11/12/2026, copies datées sur le volume et
+  rapatriées sur la machine de l'auteur, sans service extérieur (`docs/sauvegarde.md`).
 - Deux comptes (deux appareils) voient deux faux différents pour la même question : le texte commun
   est la vraie. Inévitable tant que chaque joueur reçoit son faux ; à surveiller.
 - Transfert d'écus entre comptes : un compte jetable perd exprès (mise 3) contre les faux d'un autre,

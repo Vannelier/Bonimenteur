@@ -15,6 +15,7 @@ branchée sur l'API. Sur claude.ai, `serveur.js` ne fait rien.
 |---|---|
 | `app/pseudos.py` | Filtre des pseudos, copie exacte de Vocabulium (`tests/test_copies.py`) : ne pas l'éditer ici. Appliqué aussi aux textes des faux. |
 | `app/main.py` | Serveur : page, API (`/api/moi`, `/api/etat` (avec les classements de la semaine, experts `_experts` et faussaires `_piegeurs`, et la jauge des joueurs, `_communaute`), `/api/pieges`, `/api/donne` (duel distribué, ordre gardé dans `donnes` ; la question distribuée et pas jouée revient d'abord, `_donne_ouverte`), `/api/choix` (jugé ici), `/api/contestations`, `/api/signalements`, `/api/pseudo`, `/api/actes` (gestes du faussaire sur son étal, `_situation`, `_places`), `/api/defis` (défi par lien ; `/api/etat?defi=CODE` ne renvoie que ce défi), `/api/sauvegarde` et `/reprendre` (lien de reprise de la partie)), SQLite. Identité par cookie HttpOnly posé par le serveur, renouvelé à chaque visite ; l'API ne montre que l'identifiant public (`_public`, HMAC de la clé `sel` du volume) ; auteur d'un faux, gain d'un duel, prix et solde décidés ici. |
+| `app/sauvegarde.py` | Copies datées de la base sur le volume (5), au démarrage puis chaque nuit ; `/admin/…` (jeton `ADMIN_JETON`) pour les rapatrier (`tools/rapatrier.py`) ou en renvoyer une ; restauration par `RESTAURER` (`docs/sauvegarde.md`). Aucun service extérieur. |
 | `prototype/serveur.js` | Interface `window.claude` (collection, doc, user) branchée sur l'API, relue toutes les 20 s et après chaque écriture ; passe à la page les compteurs par faux du serveur (`window.__statsServeur`). |
 | `prototype/index.html` | Le jeu : accueil (canevas des trois autres jeux, les deux podiums de la semaine côte à côte, experts et faussaires, trois places chacun, `majAccueil`, `PODIUM`), classements complets en deux onglets (`ecranClassement`), duels sur le plateau (`afficherDuel`, `carteJeu`, `questionClaire`, installation animée une fois, `cartonInstalle`), « Mes faux » (écran `atelier` dans le code : Vitrine, places en petites cartes ; De côté, questions gardées `deCote`, `COTE_MAX` ; Réserve, faux rangés ; ranger, remettre, retoucher, baron, supprimer `confirmerSuppression`, score de chaque faux, `acte`), création à la volée au verdict (`boutonsCreer`), bourse (solde touchable, `bourse`, fiche des gains et dépenses `ficheBourse`), mise du duel en trois paliers, jetons posés sur la réponse, réglette `reglette`, `pointer`, `MISES` ; « Mettre en avant » (`baron` dans le code) ; tout bouton d'achat hors de portée est grisé, `.bouton:disabled`), arbitre, bilan (« À demain ! », `aDemain`). Réglages en tête du script (`TOTAL`, `PRIX_PIEGE`, `COTE_MAX`, `ECUS_DEPART`, `PVQN_VUS`, `CONTEST_MIN`, `MISES`, `ETAL`, `ETAL_MAX`, `prixPlace`, `PRIX_RETOUCHE`, `PRIX_REMISE`, `PRIX_BARON`, `BARON_DUELS`, `BARONS_MAX`, `FAMILLES` et leurs seuils). |
 | `prototype/proches/` | Données de l'arbitre du sens, générées par `tools/proches.py` : `index.json` (mots vides) et 32 paquets `p<k>.json`, chargés par la page à la demande (`listeProches`). Ne pas éditer. |
@@ -28,13 +29,13 @@ branchée sur l'API. Sur claude.ai, `serveur.js` ne fait rien.
 | `tools/icones.py` | Favicon et icônes d'application (sceau de cire et plume dorée), sur fond transparent : `prototype/favicon.svg`, `favicon.ico` (frames BMP dont le masque AND porte la même transparence que l'alpha, sans quoi un carré noir entourait le sceau), `img/`. |
 | `tools/economie.py` | Modèle chiffré de la mise à trois paliers et de la vitrine (`docs/economie.md`). |
 | `tools/categories.py` | Relève dans le Wiktionnaire la catégorie grammaticale des définitions (`categorie`), à relire. |
-| `docs/` | `artefacts.md` (thèmes de questions et leur présentation sur les cartes : à lire avant d'en ajouter un), `audit.md` (audit du 23/11/2026, points ouverts), `conception.md` (règles, économie, chemin), `economie.md` (mise et vitrine), `questions.md` (charte, familles), `arbitre.md`, `direction-artistique.md`. |
+| `docs/` | `artefacts.md` (thèmes de questions et leur présentation sur les cartes : à lire avant d'en ajouter un), `audit.md` (audit du 23/11/2026, points ouverts), `sauvegarde.md` (copies, rapatriement, restauration), `conception.md` (règles, économie, chemin), `economie.md` (mise et vitrine), `questions.md` (charte, familles), `arbitre.md`, `direction-artistique.md`. |
 
 ## Commandes
 
 ```
 pip install -r requirements-dev.txt
-python -m pytest -q                                    # 30 tests, ~6 s
+python -m pytest -q                                    # 34 tests, ~6 s
 uvicorn app.main:app --reload                          # http://127.0.0.1:8000
 VOCABULIUM_DIR=../Vocabulium python tools/proches.py   # après un ajout de question
 ```
@@ -44,7 +45,8 @@ CI : `.github/workflows/tests.yml` lance `pytest -q` sur chaque PR.
 ## Variables d'environnement
 
 `BONIMENTEUR_DATA_DIR` (base SQLite ; à défaut le volume Railway,
-`RAILWAY_VOLUME_MOUNT_PATH`, puis `var/` en local).
+`RAILWAY_VOLUME_MOUNT_PATH`, puis `var/` en local). `ADMIN_JETON` (adresses `/admin/…` des
+sauvegardes) ; `RESTAURER=<nom>` (restauration au démarrage). `docs/sauvegarde.md`.
 
 ## Invariants
 
