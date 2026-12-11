@@ -89,6 +89,11 @@ CI : `.github/workflows/tests.yml` lance `pytest -q` sur chaque PR.
 
 - Explicatif par l'image, pas par le texte : pastilles et icônes plutôt que
   des phrases d'explication.
+- Aucun emoji, ni dans la page ni dans le texte partagé (décision de l'auteur,
+  11/12/2026, comme dans les trois autres jeux : `CLAUDE.md` de Discoverium,
+  « Interface : aucun emoji »). Icônes dessinées (`IC`), pastilles, couleurs ;
+  signes à une couleur permis (✓, ✗, ★, ×). La série du partage s'écrit en
+  ✓ et ✗, plus en carrés vert et rouge.
 - Plateau de carton (`docs/direction-artistique.md`) : réponses sur fond blanc, coche et croix
   au verdict, jetons posés sur la réponse, signature du faux (et sa part s'il a dupé) au verdict.
 - Mise en page et règles d'animation communes aux trois autres jeux
