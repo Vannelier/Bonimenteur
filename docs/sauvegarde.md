@@ -7,7 +7,7 @@ demandent le plan Pro (constaté le 11/12/2026). Code : `app/sauvegarde.py`.
 
 | | Où | Protège de |
 |---|---|---|
-| Copies datées | volume Railway, `sauvegardes/AAAA-MM-JJ.db.gz`, 14 dernières (`GARDER`) | erreur, base abîmée, mauvais déploiement |
+| Copies datées | volume Railway, `sauvegardes/AAAA-MM-JJ.db.gz`, 5 dernières (`GARDER`) | erreur, base abîmée, mauvais déploiement |
 | Copies rapatriées | machine de l'auteur, `tools/rapatrier.py` | perte du volume ou du service |
 
 - Copie cohérente de SQLite (API de sauvegarde, base ouverte), compressée.

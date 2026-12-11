@@ -20,7 +20,7 @@ from zoneinfo import ZoneInfo
 
 PARIS = ZoneInfo("Europe/Paris")
 HEURE = 4        # 4 h, heure de Paris : peu de joueurs
-GARDER = 14      # copies datées gardées sur le volume : deux semaines
+GARDER = 5       # copies datées gardées sur le volume : cinq jours (choix de l'auteur, 11/12/2026)
 NOM = re.compile(r"^[A-Za-z0-9_-]{1,40}$")   # nom d'une copie, sans « .db.gz »
 DATEE = re.compile(r"^\d{4}-\d{2}-\d{2}\.db\.gz$")
 
