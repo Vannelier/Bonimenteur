@@ -695,6 +695,9 @@ label{color:var(--encre)}
 .fiche-bourse .bouton{margin-top:6px}
 .confirm-place{overflow-y:auto}
 @media (max-height:600px){.fiche-bourse{gap:5px;padding:10px 12px}.fb-liste li{min-height:26px}.fb-solde{font-size:20px}.fiche-bourse .bouton{min-height:44px}}
+/* Bilan : soutien (Ko-fi), une ligne discrète sous les boutons, sans emoji. */
+.soutien{margin:2px 0 0;font-size:14px;line-height:1.4;color:var(--doux);text-align:center}
+.soutien a{color:var(--encre);font-weight:700;text-underline-offset:3px}
 /* Fin de la ration : « À demain ! » et le compte à rebours. */
 .a-demain{display:flex;flex-direction:column;align-items:center;gap:10px;padding:14px 12px;border-radius:12px;background:var(--sombre);color:var(--papier)}
 .g-titre{font:400 30px/1 var(--feutre)}
@@ -1744,9 +1747,15 @@ async function bilan() {
     <div class="bl-bourse">${bourse(solde(I))}</div>
     <button class="bouton" type="button" id="versAtelier">${IC.vitrine} Mes faux${possibles ? ` <span class="nb" aria-label="${possibles} de côté">${IC.signet}${possibles}</span>` : ""}</button>
     ${RATION_ACTIVE ? "" : `<button class="bouton plein" type="button" id="encore">Nouvelle vacation</button>`}
-    <button class="bouton" type="button" id="copier">Partager</button>`;
+    <button class="bouton" type="button" id="copier">Partager</button>
+    <p class="soutien">Le jeu te plaît&nbsp;? <a href="https://ko-fi.com/novlease" target="_blank" rel="noopener" id="soutien">Soutenir le créateur</a></p>`;
   const enc = document.getElementById("encore"); if (enc) enc.onclick = nouvelleSerie;
   document.getElementById("versAtelier").onclick = () => montrer("atelier");
+  // Clic Ko-fi compté par le serveur (app/main.py, EVENEMENTS) ; sur l'artifact, sans serveur, rien.
+  document.getElementById("soutien").addEventListener("click", () => {
+    try { fetch("/api/evenement", { method: "POST", keepalive: true, headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ type: "soutien_clic", donnees: { ou: "bilan" } }) }).catch(() => {}); } catch (e) { /* rien */ }
+  });
   const bc = document.getElementById("copier");
   bc.onclick = () => { try { navigator.clipboard.writeText(partage).then(() => { bc.textContent = "Copié"; }, () => { bc.textContent = "Copie impossible ici"; }); } catch (e) { bc.textContent = "Copie impossible ici"; } };
   // Le compte à rebours ne tourne que tant que l'écran est affiché ; à minuit, la ration revient.

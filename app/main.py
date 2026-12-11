@@ -138,6 +138,7 @@ def _base():
         CREATE TABLE IF NOT EXISTS stats (faux TEXT PRIMARY KEY, vu INTEGER NOT NULL DEFAULT 0,
             pris INTEGER NOT NULL DEFAULT 0, demasque INTEGER NOT NULL DEFAULT 0);
         CREATE TABLE IF NOT EXISTS migrations (nom TEXT PRIMARY KEY, t INTEGER NOT NULL);
+        CREATE TABLE IF NOT EXISTS evenements (type TEXT NOT NULL, ou TEXT, t INTEGER NOT NULL);
     """)
     # La mise (08/12/2026) : palier du duel, et ce que chaque faux a rapporté à son auteur (1, 2 ou 6
     # par dupe selon la mise) ; avant, toujours 1. Le vu du faux au moment d'engager un baron.
@@ -754,6 +755,32 @@ def signaler(s: Signalement, request: Request):
                    (s.mot, s.raison, json.dumps(s.pieges), j, _ms()))
         db.commit()
     return {}
+
+
+# Événements que le serveur ne voit pas passer (même forme que `/api/evenement` des trois
+# autres jeux) : type → valeurs permises de `ou`. Sans identifiant de joueur.
+EVENEMENTS = {
+    # Clic sur le lien Ko-fi du bilan (« À demain ! »).
+    "soutien_clic": {"bilan"},
+}
+
+
+class Evenement(BaseModel):
+    type: str = Field(max_length=24)
+    donnees: dict = {}
+
+
+@app.post("/api/evenement", status_code=204)
+def evenement(e: Evenement, request: Request):
+    _limiter(request, "ecriture")
+    permis = EVENEMENTS.get(e.type)
+    ou = e.donnees.get("ou")
+    if permis is None or ou not in permis:
+        return Response(status_code=204)
+    with _verrou:
+        db.execute("INSERT INTO evenements (type, ou, t) VALUES (?, ?, ?)", (e.type, ou, _ms()))
+        db.commit()
+    return Response(status_code=204)
 
 
 RESERVES = {"truffe", "mr halifax", "m halifax", "monsieur halifax", "halifax", "un joueur", "toi", "bonimenteur", "admin"}
