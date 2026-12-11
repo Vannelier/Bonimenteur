@@ -33,6 +33,7 @@ from fastapi.responses import FileResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
+from app import sauvegarde as copies
 from app.pseudos import NAME_FALLBACK, is_offensive_name
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -198,6 +199,7 @@ def _compter(c, montres, ordre, erreur, mise=1):
                   "rendu = rendu + excluded.rendu", (f, pris, dem, pris * MISES.get(mise, MISES[1])[2]))
 
 
+copies.restaurer_au_demarrage(DONNEES)   # RESTAURER=AAAA-MM-JJ (docs/sauvegarde.md)
 db = _base()
 
 
@@ -789,7 +791,8 @@ def nommer(p: Pseudo, request: Request):
 
 @app.get("/sante")
 def sante():
-    return {"ok": True}
+    # Dernière sauvegarde envoyée (app/sauvegarde.py), et la dernière erreur s'il y en a eu une.
+    return {"ok": True, "sauvegarde": copies.ETAT}
 
 
 @app.get("/")
@@ -797,4 +800,5 @@ def accueil():
     return FileResponse(PAGE / "index.html", headers={"Cache-Control": "no-cache"})
 
 
+copies.demarrer(db, _verrou, DONNEES)   # chaque nuit vers R2, si SAUVEGARDE_S3_* sont posées
 app.mount("/", StaticFiles(directory=PAGE), name="page")
