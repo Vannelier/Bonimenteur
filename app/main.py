@@ -33,6 +33,7 @@ from fastapi.responses import FileResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
+from app import sauvegarde as garde
 from app.pseudos import NAME_FALLBACK, is_offensive_name
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -199,6 +200,7 @@ def _compter(c, montres, ordre, erreur, mise=1):
                   "rendu = rendu + excluded.rendu", (f, pris, dem, pris * MISES.get(mise, MISES[1])[2]))
 
 
+garde.restaurer_au_demarrage(DONNEES, os.environ.get("RESTAURER", "").strip())   # docs/sauvegarde.md
 db = _base()
 
 
@@ -816,7 +818,8 @@ def nommer(p: Pseudo, request: Request):
 
 @app.get("/sante")
 def sante():
-    return {"ok": True}
+    # Dernière sauvegarde envoyée (app/sauvegarde.py), et la dernière erreur s'il y en a eu une.
+    return {"ok": True, "sauvegarde": garde.ETAT}
 
 
 @app.get("/")
@@ -824,4 +827,58 @@ def accueil():
     return FileResponse(PAGE / "index.html", headers={"Cache-Control": "no-cache"})
 
 
+# Copies de la base (docs/sauvegarde.md) : chaque nuit sur le volume ; l'auteur les rapatrie sur
+# sa machine (tools/rapatrier.py) et peut en renvoyer une pour la restaurer. Sans ADMIN_JETON,
+# ces adresses n'existent pas.
+ADMIN_MAX = 200 * 1024 * 1024   # taille d'une copie téléversée ; la base compressée fait quelques Mo
+
+
+def _admin(request: Request):
+    _limiter(request, "ecriture")
+    jeton = os.environ.get("ADMIN_JETON", "")
+    donne = request.headers.get("authorization", "").removeprefix("Bearer ").strip()
+    if len(jeton) < 24 or not hmac.compare_digest(donne.encode(), jeton.encode()):
+        raise HTTPException(404, "Not Found")
+
+
+@app.get("/admin/sauvegardes")
+def lister_copies(request: Request):
+    _admin(request)
+    return [{"nom": f.name.removesuffix(".db.gz"), "octets": f.stat().st_size, "t": int(f.stat().st_mtime * 1000)}
+            for f in garde.copies(DONNEES)]
+
+
+@app.get("/admin/sauvegarde")
+def telecharger_copie(request: Request, nom: str = ""):
+    """Une copie du volume (nom), ou une copie faite à l'instant (sans nom)."""
+    _admin(request)
+    if nom:
+        if not garde.NOM.match(nom) or not (garde.dossier(DONNEES) / f"{nom}.db.gz").exists():
+            raise HTTPException(404, "copie inconnue")
+        contenu = (garde.dossier(DONNEES) / f"{nom}.db.gz").read_bytes()
+    else:
+        nom, contenu = "bonimenteur-" + datetime.now(PARIS).strftime("%Y-%m-%d-%H%M"), garde.copie(db, _verrou)
+    return Response(contenu, media_type="application/gzip",
+                    headers={"Content-Disposition": f'attachment; filename="{nom}.db.gz"'})
+
+
+@app.post("/admin/restauration")
+async def televerser_copie(request: Request, nom: str):
+    """Dépose une copie (venue de la machine de l'auteur) dans le volume ; RESTAURER=<nom> la
+    met en place au redémarrage suivant."""
+    _admin(request)
+    if not garde.NOM.match(nom) or re.match(r"^\d{4}-\d{2}-\d{2}$", nom):
+        raise HTTPException(422, "nom invalide (pas de date : réservé aux copies du serveur)")
+    contenu = await request.body()
+    if len(contenu) > ADMIN_MAX:
+        raise HTTPException(413, "trop gros")
+    try:
+        garde.verifier(contenu)
+    except Exception as e:
+        raise HTTPException(422, f"copie refusée : {e}")
+    (garde.dossier(DONNEES) / f"{nom}.db.gz").write_bytes(contenu)
+    return {"nom": nom, "puis": f"RESTAURER={nom} sur Railway, puis redémarrer"}
+
+
+garde.demarrer(db, _verrou, DONNEES)
 app.mount("/", StaticFiles(directory=PAGE), name="page")
