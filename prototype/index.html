@@ -1731,7 +1731,7 @@ async function bilan() {
   const I = index(), j = aujourdhui(), mesIds = new Set(I.piegesMoi.map(p => p.id));
   const duJourMoi = I.victimes.filter(v => mesIds.has(v.piege) && v.joueur !== moi && jourDe(v.t || 0) === j);
   const dupes = duJourMoi.length, rendus = duJourMoi.reduce((t, v) => t + palier(v.mise).faussaire, 0);
-  const cases = serie.traces.map(n => n ? "🟩" : "🟥").join("");
+  const cases = serie.traces.map(n => n ? "✓" : "✗").join("");
   const trouvees = serie.traces.filter(Boolean).length, possibles = I.deCote.length;
   const partage = `Bonimenteur, vacation${RATION_ACTIVE ? ` du ${j.split("-").reverse().slice(0, 2).join("/")}` : ""} : ${signe(serie.points)} écus\n${cases}${dupes ? `\nMes faux ont dupé ${dupes} joueur${dupes > 1 ? "s" : ""}` : ""}`;
   $e.innerHTML = `${RATION_ACTIVE ? "" : `<h2>Fin de vacation</h2><div class="gros" style="color:${serie.points < 0 ? "var(--faux)" : "var(--ecu)"}">${signe(serie.points)}${IC.ecu}</div>`}${RATION_ACTIVE ? aDemain() : ""}
@@ -1808,7 +1808,7 @@ function oublierDefi() { try { history.replaceState(null, "", location.pathname)
 async function bilanDefi() {
   const d = serie.defi; oublierDefi();
   const dem = serie.traces.filter(x => x === 1).length, n = serie.traces.length;
-  const partage = `Bonimenteur : j'ai démasqué ${dem} faux sur ${n} de ${nom(d.auteur)}\n${serie.traces.map(x => x ? "🟩" : "🟥").join("")}`;
+  const partage = `Bonimenteur : j'ai démasqué ${dem} faux sur ${n} de ${nom(d.auteur)}\n${serie.traces.map(x => x ? "✓" : "✗").join("")}`;
   $e.innerHTML = `<div class="defi-intro"><span class="signe-faux defi-nom">${esc(nom(d.auteur))}</span>
       <div class="gros" aria-label="${dem} faux démasqués sur ${n}">${dem}<span class="defi-sur">/${n}</span></div></div>
     <div class="cases" aria-hidden="true">${serie.traces.map(x => `<i class="${x ? "v" : ""}"></i>`).join("")}</div>
