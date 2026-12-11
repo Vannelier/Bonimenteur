@@ -1,37 +1,40 @@
 # Sauvegarde de la base
 
-Les sauvegardes de volume de Railway demandent le plan Pro (constaté le 11/12/2026). À la place,
-le serveur envoie lui-même la base vers Cloudflare R2 (`app/sauvegarde.py`) : gratuit jusqu'à
-10 Go stockés par mois (developers.cloudflare.com/r2/pricing). Une copie fait quelques Mo
-compressée.
+Sans service extérieur (décision de l'auteur, 11/12/2026). Les sauvegardes de volume de Railway
+demandent le plan Pro (constaté le 11/12/2026). Code : `app/sauvegarde.py`.
 
-## Ce qui part, et quand
+## Deux étages
 
-- Une copie cohérente de `bonimenteur.db` (API de sauvegarde de SQLite, base ouverte), compressée :
-  `bonimenteur/AAAA-MM-JJ.db.gz`. Une par jour ; la même journée s'écrase.
-- La clé `sel` (`bonimenteur/sel`) : sans elle, les identifiants publics (`_public`) changent.
-- Une minute après chaque démarrage, puis chaque nuit à 4 h (Paris).
-- `/sante` dit la dernière sauvegarde envoyée et la dernière erreur (`sauvegarde`).
+| | Où | Protège de |
+|---|---|---|
+| Copies datées | volume Railway, `sauvegardes/AAAA-MM-JJ.db.gz`, 14 dernières (`GARDER`) | erreur, base abîmée, mauvais déploiement |
+| Copies rapatriées | machine de l'auteur, `tools/rapatrier.py` | perte du volume ou du service |
+
+- Copie cohérente de SQLite (API de sauvegarde, base ouverte), compressée.
+- Une minute après chaque démarrage, puis chaque nuit à 4 h (Paris) ; la même journée s'écrase.
+- `/sante` dit la dernière copie et la dernière erreur (`sauvegarde`).
 
 ## Mise en place (une fois)
 
-1. Cloudflare, R2 : créer le bucket `bonimenteur-sauvegardes` (région automatique).
-2. Bucket, Settings, Object lifecycle rules : supprimer les objets du préfixe `bonimenteur/2`
-   après 30 jours (garde `sel`).
-3. R2, Manage API tokens : jeton « Object Read & Write » limité à ce bucket. Noter l'Access Key
-   ID, le Secret Access Key et l'endpoint `https://<compte>.r2.cloudflarestorage.com`.
-4. Railway, service bonimenteur, Variables : `SAUVEGARDE_S3_ENDPOINT`, `SAUVEGARDE_S3_BUCKET`,
-   `SAUVEGARDE_S3_CLE`, `SAUVEGARDE_S3_SECRET`. Le redéploiement envoie une première copie :
-   la vérifier sur `/sante` et dans le bucket.
+1. Railway, service bonimenteur, Variables : `ADMIN_JETON`, 24 caractères au moins
+   (`python -c "import secrets; print(secrets.token_urlsafe(32))"`). Sans lui, les adresses
+   `/admin/…` répondent 404.
+2. Sur sa machine, garder le même jeton dans la variable `ADMIN_JETON`.
+3. Rapatrier : `python tools/rapatrier.py` écrit `sauvegardes/bonimenteur-<date>.db.gz`. À lancer
+   chaque jour par le planificateur de la machine (cron, Planificateur de tâches) ou à la main.
 
 ## Restaurer
 
-Sur Railway :
+Une copie du volume :
 
-1. Choisir le jour : `python tools/restaurer.py` (mêmes variables en local) ou la liste du bucket.
-2. Ajouter la variable `RESTAURER=AAAA-MM-JJ`. Au redémarrage, avant d'ouvrir la base, le
-   serveur la remplace par la copie de ce jour. L'ancienne reste dans le volume
-   (`bonimenteur.db.avant-<date>`). Un fichier témoin empêche de refaire la restauration.
+1. `python tools/rapatrier.py --liste`, choisir le jour.
+2. Railway : variable `RESTAURER=AAAA-MM-JJ`. Au redémarrage, avant d'ouvrir la base, le serveur
+   la remplace par cette copie. L'ancienne reste dans le volume (`bonimenteur.db.avant-<date>`).
+   Un fichier témoin empêche de refaire la restauration.
 3. Retirer la variable.
 
-En local : `python tools/restaurer.py AAAA-MM-JJ` écrit `var/restaure-AAAA-MM-JJ.db`.
+Une copie de la machine (volume perdu) :
+
+1. `python tools/rapatrier.py --envoyer sauvegardes/<fichier>.db.gz --nom secours`. Le serveur
+   vérifie que c'est une base Bonimenteur intègre.
+2. `RESTAURER=secours`, redémarrer, retirer la variable.
