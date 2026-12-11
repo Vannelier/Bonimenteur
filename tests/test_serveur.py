@@ -542,3 +542,12 @@ def test_limites_par_ip_reelle(client):
         with TestClient(m.app) as c:
             r = c.get("/api/moi", headers={"X-Real-IP": "1.2.3.4", "X-Forwarded-For": f"10.0.0.{i}"})
     assert r.status_code == 429
+
+
+def test_clics_ko_fi_comptes(client):
+    """Lien Ko-fi du bilan : un clic compté, sans identifiant de joueur ; type ou lieu inconnus écartés."""
+    import app.main as m
+    assert client.post("/api/evenement", json={"type": "soutien_clic", "donnees": {"ou": "bilan"}}).status_code == 204
+    client.post("/api/evenement", json={"type": "soutien_clic", "donnees": {"ou": "ailleurs"}})
+    client.post("/api/evenement", json={"type": "inconnu", "donnees": {"ou": "bilan"}})
+    assert [tuple(r) for r in m.db.execute("SELECT type, ou FROM evenements")] == [("soutien_clic", "bilan")]
