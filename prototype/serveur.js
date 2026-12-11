@@ -69,8 +69,7 @@
       const [nom] = chemin.split("/");
       if (nom === "contestations") return ecrire("POST", "/api/contestations", { piege: d.piege, mot: d.mot });
       if (nom === "joueurs") return ecrire("PUT", "/api/pseudo", { pseudo: d.pseudo });
-      if (nom === "actes") return (etat.actes || []).map((d, i) => ({ id: String(i), d }));
-    if (nom === "defis") return ecrire("POST", "/api/defis", { code: chemin.split("/")[1] });
+      if (nom === "defis") return ecrire("POST", "/api/defis", { code: chemin.split("/")[1] });
       throw new Error(`document ${chemin} en lecture seule`);
     },
   });

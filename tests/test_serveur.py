@@ -56,7 +56,7 @@ def test_page_et_donnees_servies(client):
 
 def test_le_cookie_fait_le_joueur(client):
     a = client.get("/api/moi").json()
-    assert a["id"].startswith("j_") and a["solde"] == 20
+    assert a["id"].startswith("p_") and a["solde"] == 20
     assert client.get("/api/moi").json()["id"] == a["id"]
 
 
@@ -252,6 +252,8 @@ def test_etat_allege(client):
 def test_classement_des_faussaires(client):
     """Faussaires : un joueur dupé par le faux de A compte pour A cette semaine ; les faux de Truffe ne comptent pas.
     La jauge compte les joueurs qui ont joué."""
+    import app.main as m
+    m.CLASSEMENT_S = 0   # pas de cache : le test relit le classement juste après chaque duel
     a = client.get("/api/moi").json()["id"]
     _authentifier(client, "sapajou")
     faux_a = client.post("/api/pieges", json={"mot": "sapajou", "texte": "Ragoût de fèves.", "prix": 15}).json()["id"]
@@ -504,3 +506,39 @@ def test_a_la_volee_de_cote_et_suppression(client):
     with TestClient(m.app) as autre:
         autre.get("/api/moi")
         assert autre.post("/api/donne", json={"mot": "sapajou", "piege": fid}).status_code == 422
+
+
+def test_identite_secrete(client):
+    """L'API ne montre jamais le cookie d'un joueur : seulement son identifiant public. Copier
+    l'identifiant d'un autre dans son cookie ne donne pas sa partie (10/12/2026)."""
+    import app.main as m
+    a = client.get("/api/moi").json()["id"]
+    cle = client.cookies.get(m.COOKIE)
+    _authentifier(client, "sapajou")
+    client.post("/api/pieges", json={"mot": "sapajou", "texte": "Ragoût de fèves.", "prix": 10})
+    client.put("/api/pseudo", json={"pseudo": "Arsène"})
+    with TestClient(m.app) as b:
+        b.get("/api/moi")
+        _jouer(b, "sapajou", [p["id"] for p in b.get("/api/etat").json()["pieges"] if p["auteur"] == a][0], True)
+        texte = b.get("/api/etat").text
+        assert a in texte and cle not in texte
+        # Le pirate pose l'identifiant public comme cookie : refusé, rien n'est dépensé chez A.
+        b.cookies.set(m.COOKIE, a)
+        assert b.post("/api/actes", json={"sorte": "place"}).status_code == 401
+    # Lien de reprise : un autre navigateur retrouve la partie de A.
+    lien = client.get("/api/sauvegarde").json()["lien"]
+    assert lien.endswith("/reprendre?cle=" + cle)
+    with TestClient(m.app) as c:
+        r = c.get("/reprendre?cle=" + cle, follow_redirects=False)
+        assert r.status_code == 303 and r.headers["location"] == "/"
+        assert c.get("/api/moi").json()["id"] == a
+
+
+def test_limites_par_ip_reelle(client):
+    """Les limites lisent X-Real-IP (posé par Railway), pas X-Forwarded-For que le client choisit."""
+    import app.main as m
+    n = m.LIMITES["identite"][0]
+    for i in range(n + 1):
+        with TestClient(m.app) as c:
+            r = c.get("/api/moi", headers={"X-Real-IP": "1.2.3.4", "X-Forwarded-For": f"10.0.0.{i}"})
+    assert r.status_code == 429

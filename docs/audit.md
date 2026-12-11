@@ -87,3 +87,34 @@ juge le choix et renvoie le verdict. La page ne reçoit plus `vraie` pour les
 questions non jouées ; l'arbitre du sens passe côté serveur (il ne lit que
 `proches.json`, transportable tel quel en Python). Gros chantier : la page
 s'appuie partout sur `S.mots` et la vraie réponse.
+
+## Prêt à publier (10/12/2026)
+
+Corrigé :
+
+| Point | Gravité | Correction |
+|---|---|---|
+| L'API montrait la valeur du cookie de chaque joueur (auteur des faux, pseudos, classements). La copier dans son navigateur donnait sa partie : écus, faux, suppression. | haute | identifiant public `_public` (HMAC), seul montré ; `test_identite_secrete` |
+| Limites par IP lues dans le premier élément de `X-Forwarded-For`, choisi par le client : identités neuves (20 écus chacune) et écritures sans limite. | haute | `X-Real-IP`, posé par Railway (docs.railway.com, Public Networking, Specs & Limits) ; `test_limites_par_ip_reelle` |
+| Partie liée à un cookie, sans reprise possible ; le cookie expirait 400 jours après la première visite. | haute | lien « Garder ma partie » (`/api/sauvegarde`, `/reprendre`) ; cookie renouvelé à chaque visite |
+| Classements recalculés à chaque `/api/etat` : 100 ms sous le verrou à 2 000 joueurs et 60 000 duels (`/api/etat` : 167 ms, 851 Ko). | moyenne | cache de 30 s (`CLASSEMENT_S`) |
+| Sur le site, la page demandait `donnees.json` (404 dans la console, une requête avant le démarrage). | faible | demandé seulement sur claude.ai |
+| Mention « Prototype » sous le jeu ; elle faisait défiler le duel de 14 px à 375 × 553. | faible | retirée |
+
+Mesures : Lighthouse 12 (mobile, réseau simulé), page locale : performance 99, accessibilité 100,
+bonnes pratiques 96, SEO 100 ; FCP et LCP 1,7 s, TBT 0 ms, CLS 0, 374 Ko. Seul point bloquant au rendu :
+la feuille Google Fonts (0,8 s). Mobile : aucun débordement horizontal à 360 × 640, 375 × 553,
+390 × 664 ; au pire cas (question de trois lignes, réponses de quatre), le duel défile de 9 à 34 px,
+bouton d'action visible.
+
+Ouvert, après le lancement :
+
+- Volume Railway sans sauvegarde planifiée (constaté le 10/12/2026 : aucune sauvegarde, aucun
+  calendrier).
+- Deux comptes (deux appareils) voient deux faux différents pour la même question : le texte commun
+  est la vraie. Inévitable tant que chaque joueur reçoit son faux ; à surveiller.
+- Transfert d'écus entre comptes : un compte jetable perd exprès (mise 3) contre les faux d'un autre,
+  qui touche 6 par duel. Limité par 20 identités par heure et par IP.
+- `/api/etat` renvoie tous les faux, compteurs, actes et pseudos à chaque relecture (851 Ko brut à
+  2 000 joueurs) : à paginer quand la base grossira.
+- Google Fonts : à héberger avec la page.
