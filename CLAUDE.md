@@ -28,14 +28,15 @@ branchée sur l'API. Sur claude.ai, `serveur.js` ne fait rien.
 | `tools/proches.py` | Calcule `prototype/proches/` depuis les vecteurs de Vocabulium. |
 | `tools/icones.py` | Favicon et icônes d'application (sceau de cire et plume dorée), sur fond transparent : `prototype/favicon.svg`, `favicon.ico` (frames BMP dont le masque AND porte la même transparence que l'alpha, sans quoi un carré noir entourait le sceau), `img/`. |
 | `tools/economie.py` | Modèle chiffré de la mise à trois paliers et de la vitrine (`docs/economie.md`). |
+| `tools/gameplay.py` | Mesures de l'audit de gameplay : indices de forme, activité d'une vitrine, thèmes épuisés (`docs/audit-gameplay.md`). |
 | `tools/categories.py` | Relève dans le Wiktionnaire la catégorie grammaticale des définitions (`categorie`), à relire. |
-| `docs/` | `artefacts.md` (thèmes de questions et leur présentation sur les cartes : à lire avant d'en ajouter un), `audit.md` (audit du 23/11/2026, points ouverts), `sauvegarde.md` (copies, rapatriement, restauration), `conception.md` (règles, économie, chemin), `economie.md` (mise et vitrine), `questions.md` (charte, familles), `arbitre.md`, `direction-artistique.md`. |
+| `docs/` | `artefacts.md` (thèmes de questions et leur présentation sur les cartes : à lire avant d'en ajouter un), `audit.md` (audit du 23/11/2026, points ouverts), `audit-gameplay.md` (audit du 22/12/2026, propositions), `sauvegarde.md` (copies, rapatriement, restauration), `conception.md` (règles, économie, chemin), `economie.md` (mise et vitrine), `questions.md` (charte, familles), `arbitre.md`, `direction-artistique.md`. |
 
 ## Commandes
 
 ```
 pip install -r requirements-dev.txt
-python -m pytest -q                                    # 34 tests, ~6 s
+python -m pytest -q                                    # 36 tests, ~6 s
 uvicorn app.main:app --reload                          # http://127.0.0.1:8000
 VOCABULIUM_DIR=../Vocabulium python tools/proches.py   # après un ajout de question
 ```

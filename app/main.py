@@ -477,7 +477,8 @@ def defier(d: Defi, request: Request):
     if not CODE_DEFI.match(d.code):
         raise HTTPException(422, "code invalide")
     with _verrou:
-        if db.execute("SELECT COUNT(*) FROM faux WHERE auteur = ?", (j,)).fetchone()[0] < DEFI_MIN:
+        # En vente seulement, comme le bouton de la page : un faux rangé ou supprimé ne se joue pas.
+        if _places(j)[0] < DEFI_MIN:
             raise HTTPException(403, "pas assez de faux")
         try:
             db.execute("INSERT INTO defis VALUES (?, ?, ?)", (d.code, j, _ms()))

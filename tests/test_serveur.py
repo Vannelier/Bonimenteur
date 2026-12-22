@@ -300,6 +300,18 @@ def test_defi_par_lien(client):
         assert ami.get("/api/etat?defi=inconnu1").json()["defis"] == {}
 
 
+def test_defi_compte_les_faux_en_vente(client):
+    """Trois faux dont un supprimé : il n'en reste que deux à jouer, pas de défi."""
+    import app.main as m
+    client.get("/api/moi")
+    j = client.cookies[m.COOKIE]
+    for i, mot in enumerate(list(m.QUESTIONS)[:3]):
+        m.db.execute("INSERT INTO faux (id, mot, texte, auteur, cree, prix) VALUES (?, ?, 'un faux', ?, 0, 0)", (f"f{i}", mot, j))
+    m.db.commit()
+    assert client.post("/api/actes", json={"sorte": "suppression", "faux": "f0"}).status_code == 200
+    assert client.post("/api/defis", json={"code": "abc12345"}).status_code == 403
+
+
 def test_mise_a_trois_paliers(client):
     """La mise (docs/economie.md, « La mise ») : juste +1/+2/+3, dupé 0/−2/−6, au faussaire 1/2/6 ;
     une mise dont on ne pourrait pas payer la perte est refusée."""

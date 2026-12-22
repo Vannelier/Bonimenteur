@@ -1387,10 +1387,17 @@ async function question(motId, I, piegeImpose = null) {
        garde, sans dire laquelle est vraie ; il juge le choix (repondre). La page ne reçoit plus
        les vraies réponses des questions non jouées (docs/audit.md, « Le duel côté serveur »).
        Une question distribuée et pas jouée revient d'abord (r.mot) : recharger ne la change pas. */
-    let r = null;
+    let r = null, code = 0;
     const corps = { mot: motId, piege: piege.id, ...(serie.defi ? { defi: serie.defi.code } : {}) };
-    try { r = await fetch("/api/donne", { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corps) }).then(x => x.ok ? x.json() : null); } catch (e) { r = null; }
-    if (!r) { vusLocal.add(motId); serie.enCours = null; return suite(); }
+    try { r = await fetch("/api/donne", { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corps) }).then(x => { code = x.status; return x.ok ? x.json() : null; }); } catch (e) { r = null; }
+    if (!r) {
+      serie.enCours = null;
+      // La question est refusée (déjà jouée, faux retiré) : on passe à la suivante. Débit, panne ou
+      // réseau coupé : on attend le joueur. Avant le 22/12/2026, chaque échec passait la question :
+      // 4 s de coupure vidaient les 650 (docs/audit-gameplay.md).
+      if (code === 409 || code === 422) { vusLocal.add(motId); return suite(); }
+      return coupure();
+    }
     if (r.mot && r.mot !== motId && S.mots.has(r.mot)) {
       motId = r.mot; m = S.mots.get(motId); f = famille(m); serie.derniere = f;
       piege = S.pieges.find(p => p.id === r.piege) || {};
@@ -1401,6 +1408,12 @@ async function question(motId, I, piegeImpose = null) {
   await nommer([piege.auteur]);
   serie.enCours = { motId, options, piege };
   afficherDuel(motId, options, piege);
+}
+// Le duel n'a pas pu être distribué : rien n'est perdu, un bouton relance.
+function coupure() {
+  $e.innerHTML = `${entete()}<p class="alerte" role="alert">Connexion perdue.</p>
+    <button class="bouton plein" type="button" id="reessayer">Réessayer</button>`;
+  document.getElementById("reessayer").onclick = suite;
 }
 // Empreinte d'un texte (rue du jour).
 const empreinte = s => { let n = 0; for (const c of String(s)) n = (n * 33 + c.charCodeAt(0)) % 100003; return n; };
@@ -1539,7 +1552,15 @@ async function repondre(motId, options, piege, k, mise = 1) {
   if (!options.some(o => o.id === "vrai")) {
     let r;
     try { r = await db.collection("choix").add({ mot: motId, k, mise, joueur: moi, t: Date.now() }); }
-    catch (e) { serie.repondu = null; return; }
+    catch (e) {
+      // Le verdict n'est pas venu : le dire, sans perdre la mise posée (muet avant le 22/12/2026).
+      serie.repondu = null;
+      const z = document.getElementById("suite");
+      let a = z && z.querySelector(".alerte");
+      if (z && !a) { a = document.createElement("p"); a.className = "alerte"; a.setAttribute("role", "alert"); z.prepend(a); }
+      if (a) a.textContent = duJour().length >= TOTAL ? "Plus de duels aujourd'hui." : MESSAGES_ERREUR[e && e.code] || "Connexion perdue : réessaie.";
+      return;
+    }
     options.forEach((o, i) => { if (i === r.vrai) o.id = "vrai"; else { o.id = piege.id; o.auteur = piege.auteur; } });
     const mq = S.mots.get(motId); if (mq && r.vraie) mq.vraie = r.vraie;
     jugeServeur = true;
@@ -1568,7 +1589,7 @@ async function repondre(motId, options, piege, k, mise = 1) {
   const fin = serie.num >= totalSerie();
   document.getElementById("suite").innerHTML = `<div class="verdict"><p class="dit">${replique(juste ? "juste" : "cru")}</p><span class="gain ${gain > 0 ? "plus" : gain < 0 ? "moins" : "nul"}" aria-label="${gain} écus, mise : ${P.nom}">${gain < 0 ? "−" + -gain : "+" + gain}${IC.ecu}</span></div>
     <div class="ligne direct">${db && juste ? boutonsCreer(index(), motId) : ""}<button class="bouton plein" type="button" id="suivant">${fin ? "Bilan" : "Suivante"}</button></div>
-    ${db ? `<div class="signal"><button class="lien" type="button" id="signaler">Signaler le lot</button><div id="raisons" hidden></div></div>` : ""}`;
+    ${db ? `<div class="signal"><button class="lien" type="button" id="signaler">Signaler</button><div id="raisons" hidden></div></div>` : ""}`;
   const pr = $e.querySelector(".progres"); if (pr) pr.remove();
   $e.querySelector(".entete").outerHTML = entete(serie.num);
   ramasse(juste, P);
@@ -1579,7 +1600,7 @@ async function repondre(motId, options, piege, k, mise = 1) {
   const bs = document.getElementById("signaler");
   if (bs) bs.onclick = () => {
     const r = document.getElementById("raisons"); r.hidden = !r.hidden; if (r.hidden) return;
-    const raisons = [["piege-vrai", "Le faux dit vrai"], ["verite-fausse", "La pièce d'époque est fausse"], ["choquant", "Contenu choquant"]];
+    const raisons = [["piege-vrai", "Le faux dit vrai"], ["verite-fausse", "La vraie réponse est fausse"], ["choquant", "Contenu choquant"]];
     r.innerHTML = raisons.map(([kk, t]) => `<button class="lien" type="button" data-raison="${kk}">${t}</button>`).join(" · ");
     r.querySelectorAll("[data-raison]").forEach(b => b.onclick = async () => {
       const raison = b.dataset.raison;
@@ -1736,7 +1757,7 @@ async function bilan() {
   const dupes = duJourMoi.length, rendus = duJourMoi.reduce((t, v) => t + palier(v.mise).faussaire, 0);
   const cases = serie.traces.map(n => n ? "✓" : "✗").join("");
   const trouvees = serie.traces.filter(Boolean).length, possibles = I.deCote.length;
-  const partage = `Bonimenteur, vacation${RATION_ACTIVE ? ` du ${j.split("-").reverse().slice(0, 2).join("/")}` : ""} : ${signe(serie.points)} écus\n${cases}${dupes ? `\nMes faux ont dupé ${dupes} joueur${dupes > 1 ? "s" : ""}` : ""}`;
+  const partage = `Bonimenteur, partie${RATION_ACTIVE ? ` du ${j.split("-").reverse().slice(0, 2).join("/")}` : ""} : ${signe(serie.points)} écus\n${cases}${dupes ? `\nMes faux ont dupé ${dupes} joueur${dupes > 1 ? "s" : ""}` : ""}`;
   $e.innerHTML = `${RATION_ACTIVE ? "" : `<h2>Fin de vacation</h2><div class="gros" style="color:${serie.points < 0 ? "var(--faux)" : "var(--ecu)"}">${signe(serie.points)}${IC.ecu}</div>`}${RATION_ACTIVE ? aDemain() : ""}
     <div class="cases" aria-hidden="true">${serie.traces.map(n => `<i class="${n ? "v" : ""}"></i>`).join("")}</div>
     <ul class="bilan-lignes">
@@ -1770,7 +1791,7 @@ async function bilan() {
 }
 
 function plusDeMots() {
-  $e.innerHTML = `${serie ? entete() : ""}<div class="grosse-ic">${IC.definition}</div><p class="centre">Plus aucun lot à expertiser.</p>
+  $e.innerHTML = `${serie ? entete() : ""}<div class="grosse-ic">${IC.definition}</div><p class="centre">Plus aucune question à jouer.</p>
     <div class="ligne"><button class="bouton" type="button" id="versAtelier">${IC.vitrine} Mes faux</button>${serie && serie.num ? `<button class="bouton" type="button" id="bilanBtn">Bilan</button>` : ""}</div>`;
   document.getElementById("versAtelier").onclick = () => montrer("atelier");
   const b = document.getElementById("bilanBtn"); if (b) b.onclick = bilan;
@@ -1786,23 +1807,28 @@ async function accueilDefi() {
   const d = S.defis.get(CODE_DEFI);
   if (!d || d.auteur === moi) return false;
   await nommer([d.auteur]);
-  const I = index(), lots = lotsDefi(I, d.auteur);
+  // Les duels du défi comptent dans la ration du jour : on n'en propose pas plus qu'il n'en reste.
+  // Ration vide : le compte à rebours, et le lien reste valable demain.
+  const I = index(), tous = lotsDefi(I, d.auteur);
+  const lots = RATION_ACTIVE ? tous.slice(0, Math.max(TOTAL - duJour().length, 0)) : tous;
+  const demain = tous.length > 0 && !lots.length;
   afficher("jeu");
   $e.innerHTML = `<div class="defi-intro">
       <span class="defi-sceau" aria-hidden="true">${sceau(true)}</span>
       <span class="signe-faux defi-nom">${esc(nom(d.auteur))}</span>
       <span class="defi-mot">te met au défi</span>
-      <div class="gros" aria-label="${lots.length} pièces à expertiser">${lots.length}<span class="defi-unite">${IC.piege}</span></div>
+      <div class="gros" aria-label="${tous.length} faux à démasquer">${tous.length}<span class="defi-unite">${IC.piege}</span></div>
     </div>
+    ${demain ? aDemain() : ""}
     ${lots.length ? `<button class="bouton plein" type="button" id="releverDefi">Relever le défi</button>` : ""}
-    <button class="bouton" type="button" id="sansDefi">${lots.length ? "Plus tard" : "Jouer"}</button>`;
+    <button class="bouton" type="button" id="sansDefi">${demain ? "Bilan" : lots.length ? "Plus tard" : "Jouer"}</button>`;
   const go = document.getElementById("releverDefi");
   if (go) go.onclick = () => {
     serie = { jour: aujourdhui(), num: 0, points: 0, serie: 0, meilleure: 0, traces: [], pieges: 0, piegeur: new Map(), derniere: null, tour: [],
       defi: { code: CODE_DEFI, auteur: d.auteur, lots } };
     suite();
   };
-  document.getElementById("sansDefi").onclick = () => { oublierDefi(); montrer("jouer"); };
+  document.getElementById("sansDefi").onclick = () => { if (!demain) oublierDefi(); montrer("jouer"); };
   return true;
 }
 function suiteDefi(I) {
@@ -1938,7 +1964,7 @@ function confirmerSuppression(p) {
   document.getElementById("ouiSuppr").onclick = () => { fermer(); acte({ sorte: "suppression", faux: p.id, prix: 0 }); };
   document.getElementById("nonSuppr").focus();
 }
-const MESSAGES_ERREUR = { solde: "Pas assez d'écus.", etal: "Vitrine pleine, ou limite atteinte.", doublon: "Tu as déjà un faux ici.", non_authentifie: "Pièce non authentifiée.",
+const MESSAGES_ERREUR = { solde: "Pas assez d'écus.", etal: "Vitrine pleine, ou limite atteinte.", doublon: "Tu as déjà un faux ici.", non_authentifie: "Trouve d'abord la vraie.",
   refuse: "Refusé.", debit: "Trop vite : réessaie dans un instant.", quota_exceeded: "Plus de place." };
 /* Acte du faussaire (place, retrait, remise, baron, retouche, suppression ; cote et oubli d'une
    question) : compté dès l'envoi. */
@@ -2074,7 +2100,7 @@ function communaute() {
 }
 const nomClasse = id => id === moi ? (monPseudo() || "Toi") : (S.pseudos.get(id) || noms.get(id) || "Anonyme");
 // Score d'un classé : pièces authentifiées (sceau vert) ou joueurs dupés (rouge).
-const CATS = { experts: { titre: "Experts", seul: "Expert", ic: () => IC.ok, dit: n => `${n} pièce${n > 1 ? "s" : ""} authentifiée${n > 1 ? "s" : ""}` },
+const CATS = { experts: { titre: "Experts", seul: "Expert", ic: () => IC.ok, dit: n => `${n} vraie${n > 1 ? "s" : ""} trouvée${n > 1 ? "s" : ""}` },
   faussaires: { titre: "Faussaires", seul: "Faussaire", ic: () => IC.joueur, dit: n => `${n} joueur${n > 1 ? "s" : ""} dupé${n > 1 ? "s" : ""}` } };
 const score = (cat, n, cls) => `<span class="${cls} sc-${cat}" aria-label="${CATS[cat].dit(n)}">${n}${CATS[cat].ic()}</span>`;
 const PODIUM = 3;          // places montrées par catégorie sur l'accueil (le classement complet : « Voir tout »)
@@ -2152,7 +2178,7 @@ async function ecranClassement(onglet) {
     ${onglets}
     <h2>${CATS[k].titre} de la semaine</h2>
     ${C.semaine.length ? `<ol class="classement">${C.semaine.map((r, i) => ligne(r, i + 1)).join("")}${horsTop}</ol>`
-      : `<div class="grosse-ic">${k === "experts" ? IC.ok : IC.piege}</div><p class="champ-passe">${k === "experts" ? "Aucune pièce authentifiée cette semaine." : "Personne n'a encore été dupé cette semaine."}</p>`}
+      : `<div class="grosse-ic">${k === "experts" ? IC.ok : IC.piege}</div><p class="champ-passe">${k === "experts" ? "Aucune vraie trouvée cette semaine." : "Personne n'a encore été dupé cette semaine."}</p>`}
     ${C.passee ? `<p class="champ-passe">Semaine dernière : <b>${esc(nomClasse(C.passee.id))}</b>, ${CATS[k].dit(C.passee.n)}</p>` : ""}
     <button class="bouton plein" type="button" id="jouerTab">Jouer</button>
   </main>`;
