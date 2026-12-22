@@ -5383,5 +5383,929 @@
   "question": "Le chat Sam, matelot de la Seconde Guerre mondiale, aurait survécu ___.",
   "vraie": "à trois naufrages",
   "source": "wikipedia:Sam l'insubmersible"
+ },
+ "l-granville": {
+  "mot": "",
+  "type": "loi",
+  "question": "En 2009, un arrêté du maire de Granville interdit la plage ___.",
+  "vraie": "aux éléphants",
+  "source": "https://www.banquedesterritoires.fr/sites/default/files/2022-06/Arre%CC%82te%CC%81s%20municipaux%20insolites.pdf"
+ },
+ "l-soucoupes": {
+  "mot": "",
+  "type": "loi",
+  "question": "En 1954, à Châteauneuf-du-Pape, un arrêté interdit d'atterrir ___.",
+  "vraie": "aux soucoupes volantes",
+  "source": "https://www.banquedesterritoires.fr/sites/default/files/2022-06/Arre%CC%82te%CC%81s%20municipaux%20insolites.pdf"
+ },
+ "l-lavandou": {
+  "mot": "",
+  "type": "loi",
+  "question": "En 2000, le cimetière est plein : le maire du Lavandou interdit ___.",
+  "vraie": "de mourir sur la commune",
+  "source": "wikipedia-en:Le Lavandou"
+ },
+ "l-challans": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Challans, un arrêté de 2018 oblige ___.",
+  "vraie": "le soleil à se montrer",
+  "source": "https://www.banquedesterritoires.fr/sites/default/files/2022-06/Arre%CC%82te%CC%81s%20municipaux%20insolites.pdf"
+ },
+ "l-briollay": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Briollay, un arrêté de 2018 interdit de séjour ___.",
+  "vraie": "les moustiques",
+  "source": "https://www.banquedesterritoires.fr/sites/default/files/2022-06/Arre%CC%82te%CC%81s%20municipaux%20insolites.pdf"
+ },
+ "l-bressolles": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Bressolles, un arrêté de 2016 interdit de s'installer ___.",
+  "vraie": "aux Pokémon",
+  "source": "https://www.banquedesterritoires.fr/sites/default/files/2022-06/Arre%CC%82te%CC%81s%20municipaux%20insolites.pdf"
+ },
+ "l-essarts": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Essarts-en-Bocage, un arrêté de 2019 recommande de rire toute la semaine, mais interdit ___.",
+  "vraie": "de mourir de rire",
+  "source": "https://www.banquedesterritoires.fr/sites/default/files/2022-06/Arre%CC%82te%CC%81s%20municipaux%20insolites.pdf"
+ },
+ "l-riotord": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Riotord, un arrêté de 2020 limite l'équipage du Père Noël à ___.",
+  "vraie": "six lutins masqués",
+  "source": "https://www.banquedesterritoires.fr/sites/default/files/2022-06/Arre%CC%82te%CC%81s%20municipaux%20insolites.pdf"
+ },
+ "l-cerdon": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Cerdon, dans l'Ain, le tracteur de déneigement coûte trop cher : le maire interdit ___.",
+  "vraie": "à la neige de tomber",
+  "source": "https://www.sudradio.fr/societe/maire-interdit-neige-tomber-commune"
+ },
+ "l-malade": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Sainte-Geneviève-des-Bois, dans le Loiret, un arrêté interdit aux habitants ___.",
+  "vraie": "de tomber malades",
+  "source": "https://www.10h26.com/top-decrets-maires-absurdes"
+ },
+ "l-lheraule": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Lhéraule, un arrêté de 2012 oblige ceux qui entrent à la mairie à ___.",
+  "vraie": "dire bonjour",
+  "source": "https://www.banquedesterritoires.fr/sites/default/files/2022-06/Arre%CC%82te%CC%81s%20municipaux%20insolites.pdf"
+ },
+ "l-flers": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Flers-en-Escrebieux, un arrêté de 2024 laisse passer le Père Noël à condition que ___.",
+  "vraie": "les enfants dorment",
+  "source": "https://www.actu-juridique.fr/administratif/insolite-le-retour-des-arretes-municipaux-en-faveur-du-pere-noel/"
+ },
+ "l-gresle": {
+  "mot": "",
+  "type": "loi",
+  "question": "À La Gresle, en 2019, faute de médecins, la maire interdit de mourir chez soi ___.",
+  "vraie": "le week-end et les jours fériés",
+  "source": "https://www.publicsenat.fr/actualites/politique/loire-une-maire-interdit-a-ses-administres-de-mourir-le-week-end-148185"
+ },
+ "l-grenouille": {
+  "mot": "",
+  "type": "loi",
+  "question": "En Californie, une grenouille morte en concours de saut ne peut pas être ___.",
+  "vraie": "mangée",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-littlerock": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Little Rock, il est interdit de klaxonner après 21 h devant un endroit qui vend ___.",
+  "vraie": "des sandwichs",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-iowa": {
+  "mot": "",
+  "type": "loi",
+  "question": "En Iowa, sans affiche pour prévenir, la margarine du restaurant doit être servie ___.",
+  "vraie": "en forme de triangle",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-salamandres": {
+  "mot": "",
+  "type": "loi",
+  "question": "Dans l'Illinois, c'est un crime de posséder pour plus de 300 dollars de ___.",
+  "vraie": "salamandres",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-warsaw": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Warsaw, dans l'Indiana, il est interdit de lancer à travers la rue ___.",
+  "vraie": "une boule de neige",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-kentucky": {
+  "mot": "",
+  "type": "loi",
+  "question": "Au Kentucky, il est interdit d'amener à l'office religieux ___.",
+  "vraie": "un serpent",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-oklahoma": {
+  "mot": "",
+  "type": "loi",
+  "question": "En Oklahoma, la loi interdit les spectacles de lutte ___.",
+  "vraie": "contre un ours",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-rayons": {
+  "mot": "",
+  "type": "loi",
+  "question": "Dans l'État de Washington, il est interdit d'utiliser des rayons X pour ___.",
+  "vraie": "essayer des chaussures",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-algues": {
+  "mot": "",
+  "type": "loi",
+  "question": "Dans le New Hampshire, il est interdit, la nuit, de ramasser ___.",
+  "vraie": "des algues",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-cochon": {
+  "mot": "",
+  "type": "loi",
+  "question": "Au Minnesota, la loi interdit les concours où l'on attrape ___.",
+  "vraie": "un cochon enduit de graisse",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-pueblo": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Pueblo, dans le Colorado, on ne peut pas laisser pousser chez soi ___.",
+  "vraie": "un pissenlit de plus de 25 centimètres",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-poussins": {
+  "mot": "",
+  "type": "loi",
+  "question": "Dans l'État de New York, il est interdit de vendre des poussins ___.",
+  "vraie": "teints en couleur",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-mobile": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Mobile, en Alabama, il est interdit de posséder ___.",
+  "vraie": "des confettis en plastique",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-lawrence": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Lawrence, au Kansas, il est interdit de laisser sur son perron ___.",
+  "vraie": "un canapé",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-gibier": {
+  "mot": "",
+  "type": "loi",
+  "question": "En Virginie-Occidentale, on peut garder l'animal écrasé sur la route si, sous 12 heures, on ___.",
+  "vraie": "prévient les autorités",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-armure": {
+  "mot": "",
+  "type": "loi",
+  "question": "En Angleterre, depuis 1313, il est interdit d'entrer au Parlement ___.",
+  "vraie": "en armure",
+  "source": "https://www.history.co.uk/articles/weirdest-laws-in-history"
+ },
+ "l-arc": {
+  "mot": "",
+  "type": "loi",
+  "question": "Une loi anglaise de 1541 oblige les hommes, le dimanche après la messe, à ___.",
+  "vraie": "s'entraîner au tir à l'arc",
+  "source": "https://www.historic-uk.com/CultureUK/Bizarre-Laws-British-History/"
+ },
+ "l-saumon": {
+  "mot": "",
+  "type": "loi",
+  "question": "Une loi britannique de 1986 punit le fait de tenir, dans des circonstances suspectes, ___.",
+  "vraie": "un saumon",
+  "source": "https://www.historic-uk.com/CultureUK/Bizarre-Laws-British-History/"
+ },
+ "l-planche": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Londres, depuis 1839, il est interdit de porter sur le trottoir ___.",
+  "vraie": "une planche",
+  "source": "https://www.historic-uk.com/CultureUK/Bizarre-Laws-British-History/"
+ },
+ "l-sorciere": {
+  "mot": "",
+  "type": "loi",
+  "question": "Une loi britannique de 1735 punit ceux qui ___.",
+  "vraie": "se font passer pour des sorcières",
+  "source": "https://www.historic-uk.com/CultureUK/Bizarre-Laws-British-History/"
+ },
+ "l-delos": {
+  "mot": "",
+  "type": "loi",
+  "question": "Dans l'Antiquité, sur l'île grecque de Délos, il était interdit de naître et de ___.",
+  "vraie": "mourir",
+  "source": "https://www.history.co.uk/articles/weirdest-laws-in-history"
+ },
+ "l-barbe": {
+  "mot": "",
+  "type": "loi",
+  "question": "En Russie, vers 1705, ceux qui payaient l'impôt recevaient un jeton de métal pour ___.",
+  "vraie": "garder leur barbe",
+  "source": "https://www.mentalfloss.com/history/laws-sound-absurd-actually-make-sense"
+ },
+ "l-ecosse": {
+  "mot": "",
+  "type": "loi",
+  "question": "En Écosse, en 1424, le roi punit d'une amende de quatre pence ceux qui jouent ___.",
+  "vraie": "au football",
+  "source": "https://www.history.co.uk/articles/weirdest-laws-in-history"
+ },
+ "l-sparte": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Sparte, une amende frappait les hommes de plus de 35 ans qui étaient encore ___.",
+  "vraie": "célibataires",
+  "source": "https://www.mentalfloss.com/history/laws-sound-absurd-actually-make-sense"
+ },
+ "s-chewing": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Turquie, mâcher du chewing-gum la nuit revient à ___.",
+  "vraie": "mâcher la chair des morts",
+  "source": "https://lepetitjournal.com/istanbul/actualites/linfo-pratique-de-la-semaine-les-superstitions-en-turquie-85664"
+ },
+ "s-arc": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Turquie, passer sous un arc-en-ciel fait ___.",
+  "vraie": "changer de sexe",
+  "source": "https://lepetitjournal.com/istanbul/actualites/linfo-pratique-de-la-semaine-les-superstitions-en-turquie-85664"
+ },
+ "s-enjamber": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Turquie, un enfant par-dessus lequel on saute ___.",
+  "vraie": "restera petit",
+  "source": "https://lepetitjournal.com/istanbul/actualites/linfo-pratique-de-la-semaine-les-superstitions-en-turquie-85664"
+ },
+ "s-cochon": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Turquie, traiter quelqu'un de cochon fait perdre ___.",
+  "vraie": "l'appétit pendant quarante jours",
+  "source": "https://lepetitjournal.com/istanbul/actualites/linfo-pratique-de-la-semaine-les-superstitions-en-turquie-85664"
+ },
+ "s-tombes": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Turquie, lire les noms sur les tombes fait ___.",
+  "vraie": "perdre la mémoire",
+  "source": "https://lepetitjournal.com/istanbul/actualites/linfo-pratique-de-la-semaine-les-superstitions-en-turquie-85664"
+ },
+ "s-lait": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Turquie, si l'on donne du lait à quelqu'un la nuit, ___.",
+  "vraie": "la vache n'en fera plus jamais",
+  "source": "https://lepetitjournal.com/istanbul/actualites/linfo-pratique-de-la-semaine-les-superstitions-en-turquie-85664"
+ },
+ "s-eternuer": {
+  "mot": "",
+  "type": "superstition",
+  "question": "Au Japon, éternuer trois fois de suite signifie que quelqu'un ___.",
+  "vraie": "est amoureux de vous",
+  "source": "https://symbolsage.com/?p=19165"
+ },
+ "s-pouces": {
+  "mot": "",
+  "type": "superstition",
+  "question": "Au Japon, quand un corbillard passe, on protège ses parents en ___.",
+  "vraie": "cachant ses pouces",
+  "source": "wikipedia-en:Japanese superstitions"
+ },
+ "s-vache": {
+  "mot": "",
+  "type": "superstition",
+  "question": "Au Japon, celui qui s'allonge juste après avoir mangé ___.",
+  "vraie": "se transforme en vache",
+  "source": "wikipedia-en:Japanese superstitions"
+ },
+ "s-serpents": {
+  "mot": "",
+  "type": "superstition",
+  "question": "Au Japon, siffler la nuit fait venir ___.",
+  "vraie": "des serpents",
+  "source": "wikipedia-en:Japanese superstitions"
+ },
+ "s-nombril": {
+  "mot": "",
+  "type": "superstition",
+  "question": "Au Japon, par temps d'orage, il faut protéger de la foudre ___.",
+  "vraie": "son nombril",
+  "source": "https://lepetitjournal.com/tokyo/superstition-japon-japonaise"
+ },
+ "s-nord": {
+  "mot": "",
+  "type": "superstition",
+  "question": "Au Japon, dormir la tête au nord ___.",
+  "vraie": "raccourcit la vie",
+  "source": "wikipedia-en:Japanese superstitions"
+ },
+ "s-poupee": {
+  "mot": "",
+  "type": "superstition",
+  "question": "Au Japon, pour chasser la pluie, on accroche à sa fenêtre ___.",
+  "vraie": "une poupée de chiffon",
+  "source": "https://lepetitjournal.com/tokyo/superstition-japon-japonaise"
+ },
+ "s-faisan": {
+  "mot": "",
+  "type": "superstition",
+  "question": "Au Japon, le cri du faisan annonce ___.",
+  "vraie": "un tremblement de terre",
+  "source": "wikipedia-en:Japanese superstitions"
+ },
+ "s-ventilateur": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Corée du Sud, dormir dans une pièce fermée avec un ventilateur allumé peut ___.",
+  "vraie": "causer la mort",
+  "source": "https://creatrip.com/fr/blog/316"
+ },
+ "s-chaussures": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Corée, offrir des chaussures à son amoureux, c'est risquer qu'il ___.",
+  "vraie": "parte pour de bon",
+  "source": "https://creatrip.com/fr/blog/316"
+ },
+ "s-poulet": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Corée, il ne faut pas donner à son amoureux d'ailes de poulet, de peur qu'il ___.",
+  "vraie": "soit infidèle",
+  "source": "https://creatrip.com/fr/blog/316"
+ },
+ "s-algues": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Corée, avant un examen, on évite de manger ___.",
+  "vraie": "de la soupe d'algues, qui fait glisser",
+  "source": "https://creatrip.com/fr/blog/316"
+ },
+ "s-revecochon": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Corée, rêver d'un cochon annonce ___.",
+  "vraie": "de l'argent",
+  "source": "https://creatrip.com/fr/blog/316"
+ },
+ "s-jaunes": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Russie, offrir des fleurs jaunes, c'est annoncer ___.",
+  "vraie": "une infidélité",
+  "source": "https://www.irishtimes.com/life-and-style/travel/it-s-friday-the-13th-strange-superstitions-from-around-the-world-1.3254120"
+ },
+ "s-seau": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Russie, croiser quelqu'un qui porte ___ porte malheur.",
+  "vraie": "un seau vide",
+  "source": "https://www.demotivateur.fr/article-buzz/25-croyances-et-superstitions-les-plus-etonnantes-a-travers-le-monde-accrochez-vous--3630"
+ },
+ "s-sifflerrusse": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Russie, siffler dans la maison fait ___.",
+  "vraie": "fuir l'argent",
+  "source": "https://www.10h26.com/top-superstitions-sifflement"
+ },
+ "s-fiente": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Russie, recevoir une fiente d'oiseau annonce ___.",
+  "vraie": "la richesse",
+  "source": "https://symbolsage.com/?p=19165"
+ },
+ "s-chevre": {
+  "mot": "",
+  "type": "superstition",
+  "question": "Au Rwanda, une femme qui mange de la chèvre risque ___.",
+  "vraie": "d'avoir de la barbe",
+  "source": "https://www.demotivateur.fr/article-buzz/25-croyances-et-superstitions-les-plus-etonnantes-a-travers-le-monde-accrochez-vous--3630"
+ },
+ "s-oreiller": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Malaisie, s'asseoir sur un oreiller donne ___.",
+  "vraie": "mal au dos",
+  "source": "https://www.demotivateur.fr/article-buzz/25-croyances-et-superstitions-les-plus-etonnantes-a-travers-le-monde-accrochez-vous--3630"
+ },
+ "s-araignee": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Finlande, tuer une araignée fait venir ___.",
+  "vraie": "la pluie",
+  "source": "https://www.demotivateur.fr/article-buzz/25-croyances-et-superstitions-les-plus-etonnantes-a-travers-le-monde-accrochez-vous--3630"
+ },
+ "s-bebe": {
+  "mot": "",
+  "type": "superstition",
+  "question": "Au Nigeria, un bébé que l'on embrasse sur la bouche ___.",
+  "vraie": "bavera une fois adulte",
+  "source": "https://www.cbsnews.com/miami/news/13-wild-superstitions-from-around-the-world"
+ },
+ "s-elephants": {
+  "mot": "",
+  "type": "superstition",
+  "question": "Au Nigeria, quand il pleut et qu'il fait soleil, on dit que ___.",
+  "vraie": "deux éléphants se battent",
+  "source": "https://symbolsage.com/?p=19165"
+ },
+ "s-chatpotins": {
+  "mot": "",
+  "type": "superstition",
+  "question": "Au Danemark, on ne parle pas de sa vie privée devant ___.",
+  "vraie": "un chat, qui ira tout répéter",
+  "source": "https://theculturetrip.com/europe/spain/articles/11-spooky-superstitions-you-need-to-know-from-around-the-world"
+ },
+ "s-rouge": {
+  "mot": "",
+  "type": "superstition",
+  "question": "Aux Philippines, pendant l'orage, il ne faut surtout pas ___.",
+  "vraie": "s'habiller en rouge",
+  "source": "https://theculturetrip.com/europe/spain/articles/11-spooky-superstitions-you-need-to-know-from-around-the-world"
+ },
+ "s-reculons": {
+  "mot": "",
+  "type": "superstition",
+  "question": "Au Portugal, marcher à reculons, c'est ___.",
+  "vraie": "montrer le chemin au diable",
+  "source": "https://www.demotivateur.fr/article-buzz/25-croyances-et-superstitions-les-plus-etonnantes-a-travers-le-monde-accrochez-vous--3630"
+ },
+ "s-septieme": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Argentine, on disait que le septième fils d'une famille devenait ___.",
+  "vraie": "un loup-garou",
+  "source": "https://theculturetrip.com/europe/spain/articles/11-spooky-superstitions-you-need-to-know-from-around-the-world"
+ },
+ "s-tricot": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Islande, on allonge l'hiver quand on ___ sur le pas de sa porte.",
+  "vraie": "tricote",
+  "source": "https://www.cbsnews.com/miami/news/13-wild-superstitions-from-around-the-world"
+ },
+ "s-balai": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Espagne, une personne à qui l'on balaie les pieds ___.",
+  "vraie": "ne se mariera jamais",
+  "source": "https://theculturetrip.com/europe/spain/articles/11-spooky-superstitions-you-need-to-know-from-around-the-world"
+ },
+ "s-dernier": {
+  "mot": "",
+  "type": "superstition",
+  "question": "À Cuba, si l'on ne veut pas mourir bientôt, il ne faut jamais annoncer ___.",
+  "vraie": "son dernier verre",
+  "source": "https://symbolsage.com/?p=19165"
+ },
+ "s-sac": {
+  "mot": "",
+  "type": "superstition",
+  "question": "Au Brésil, une personne qui pose son sac par terre ___.",
+  "vraie": "finira pauvre",
+  "source": "https://symbolsage.com/?p=19165"
+ },
+ "s-egout": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Suède, pour trouver l'amour, il faut marcher sur ___.",
+  "vraie": "une plaque d'égout marquée d'un K",
+  "source": "https://symbolsage.com/?p=19165"
+ },
+ "s-eau": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Allemagne, trinquer avec de l'eau, c'est ___.",
+  "vraie": "souhaiter la mort de ses amis",
+  "source": "https://www.irishtimes.com/life-and-style/travel/it-s-friday-the-13th-strange-superstitions-from-around-the-world-1.3254120"
+ },
+ "s-table": {
+  "mot": "",
+  "type": "superstition",
+  "question": "Aux Pays-Bas, chanter à table, c'est ___.",
+  "vraie": "chanter pour le diable",
+  "source": "https://www.demotivateur.fr/article-buzz/25-croyances-et-superstitions-les-plus-etonnantes-a-travers-le-monde-accrochez-vous--3630"
+ },
+ "s-soleil": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Norvège, siffler en direction du soleil ___.",
+  "vraie": "fait venir la pluie",
+  "source": "https://www.10h26.com/top-superstitions-sifflement"
+ },
+ "s-fenetres": {
+  "mot": "",
+  "type": "superstition",
+  "question": "Dans le Vermont, on dit que des fenêtres posées de travers empêchent d'entrer ___.",
+  "vraie": "les sorcières sur leur balai",
+  "source": "https://www.demotivateur.fr/article-buzz/25-croyances-et-superstitions-les-plus-etonnantes-a-travers-le-monde-accrochez-vous--3630"
+ },
+ "s-lapin": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Grande-Bretagne, pour avoir de la chance tout le mois, le premier mot du 1er doit être ___.",
+  "vraie": "« lapin »",
+  "source": "https://www.cbsnews.com/miami/news/13-wild-superstitions-from-around-the-world"
+ },
+ "s-yoyo": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Syrie, en 1933, on accusait le yo-yo de ___.",
+  "vraie": "causer la sécheresse",
+  "source": "https://www.irishtimes.com/life-and-style/travel/it-s-friday-the-13th-strange-superstitions-from-around-the-world-1.3254120"
+ },
+ "s-marins": {
+  "mot": "",
+  "type": "superstition",
+  "question": "À bord d'un bateau français, il ne fallait surtout pas prononcer le nom ___.",
+  "vraie": "du lapin",
+  "source": "https://figaronautisme.meteoconsult.fr/actus-nautisme-lifestyle/2024-10-28/72911-superstitions-et-legendes-entre-mystere-et-tradition-nautique"
+ },
+ "s-bananes": {
+  "mot": "",
+  "type": "superstition",
+  "question": "Sur les bateaux anglais, on disait que le malheur venait ___.",
+  "vraie": "des bananes",
+  "source": "https://figaronautisme.meteoconsult.fr/actus-nautisme-lifestyle/2024-10-28/72911-superstitions-et-legendes-entre-mystere-et-tradition-nautique"
+ },
+ "s-balaibulgare": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Bulgarie, balayer juste après le départ d'un invité, c'est ___.",
+  "vraie": "balayer sa chance",
+  "source": "https://www.mentalfloss.com/culture/strange-travel-superstitions"
+ },
+ "s-hoquet": {
+  "mot": "",
+  "type": "superstition",
+  "question": "En Côte d'Ivoire, avoir le hoquet veut dire que quelqu'un ___.",
+  "vraie": "dit du mal de vous",
+  "source": "https://www.demotivateur.fr/lifestyle/15-superstitions-les-plus-surprenantes-31786"
+ },
+ "f-grease": {
+  "mot": "Grease",
+  "type": "film",
+  "vraie": "Brillantine",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "f-pulp": {
+  "mot": "Pulp Fiction",
+  "type": "film",
+  "vraie": "Fiction pulpeuse",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "f-dirty": {
+  "mot": "Dirty Dancing",
+  "type": "film",
+  "vraie": "Danse lascive",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "f-sister": {
+  "mot": "Sister Act",
+  "type": "film",
+  "vraie": "Rock'n nonne",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-hangover": {
+  "mot": "Very Bad Trip",
+  "type": "film",
+  "vraie": "Lendemain de veille",
+  "source": "https://www.mtlblog.com/movies-title-change-quebec"
+ },
+ "f-usual": {
+  "mot": "Usual Suspects",
+  "type": "film",
+  "vraie": "Suspects de convenance",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "f-trainspotting": {
+  "mot": "Trainspotting",
+  "type": "film",
+  "vraie": "Ferrovipathes",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "f-lalaland": {
+  "mot": "La La Land",
+  "type": "film",
+  "vraie": "Pour l'amour d'Hollywood",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-saw": {
+  "mot": "Saw",
+  "type": "film",
+  "vraie": "Décadence",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-madmax": {
+  "mot": "Mad Max",
+  "type": "film",
+  "vraie": "Les Bolides hurlants",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-evildead": {
+  "mot": "Evil Dead",
+  "type": "film",
+  "vraie": "L'Opéra de la terreur",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-conair": {
+  "mot": "Les Ailes de l'enfer",
+  "type": "film",
+  "vraie": "Air bagnards",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "f-mary": {
+  "mot": "Mary à tout prix",
+  "type": "film",
+  "vraie": "Marie a un je-ne-sais-quoi",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "f-blonde": {
+  "mot": "La Revanche d'une blonde",
+  "type": "film",
+  "vraie": "Blonde et légale",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "f-nutty": {
+  "mot": "Le Professeur Foldingue",
+  "type": "film",
+  "vraie": "Nigaud de professeur",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "f-ghost": {
+  "mot": "Ghost",
+  "type": "film",
+  "vraie": "Mon fantôme d'amour",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "f-happyfeet": {
+  "mot": "Happy Feet",
+  "type": "film",
+  "vraie": "Les Petits Pieds du bonheur",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "f-shorty": {
+  "mot": "Get Shorty",
+  "type": "film",
+  "vraie": "C'est le petit qu'il nous faut",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "f-eternal": {
+  "mot": "Eternal Sunshine of the Spotless Mind",
+  "type": "film",
+  "vraie": "Du soleil plein la tête",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "f-speed": {
+  "mot": "Speed",
+  "type": "film",
+  "vraie": "Clanches !",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-speed2": {
+  "mot": "Speed 2",
+  "type": "film",
+  "vraie": "Ça va clencher !",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "f-americanpie": {
+  "mot": "American Pie",
+  "type": "film",
+  "vraie": "Folies de graduation",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "f-amhx": {
+  "mot": "American History X",
+  "type": "film",
+  "vraie": "Génération X-trême",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "f-chicken": {
+  "mot": "Chicken Run",
+  "type": "film",
+  "vraie": "Poulets en fuite",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "f-bug": {
+  "mot": "1001 Pattes",
+  "type": "film",
+  "vraie": "Une vie de bestiole",
+  "source": "https://www.tendanceouest.com/actualite-133396-20-traductions-quebecoise-de-titre-de-film"
+ },
+ "f-despicable": {
+  "mot": "Moi, moche et méchant",
+  "type": "film",
+  "vraie": "Détestable moi",
+  "source": "https://www.tendanceouest.com/actualite-133396-20-traductions-quebecoise-de-titre-de-film"
+ },
+ "f-meatballs": {
+  "mot": "Tempête de boulettes géantes",
+  "type": "film",
+  "vraie": "Il pleut des hamburgers",
+  "source": "https://www.jetpunk.com/user-quizzes/272842/titre-de-films-par-leur-version-quebecoise"
+ },
+ "f-shawshank": {
+  "mot": "Les Évadés",
+  "type": "film",
+  "vraie": "À l'ombre de Shawshank",
+  "source": "https://www.jetpunk.com/user-quizzes/272842/titre-de-films-par-leur-version-quebecoise"
+ },
+ "f-noces": {
+  "mot": "Les Noces funèbres",
+  "type": "film",
+  "vraie": "La Mariée cadavérique",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "f-superslip": {
+  "mot": "Capitaine Superslip",
+  "type": "film",
+  "vraie": "Capitaine Bobette",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-caisse": {
+  "mot": "Eh mec ! Elle est où ma caisse ?",
+  "type": "film",
+  "vraie": "Deux épais en cavale",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-souris": {
+  "mot": "La Souris",
+  "type": "film",
+  "vraie": "Ne réveillez pas une souris qui dort",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-golf": {
+  "mot": "Le Golf en folie",
+  "type": "film",
+  "vraie": "À Miami faut le faire",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-recall": {
+  "mot": "Total Recall",
+  "type": "film",
+  "vraie": "Voyage au centre de la mémoire",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-nakedgun": {
+  "mot": "Y a-t-il un flic pour sauver la reine ?",
+  "type": "film",
+  "vraie": "L'agent fait la farce",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-abeille": {
+  "mot": "Bee Movie",
+  "type": "film",
+  "vraie": "Drôle d'abeille",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-fockers": {
+  "mot": "Mon beau-père et moi",
+  "type": "film",
+  "vraie": "La Belle-Famille",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-wedding": {
+  "mot": "Serial noceurs",
+  "type": "film",
+  "vraie": "Garçons sans honneur",
+  "source": "https://www.mtlblog.com/movies-title-change-quebec"
+ },
+ "f-clueless": {
+  "mot": "Clueless",
+  "type": "film",
+  "vraie": "Les Collégiennes de Beverly Hills",
+  "source": "https://www.mtlblog.com/movies-title-change-quebec"
+ },
+ "f-jackie": {
+  "mot": "Qui suis-je ?",
+  "type": "film",
+  "vraie": "Jackie Chan perd la mémoire",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-lolita": {
+  "mot": "Lolita malgré moi",
+  "type": "film",
+  "vraie": "Méchantes ados",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-princess": {
+  "mot": "Princess Bride",
+  "type": "film",
+  "vraie": "La Princesse Bouton d'or",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "e-meche": {
+  "mot": "vendre la mèche",
+  "type": "expression",
+  "vraie": "On disait « éventer la mèche » : mettre à l'air celle d'une mine, prête à sauter.",
+  "source": "wiktionary:vendre la mèche"
+ },
+ "e-volet": {
+  "mot": "trier sur le volet",
+  "type": "expression",
+  "vraie": "Le « volet » était une tablette sur laquelle on triait les graines.",
+  "source": "wiktionary:trier sur le volet"
+ },
+ "e-casaque": {
+  "mot": "tourner casaque",
+  "type": "expression",
+  "vraie": "Un duc de Savoie portait un habit aux couleurs de la France ou de l'Espagne, selon l'interlocuteur.",
+  "source": "wiktionary:tourner casaque"
+ },
+ "e-corneilles": {
+  "mot": "bayer aux corneilles",
+  "type": "expression",
+  "vraie": "Une « corneille » désignait autrefois un objet sans intérêt.",
+  "source": "wiktionary:bayer aux corneilles"
+ },
+ "e-catherine": {
+  "mot": "coiffer sainte Catherine",
+  "type": "expression",
+  "vraie": "À 25 ans, les filles non mariées portaient un chapeau original le 25 novembre.",
+  "source": "wiktionary:coiffer sainte Catherine"
+ },
+ "e-chien": {
+  "mot": "donner sa langue au chat",
+  "type": "expression",
+  "vraie": "On disait « jeter sa langue au chien », avant d'adoucir la formule.",
+  "source": "wiktionary:donner sa langue au chat"
+ },
+ "e-chapitre": {
+  "mot": "avoir voix au chapitre",
+  "type": "expression",
+  "vraie": "Le « chapitre » était l'assemblée des religieux, où l'on pouvait donner son avis.",
+  "source": "wiktionary:avoir voix au chapitre"
+ },
+ "m-teurgoule": {
+  "mot": "Teurgoule",
+  "type": "plat",
+  "vraie": "riz au lait à la cannelle, longuement cuit au four",
+  "source": "wikipedia:Teurgoule"
+ },
+ "m-douillon": {
+  "mot": "Douillon",
+  "type": "plat",
+  "vraie": "poire évidée, cuite dans la pâte",
+  "source": "wikipedia:Douillon"
+ },
+ "m-bibele": {
+  "mot": "Bibeleskäs, « fromage de poussin »",
+  "type": "plat",
+  "vraie": "fromage blanc aux herbes, salé et poivré",
+  "source": "wikipedia:Bibeleskaes"
+ },
+ "m-pounti": {
+  "mot": "Pounti",
+  "type": "plat",
+  "vraie": "pâté cuit au four, aux herbes et aux pruneaux",
+  "source": "wikipedia:Pounti"
+ },
+ "m-chabrot": {
+  "mot": "Chabrot",
+  "type": "plat",
+  "vraie": "fond de soupe allongé de vin rouge, bu à même l'assiette",
+  "source": "wikipedia:Chabrot"
+ },
+ "m-blancmanger": {
+  "mot": "Blanc-manger",
+  "type": "plat",
+  "vraie": "gelée au lait d'amandes",
+  "source": "wikipedia:Blanc-manger"
+ },
+ "m-casu": {
+  "mot": "Casu martzu",
+  "type": "plat",
+  "vraie": "fromage de brebis où vivent des asticots",
+  "source": "wikipedia:Casu martzu"
  }
 }

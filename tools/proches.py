@@ -1,6 +1,6 @@
 """Données de l'arbitre du sens : prototype/proches/ (index.json et un paquet par groupe de questions).
 
-Pour chaque question (sauf les communes, jugées sur la liste officielle), les mots
+Pour chaque question (sauf les communes, jugées sur la liste officielle, et les titres de films), les mots
 du vocabulaire dont la proximité atteint SEUIL_LISTE, avec deux nombres :
 [proximité au plus proche mot de la vraie réponse, proximité au mot de la question].
 La page en tire le score d'un faux (prototype/index.html, `memeSens`) :
@@ -67,7 +67,7 @@ def main():
     questions = json.loads((RACINE / "data" / "questions.json").read_text())
     sortie = {}
     for qid, q in questions.items():
-        if q.get("type") == "commune":
+        if q.get("type") in ("commune", "film"):
             continue
         vt = [w for w in mots(q["vraie"], set(q.get("cadre", []))) if w in idx]
         a = (X @ X[[idx[w] for w in vt]].T).max(1) if vt else np.zeros(len(X))

@@ -17,6 +17,8 @@ modèle de langue (coût) : vecteurs de mots et contrôle de forme.
    0,25. Calcul : `tools/proches.py`.
 3. **Communes** : un faux qui est une vraie commune est refusé
    (`prototype/communes.txt`, geo.api.gouv.fr, 34 969 communes).
+   **Films** : seule la ressemblance des mots compte (`tropProche`). Un titre de même sens reste un
+   faux titre : « Le Revenant » pour *Ghost* était refusé à 0,90 (22/12/2026).
 
 ## Seuils
 

@@ -53,6 +53,15 @@ prix Ig Nobel).
 | `metier` | Métier | un métier disparu, sa spécialité à deviner ; en réclame si `ouvrage` vaut `carte` (la question change) | 24 |
 | `devise` | Devise | la devise d'une ville (`mot` = la ville) | 10 |
 | `plat` | Plat | la recette d'un plat ancien (`mot` = le plat) | 9 |
+| `loi` | Loi | une loi ou un arrêté insolite, phrase à trou `___` | 37 (22/12/2026) |
+| `superstition` | Superstition | une croyance d'un pays, phrase à trou `___` | 47 (22/12/2026) |
+| `film` | Film | le titre québécois d'un film (`mot` = le titre en France) | 42 (22/12/2026) |
+
+Trois thèmes du 22/12/2026 : la source est une adresse (`https://…`), relue à la main ;
+`tools/lot.py` ne contrôle que les pages de Wikimedia. Lois : pas de loi citée sans date ni
+référence (les listes du web recopient des légendes : la fausse moustache à l'église en Alabama).
+Superstitions : le pays est toujours dans la question. Films : pas de titre traduit mot à mot,
+il se devine ; l'arbitre du sens ne les juge pas (`docs/arbitre.md`).
 
 Familles faibles : celles dont la réponse se sait souvent (expressions
 françaises, anecdotes connues).

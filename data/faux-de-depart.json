@@ -11323,5 +11323,2105 @@
   "id": "t-a-sam-3",
   "mot": "a-sam",
   "texte": "à vingt typhons"
+ },
+ {
+  "id": "t-l-granville-1",
+  "mot": "l-granville",
+  "texte": "aux caniches"
+ },
+ {
+  "id": "t-l-granville-2",
+  "mot": "l-granville",
+  "texte": "aux tambours"
+ },
+ {
+  "id": "t-l-granville-3",
+  "mot": "l-granville",
+  "texte": "aux cerfs-volants"
+ },
+ {
+  "id": "t-l-soucoupes-1",
+  "mot": "l-soucoupes",
+  "texte": "aux cigognes sans bague"
+ },
+ {
+  "id": "t-l-soucoupes-2",
+  "mot": "l-soucoupes",
+  "texte": "aux ballons du voisin"
+ },
+ {
+  "id": "t-l-soucoupes-3",
+  "mot": "l-soucoupes",
+  "texte": "aux parachutistes"
+ },
+ {
+  "id": "t-l-lavandou-1",
+  "mot": "l-lavandou",
+  "texte": "de pleurer en public"
+ },
+ {
+  "id": "t-l-lavandou-2",
+  "mot": "l-lavandou",
+  "texte": "de jardiner la nuit"
+ },
+ {
+  "id": "t-l-lavandou-3",
+  "mot": "l-lavandou",
+  "texte": "de vieillir trop vite"
+ },
+ {
+  "id": "t-l-challans-1",
+  "mot": "l-challans",
+  "texte": "les canards à se taire"
+ },
+ {
+  "id": "t-l-challans-2",
+  "mot": "l-challans",
+  "texte": "les coqs à dormir tard"
+ },
+ {
+  "id": "t-l-challans-3",
+  "mot": "l-challans",
+  "texte": "les maris à danser"
+ },
+ {
+  "id": "t-l-briollay-1",
+  "mot": "l-briollay",
+  "texte": "les nains de jardin"
+ },
+ {
+  "id": "t-l-briollay-2",
+  "mot": "l-briollay",
+  "texte": "les corbeaux"
+ },
+ {
+  "id": "t-l-briollay-3",
+  "mot": "l-briollay",
+  "texte": "les pigeons"
+ },
+ {
+  "id": "t-l-bressolles-1",
+  "mot": "l-bressolles",
+  "texte": "aux vampires"
+ },
+ {
+  "id": "t-l-bressolles-2",
+  "mot": "l-bressolles",
+  "texte": "aux Martiens"
+ },
+ {
+  "id": "t-l-bressolles-3",
+  "mot": "l-bressolles",
+  "texte": "aux ogres"
+ },
+ {
+  "id": "t-l-essarts-1",
+  "mot": "l-essarts",
+  "texte": "de bâiller avant midi"
+ },
+ {
+  "id": "t-l-essarts-2",
+  "mot": "l-essarts",
+  "texte": "de faire la tête"
+ },
+ {
+  "id": "t-l-essarts-3",
+  "mot": "l-essarts",
+  "texte": "de bouder"
+ },
+ {
+  "id": "t-l-riotord-1",
+  "mot": "l-riotord",
+  "texte": "deux rennes"
+ },
+ {
+  "id": "t-l-riotord-2",
+  "mot": "l-riotord",
+  "texte": "un seul lutin, sans grelots"
+ },
+ {
+  "id": "t-l-riotord-3",
+  "mot": "l-riotord",
+  "texte": "trois rennes vaccinés"
+ },
+ {
+  "id": "t-l-cerdon-1",
+  "mot": "l-cerdon",
+  "texte": "aux vaches de courir"
+ },
+ {
+  "id": "t-l-cerdon-2",
+  "mot": "l-cerdon",
+  "texte": "aux chiens de mordre"
+ },
+ {
+  "id": "t-l-cerdon-3",
+  "mot": "l-cerdon",
+  "texte": "aux enfants de skier"
+ },
+ {
+  "id": "t-l-malade-1",
+  "mot": "l-malade",
+  "texte": "de rater la fête du village"
+ },
+ {
+  "id": "t-l-malade-2",
+  "mot": "l-malade",
+  "texte": "de vieillir trop vite"
+ },
+ {
+  "id": "t-l-malade-3",
+  "mot": "l-malade",
+  "texte": "d'être en retard"
+ },
+ {
+  "id": "t-l-lheraule-1",
+  "mot": "l-lheraule",
+  "texte": "ôter son chapeau"
+ },
+ {
+  "id": "t-l-lheraule-2",
+  "mot": "l-lheraule",
+  "texte": "chanter"
+ },
+ {
+  "id": "t-l-lheraule-3",
+  "mot": "l-lheraule",
+  "texte": "se recoiffer"
+ },
+ {
+  "id": "t-l-flers-1",
+  "mot": "l-flers",
+  "texte": "le traîneau soit assuré"
+ },
+ {
+  "id": "t-l-flers-2",
+  "mot": "l-flers",
+  "texte": "ses rennes portent des chaussons"
+ },
+ {
+  "id": "t-l-flers-3",
+  "mot": "l-flers",
+  "texte": "sa barbe soit déclarée"
+ },
+ {
+  "id": "t-l-gresle-1",
+  "mot": "l-gresle",
+  "texte": "avant d'avoir payé sa tournée"
+ },
+ {
+  "id": "t-l-gresle-2",
+  "mot": "l-gresle",
+  "texte": "pendant la fête du village"
+ },
+ {
+  "id": "t-l-gresle-3",
+  "mot": "l-gresle",
+  "texte": "sans l'avoir prévenu par courrier"
+ },
+ {
+  "id": "t-l-grenouille-1",
+  "mot": "l-grenouille",
+  "texte": "enterrée"
+ },
+ {
+  "id": "t-l-grenouille-2",
+  "mot": "l-grenouille",
+  "texte": "vendue"
+ },
+ {
+  "id": "t-l-grenouille-3",
+  "mot": "l-grenouille",
+  "texte": "empaillée"
+ },
+ {
+  "id": "t-l-littlerock-1",
+  "mot": "l-littlerock",
+  "texte": "des matelas"
+ },
+ {
+  "id": "t-l-littlerock-2",
+  "mot": "l-littlerock",
+  "texte": "des pianos"
+ },
+ {
+  "id": "t-l-littlerock-3",
+  "mot": "l-littlerock",
+  "texte": "des perruches"
+ },
+ {
+  "id": "t-l-iowa-1",
+  "mot": "l-iowa",
+  "texte": "avec des excuses"
+ },
+ {
+  "id": "t-l-iowa-2",
+  "mot": "l-iowa",
+  "texte": "dans un bol noir"
+ },
+ {
+  "id": "t-l-iowa-3",
+  "mot": "l-iowa",
+  "texte": "teinte en rose"
+ },
+ {
+  "id": "t-l-salamandres-1",
+  "mot": "l-salamandres",
+  "texte": "nœuds papillons"
+ },
+ {
+  "id": "t-l-salamandres-2",
+  "mot": "l-salamandres",
+  "texte": "chewing-gum"
+ },
+ {
+  "id": "t-l-salamandres-3",
+  "mot": "l-salamandres",
+  "texte": "vers de terre"
+ },
+ {
+  "id": "t-l-warsaw-1",
+  "mot": "l-warsaw",
+  "texte": "un compliment"
+ },
+ {
+  "id": "t-l-warsaw-2",
+  "mot": "l-warsaw",
+  "texte": "un œuf dur"
+ },
+ {
+  "id": "t-l-warsaw-3",
+  "mot": "l-warsaw",
+  "texte": "le chapeau de son voisin"
+ },
+ {
+  "id": "t-l-kentucky-1",
+  "mot": "l-kentucky",
+  "texte": "un oreiller"
+ },
+ {
+  "id": "t-l-kentucky-2",
+  "mot": "l-kentucky",
+  "texte": "un jambon"
+ },
+ {
+  "id": "t-l-kentucky-3",
+  "mot": "l-kentucky",
+  "texte": "une trompette"
+ },
+ {
+  "id": "t-l-oklahoma-1",
+  "mot": "l-oklahoma",
+  "texte": "en robe de mariée"
+ },
+ {
+  "id": "t-l-oklahoma-2",
+  "mot": "l-oklahoma",
+  "texte": "dans la purée"
+ },
+ {
+  "id": "t-l-oklahoma-3",
+  "mot": "l-oklahoma",
+  "texte": "entre beaux-frères"
+ },
+ {
+  "id": "t-l-rayons-1",
+  "mot": "l-rayons",
+  "texte": "choisir une pastèque"
+ },
+ {
+  "id": "t-l-rayons-2",
+  "mot": "l-rayons",
+  "texte": "lire le courrier du voisin"
+ },
+ {
+  "id": "t-l-rayons-3",
+  "mot": "l-rayons",
+  "texte": "vérifier un cadeau de Noël"
+ },
+ {
+  "id": "t-l-algues-1",
+  "mot": "l-algues",
+  "texte": "des crabes"
+ },
+ {
+  "id": "t-l-algues-2",
+  "mot": "l-algues",
+  "texte": "du sable"
+ },
+ {
+  "id": "t-l-algues-3",
+  "mot": "l-algues",
+  "texte": "des parapluies"
+ },
+ {
+  "id": "t-l-cochon-1",
+  "mot": "l-cochon",
+  "texte": "un voleur déguisé"
+ },
+ {
+  "id": "t-l-cochon-2",
+  "mot": "l-cochon",
+  "texte": "des mouches avec des baguettes"
+ },
+ {
+  "id": "t-l-cochon-3",
+  "mot": "l-cochon",
+  "texte": "son beau-père au lasso"
+ },
+ {
+  "id": "t-l-pueblo-1",
+  "mot": "l-pueblo",
+  "texte": "une citrouille plus lourde que son enfant"
+ },
+ {
+  "id": "t-l-pueblo-2",
+  "mot": "l-pueblo",
+  "texte": "un cactus face à la fenêtre du voisin"
+ },
+ {
+  "id": "t-l-pueblo-3",
+  "mot": "l-pueblo",
+  "texte": "une haie taillée en forme de shérif"
+ },
+ {
+  "id": "t-l-poussins-1",
+  "mot": "l-poussins",
+  "texte": "le jour de Pâques"
+ },
+ {
+  "id": "t-l-poussins-2",
+  "mot": "l-poussins",
+  "texte": "à des célibataires"
+ },
+ {
+  "id": "t-l-poussins-3",
+  "mot": "l-poussins",
+  "texte": "déguisés en lapins"
+ },
+ {
+  "id": "t-l-mobile-1",
+  "mot": "l-mobile",
+  "texte": "une perruque rousse"
+ },
+ {
+  "id": "t-l-mobile-2",
+  "mot": "l-mobile",
+  "texte": "un sifflet en forme d'oiseau"
+ },
+ {
+  "id": "t-l-mobile-3",
+  "mot": "l-mobile",
+  "texte": "plus de six parapluies"
+ },
+ {
+  "id": "t-l-lawrence-1",
+  "mot": "l-lawrence",
+  "texte": "un cactus"
+ },
+ {
+  "id": "t-l-lawrence-2",
+  "mot": "l-lawrence",
+  "texte": "un squelette"
+ },
+ {
+  "id": "t-l-lawrence-3",
+  "mot": "l-lawrence",
+  "texte": "ses bottes"
+ },
+ {
+  "id": "t-l-gibier-1",
+  "mot": "l-gibier",
+  "texte": "le partage avec ses voisins"
+ },
+ {
+  "id": "t-l-gibier-2",
+  "mot": "l-gibier",
+  "texte": "paie le vétérinaire"
+ },
+ {
+  "id": "t-l-gibier-3",
+  "mot": "l-gibier",
+  "texte": "récite une prière"
+ },
+ {
+  "id": "t-l-armure-1",
+  "mot": "l-armure",
+  "texte": "à cheval"
+ },
+ {
+  "id": "t-l-armure-2",
+  "mot": "l-armure",
+  "texte": "en pantoufles"
+ },
+ {
+  "id": "t-l-armure-3",
+  "mot": "l-armure",
+  "texte": "pieds nus"
+ },
+ {
+  "id": "t-l-arc-1",
+  "mot": "l-arc",
+  "texte": "laver les pieds de leur femme"
+ },
+ {
+  "id": "t-l-arc-2",
+  "mot": "l-arc",
+  "texte": "chasser les rats de l'église"
+ },
+ {
+  "id": "t-l-arc-3",
+  "mot": "l-arc",
+  "texte": "goûter la bière du curé"
+ },
+ {
+  "id": "t-l-saumon-1",
+  "mot": "l-saumon",
+  "texte": "une échelle"
+ },
+ {
+  "id": "t-l-saumon-2",
+  "mot": "l-saumon",
+  "texte": "un bougeoir"
+ },
+ {
+  "id": "t-l-saumon-3",
+  "mot": "l-saumon",
+  "texte": "une oie"
+ },
+ {
+  "id": "t-l-planche-1",
+  "mot": "l-planche",
+  "texte": "un piano"
+ },
+ {
+  "id": "t-l-planche-2",
+  "mot": "l-planche",
+  "texte": "un cercueil"
+ },
+ {
+  "id": "t-l-planche-3",
+  "mot": "l-planche",
+  "texte": "une oie vivante"
+ },
+ {
+  "id": "t-l-sorciere-1",
+  "mot": "l-sorciere",
+  "texte": "jettent un sort sans autorisation"
+ },
+ {
+  "id": "t-l-sorciere-2",
+  "mot": "l-sorciere",
+  "texte": "volent des balais la nuit"
+ },
+ {
+  "id": "t-l-sorciere-3",
+  "mot": "l-sorciere",
+  "texte": "gardent trois chats noirs"
+ },
+ {
+  "id": "t-l-delos-1",
+  "mot": "l-delos",
+  "texte": "bronzer"
+ },
+ {
+  "id": "t-l-delos-2",
+  "mot": "l-delos",
+  "texte": "ronfler"
+ },
+ {
+  "id": "t-l-delos-3",
+  "mot": "l-delos",
+  "texte": "divorcer"
+ },
+ {
+  "id": "t-l-barbe-1",
+  "mot": "l-barbe",
+  "texte": "rire en public"
+ },
+ {
+  "id": "t-l-barbe-2",
+  "mot": "l-barbe",
+  "texte": "dormir tard"
+ },
+ {
+  "id": "t-l-barbe-3",
+  "mot": "l-barbe",
+  "texte": "porter un bonnet"
+ },
+ {
+  "id": "t-l-ecosse-1",
+  "mot": "l-ecosse",
+  "texte": "au cerf-volant"
+ },
+ {
+  "id": "t-l-ecosse-2",
+  "mot": "l-ecosse",
+  "texte": "à cache-cache"
+ },
+ {
+  "id": "t-l-ecosse-3",
+  "mot": "l-ecosse",
+  "texte": "à la poupée"
+ },
+ {
+  "id": "t-l-sparte-1",
+  "mot": "l-sparte",
+  "texte": "frileux"
+ },
+ {
+  "id": "t-l-sparte-2",
+  "mot": "l-sparte",
+  "texte": "chez leur mère"
+ },
+ {
+  "id": "t-l-sparte-3",
+  "mot": "l-sparte",
+  "texte": "incapables de nager"
+ },
+ {
+  "id": "t-s-chewing-1",
+  "mot": "s-chewing",
+  "texte": "avaler ses rêves"
+ },
+ {
+  "id": "t-s-chewing-2",
+  "mot": "s-chewing",
+  "texte": "parler au diable"
+ },
+ {
+  "id": "t-s-chewing-3",
+  "mot": "s-chewing",
+  "texte": "réveiller les dents de ses ancêtres"
+ },
+ {
+  "id": "t-s-arc-1",
+  "mot": "s-arc",
+  "texte": "oublier son prénom"
+ },
+ {
+  "id": "t-s-arc-2",
+  "mot": "s-arc",
+  "texte": "pousser les oreilles"
+ },
+ {
+  "id": "t-s-arc-3",
+  "mot": "s-arc",
+  "texte": "rajeunir"
+ },
+ {
+  "id": "t-s-enjamber-1",
+  "mot": "s-enjamber",
+  "texte": "deviendra voleur"
+ },
+ {
+  "id": "t-s-enjamber-2",
+  "mot": "s-enjamber",
+  "texte": "sera myope"
+ },
+ {
+  "id": "t-s-enjamber-3",
+  "mot": "s-enjamber",
+  "texte": "parlera tard"
+ },
+ {
+  "id": "t-s-cochon-1",
+  "mot": "s-cochon",
+  "texte": "ses cheveux avant l'hiver"
+ },
+ {
+  "id": "t-s-cochon-2",
+  "mot": "s-cochon",
+  "texte": "la voix jusqu'au prochain vendredi"
+ },
+ {
+  "id": "t-s-cochon-3",
+  "mot": "s-cochon",
+  "texte": "une chaussure dans la semaine"
+ },
+ {
+  "id": "t-s-tombes-1",
+  "mot": "s-tombes",
+  "texte": "pousser les ongles"
+ },
+ {
+  "id": "t-s-tombes-2",
+  "mot": "s-tombes",
+  "texte": "venir la pluie"
+ },
+ {
+  "id": "t-s-tombes-3",
+  "mot": "s-tombes",
+  "texte": "entendre des voix"
+ },
+ {
+  "id": "t-s-lait-1",
+  "mot": "s-lait",
+  "texte": "il tourne avant la première gorgée"
+ },
+ {
+  "id": "t-s-lait-2",
+  "mot": "s-lait",
+  "texte": "le chat quitte la maison"
+ },
+ {
+  "id": "t-s-lait-3",
+  "mot": "s-lait",
+  "texte": "on se marie dans l'année"
+ },
+ {
+  "id": "t-s-eternuer-1",
+  "mot": "s-eternuer",
+  "texte": "a volé vos chaussettes"
+ },
+ {
+  "id": "t-s-eternuer-2",
+  "mot": "s-eternuer",
+  "texte": "vous doit de l'argent"
+ },
+ {
+  "id": "t-s-eternuer-3",
+  "mot": "s-eternuer",
+  "texte": "cuisine"
+ },
+ {
+  "id": "t-s-pouces-1",
+  "mot": "s-pouces",
+  "texte": "retenant son souffle"
+ },
+ {
+  "id": "t-s-pouces-2",
+  "mot": "s-pouces",
+  "texte": "marchant à reculons"
+ },
+ {
+  "id": "t-s-pouces-3",
+  "mot": "s-pouces",
+  "texte": "se pinçant l'oreille droite"
+ },
+ {
+  "id": "t-s-vache-1",
+  "mot": "s-vache",
+  "texte": "rêve de son repas à l'envers"
+ },
+ {
+  "id": "t-s-vache-2",
+  "mot": "s-vache",
+  "texte": "perd une dent"
+ },
+ {
+  "id": "t-s-vache-3",
+  "mot": "s-vache",
+  "texte": "doit faire la vaisselle un an"
+ },
+ {
+  "id": "t-s-serpents-1",
+  "mot": "s-serpents",
+  "texte": "sa belle-mère"
+ },
+ {
+  "id": "t-s-serpents-2",
+  "mot": "s-serpents",
+  "texte": "un typhon"
+ },
+ {
+  "id": "t-s-serpents-3",
+  "mot": "s-serpents",
+  "texte": "un marchand de nouilles"
+ },
+ {
+  "id": "t-s-nombril-1",
+  "mot": "s-nombril",
+  "texte": "ses baguettes"
+ },
+ {
+  "id": "t-s-nombril-2",
+  "mot": "s-nombril",
+  "texte": "son nez"
+ },
+ {
+  "id": "t-s-nombril-3",
+  "mot": "s-nombril",
+  "texte": "ses orteils"
+ },
+ {
+  "id": "t-s-nord-1",
+  "mot": "s-nord",
+  "texte": "donne le mal de mer"
+ },
+ {
+  "id": "t-s-nord-2",
+  "mot": "s-nord",
+  "texte": "rend chauve"
+ },
+ {
+  "id": "t-s-nord-3",
+  "mot": "s-nord",
+  "texte": "fait rêver de neige"
+ },
+ {
+  "id": "t-s-poupee-1",
+  "mot": "s-poupee",
+  "texte": "un parapluie cassé"
+ },
+ {
+  "id": "t-s-poupee-2",
+  "mot": "s-poupee",
+  "texte": "une grenouille en papier"
+ },
+ {
+  "id": "t-s-poupee-3",
+  "mot": "s-poupee",
+  "texte": "le slip du grand-père"
+ },
+ {
+  "id": "t-s-faisan-1",
+  "mot": "s-faisan",
+  "texte": "une visite de la famille"
+ },
+ {
+  "id": "t-s-faisan-2",
+  "mot": "s-faisan",
+  "texte": "un mariage raté"
+ },
+ {
+  "id": "t-s-faisan-3",
+  "mot": "s-faisan",
+  "texte": "la fin des soldes"
+ },
+ {
+  "id": "t-s-ventilateur-1",
+  "mot": "s-ventilateur",
+  "texte": "rendre sourd"
+ },
+ {
+  "id": "t-s-ventilateur-2",
+  "mot": "s-ventilateur",
+  "texte": "emporter les rêves"
+ },
+ {
+  "id": "t-s-ventilateur-3",
+  "mot": "s-ventilateur",
+  "texte": "rendre chauve"
+ },
+ {
+  "id": "t-s-chaussures-1",
+  "mot": "s-chaussures",
+  "texte": "danse avec une autre"
+ },
+ {
+  "id": "t-s-chaussures-2",
+  "mot": "s-chaussures",
+  "texte": "grandisse encore"
+ },
+ {
+  "id": "t-s-chaussures-3",
+  "mot": "s-chaussures",
+  "texte": "se perde"
+ },
+ {
+  "id": "t-s-poulet-1",
+  "mot": "s-poulet",
+  "texte": "caquette la nuit"
+ },
+ {
+  "id": "t-s-poulet-2",
+  "mot": "s-poulet",
+  "texte": "tombe du toit"
+ },
+ {
+  "id": "t-s-poulet-3",
+  "mot": "s-poulet",
+  "texte": "ronfle"
+ },
+ {
+  "id": "t-s-algues-1",
+  "mot": "s-algues",
+  "texte": "des nouilles, qui embrouillent les idées"
+ },
+ {
+  "id": "t-s-algues-2",
+  "mot": "s-algues",
+  "texte": "des œufs, à cause du zéro"
+ },
+ {
+  "id": "t-s-algues-3",
+  "mot": "s-algues",
+  "texte": "du fromage, plein de trous de mémoire"
+ },
+ {
+  "id": "t-s-revecochon-1",
+  "mot": "s-revecochon",
+  "texte": "un mensonge"
+ },
+ {
+  "id": "t-s-revecochon-2",
+  "mot": "s-revecochon",
+  "texte": "un rhume"
+ },
+ {
+  "id": "t-s-revecochon-3",
+  "mot": "s-revecochon",
+  "texte": "un voyage"
+ },
+ {
+  "id": "t-s-jaunes-1",
+  "mot": "s-jaunes",
+  "texte": "une jaunisse"
+ },
+ {
+  "id": "t-s-jaunes-2",
+  "mot": "s-jaunes",
+  "texte": "un déménagement"
+ },
+ {
+  "id": "t-s-jaunes-3",
+  "mot": "s-jaunes",
+  "texte": "un héritage"
+ },
+ {
+  "id": "t-s-seau-1",
+  "mot": "s-seau",
+  "texte": "deux chapeaux"
+ },
+ {
+  "id": "t-s-seau-2",
+  "mot": "s-seau",
+  "texte": "une oie"
+ },
+ {
+  "id": "t-s-seau-3",
+  "mot": "s-seau",
+  "texte": "une horloge"
+ },
+ {
+  "id": "t-s-sifflerrusse-1",
+  "mot": "s-sifflerrusse",
+  "texte": "tourner le lait"
+ },
+ {
+  "id": "t-s-sifflerrusse-2",
+  "mot": "s-sifflerrusse",
+  "texte": "rire le chat"
+ },
+ {
+  "id": "t-s-sifflerrusse-3",
+  "mot": "s-sifflerrusse",
+  "texte": "tomber les icônes du mur"
+ },
+ {
+  "id": "t-s-fiente-1",
+  "mot": "s-fiente",
+  "texte": "une visite"
+ },
+ {
+  "id": "t-s-fiente-2",
+  "mot": "s-fiente",
+  "texte": "un baiser"
+ },
+ {
+  "id": "t-s-fiente-3",
+  "mot": "s-fiente",
+  "texte": "trois jours de neige"
+ },
+ {
+  "id": "t-s-chevre-1",
+  "mot": "s-chevre",
+  "texte": "de grimper aux arbres"
+ },
+ {
+  "id": "t-s-chevre-2",
+  "mot": "s-chevre",
+  "texte": "d'épouser un berger"
+ },
+ {
+  "id": "t-s-chevre-3",
+  "mot": "s-chevre",
+  "texte": "de bêler dans son sommeil"
+ },
+ {
+  "id": "t-s-oreiller-1",
+  "mot": "s-oreiller",
+  "texte": "des jumeaux"
+ },
+ {
+  "id": "t-s-oreiller-2",
+  "mot": "s-oreiller",
+  "texte": "le hoquet"
+ },
+ {
+  "id": "t-s-oreiller-3",
+  "mot": "s-oreiller",
+  "texte": "des cauchemars"
+ },
+ {
+  "id": "t-s-araignee-1",
+  "mot": "s-araignee",
+  "texte": "le facteur"
+ },
+ {
+  "id": "t-s-araignee-2",
+  "mot": "s-araignee",
+  "texte": "un ours"
+ },
+ {
+  "id": "t-s-araignee-3",
+  "mot": "s-araignee",
+  "texte": "le dégel"
+ },
+ {
+  "id": "t-s-bebe-1",
+  "mot": "s-bebe",
+  "texte": "parlera trop tôt"
+ },
+ {
+  "id": "t-s-bebe-2",
+  "mot": "s-bebe",
+  "texte": "épousera un menteur"
+ },
+ {
+  "id": "t-s-bebe-3",
+  "mot": "s-bebe",
+  "texte": "ne saura jamais siffler"
+ },
+ {
+  "id": "t-s-elephants-1",
+  "mot": "s-elephants",
+  "texte": "les morts font leur lessive"
+ },
+ {
+  "id": "t-s-elephants-2",
+  "mot": "s-elephants",
+  "texte": "un singe se marie en secret"
+ },
+ {
+  "id": "t-s-elephants-3",
+  "mot": "s-elephants",
+  "texte": "le ciel a perdu un pari"
+ },
+ {
+  "id": "t-s-chatpotins-1",
+  "mot": "s-chatpotins",
+  "texte": "un miroir, qui n'oublie jamais rien"
+ },
+ {
+  "id": "t-s-chatpotins-2",
+  "mot": "s-chatpotins",
+  "texte": "un bonhomme de neige"
+ },
+ {
+  "id": "t-s-chatpotins-3",
+  "mot": "s-chatpotins",
+  "texte": "du lait, qui pourrait tourner"
+ },
+ {
+  "id": "t-s-rouge-1",
+  "mot": "s-rouge",
+  "texte": "éplucher une mangue"
+ },
+ {
+  "id": "t-s-rouge-2",
+  "mot": "s-rouge",
+  "texte": "appeler son chien"
+ },
+ {
+  "id": "t-s-rouge-3",
+  "mot": "s-rouge",
+  "texte": "compter jusqu'à dix à voix haute"
+ },
+ {
+  "id": "t-s-reculons-1",
+  "mot": "s-reculons",
+  "texte": "rajeunir d'un jour"
+ },
+ {
+  "id": "t-s-reculons-2",
+  "mot": "s-reculons",
+  "texte": "insulter ses chaussures"
+ },
+ {
+  "id": "t-s-reculons-3",
+  "mot": "s-reculons",
+  "texte": "se marier à l'envers"
+ },
+ {
+  "id": "t-s-septieme-1",
+  "mot": "s-septieme",
+  "texte": "évêque"
+ },
+ {
+  "id": "t-s-septieme-2",
+  "mot": "s-septieme",
+  "texte": "danseur de tango"
+ },
+ {
+  "id": "t-s-septieme-3",
+  "mot": "s-septieme",
+  "texte": "invisible à minuit"
+ },
+ {
+  "id": "t-s-tricot-1",
+  "mot": "s-tricot",
+  "texte": "éternue"
+ },
+ {
+  "id": "t-s-tricot-2",
+  "mot": "s-tricot",
+  "texte": "jongle"
+ },
+ {
+  "id": "t-s-tricot-3",
+  "mot": "s-tricot",
+  "texte": "danse"
+ },
+ {
+  "id": "t-s-balai-1",
+  "mot": "s-balai",
+  "texte": "perdra ses clés dans la journée"
+ },
+ {
+  "id": "t-s-balai-2",
+  "mot": "s-balai",
+  "texte": "devra finir le ménage"
+ },
+ {
+  "id": "t-s-balai-3",
+  "mot": "s-balai",
+  "texte": "deviendra riche"
+ },
+ {
+  "id": "t-s-dernier-1",
+  "mot": "s-dernier",
+  "texte": "l'âge de sa femme"
+ },
+ {
+  "id": "t-s-dernier-2",
+  "mot": "s-dernier",
+  "texte": "le prix de son chapeau"
+ },
+ {
+  "id": "t-s-dernier-3",
+  "mot": "s-dernier",
+  "texte": "son poids"
+ },
+ {
+  "id": "t-s-sac-1",
+  "mot": "s-sac",
+  "texte": "attend un enfant"
+ },
+ {
+  "id": "t-s-sac-2",
+  "mot": "s-sac",
+  "texte": "perdra une dent"
+ },
+ {
+  "id": "t-s-sac-3",
+  "mot": "s-sac",
+  "texte": "aura froid"
+ },
+ {
+  "id": "t-s-egout-1",
+  "mot": "s-egout",
+  "texte": "la traîne d'une mariée distraite"
+ },
+ {
+  "id": "t-s-egout-2",
+  "mot": "s-egout",
+  "texte": "le pied d'un policier en uniforme"
+ },
+ {
+  "id": "t-s-egout-3",
+  "mot": "s-egout",
+  "texte": "un hareng, un soir de pleine lune"
+ },
+ {
+  "id": "t-s-eau-1",
+  "mot": "s-eau",
+  "texte": "promettre de payer la tournée"
+ },
+ {
+  "id": "t-s-eau-2",
+  "mot": "s-eau",
+  "texte": "insulter le brasseur et sa famille"
+ },
+ {
+  "id": "t-s-eau-3",
+  "mot": "s-eau",
+  "texte": "demander sa voisine en mariage"
+ },
+ {
+  "id": "t-s-table-1",
+  "mot": "s-table",
+  "texte": "commander un deuxième dessert"
+ },
+ {
+  "id": "t-s-table-2",
+  "mot": "s-table",
+  "texte": "appeler la marée haute"
+ },
+ {
+  "id": "t-s-table-3",
+  "mot": "s-table",
+  "texte": "réveiller les fromages"
+ },
+ {
+  "id": "t-s-soleil-1",
+  "mot": "s-soleil",
+  "texte": "attire les trolls"
+ },
+ {
+  "id": "t-s-soleil-2",
+  "mot": "s-soleil",
+  "texte": "brûle la langue"
+ },
+ {
+  "id": "t-s-soleil-3",
+  "mot": "s-soleil",
+  "texte": "réveille les baleines"
+ },
+ {
+  "id": "t-s-fenetres-1",
+  "mot": "s-fenetres",
+  "texte": "les courants d'air du voisin"
+ },
+ {
+  "id": "t-s-fenetres-2",
+  "mot": "s-fenetres",
+  "texte": "les vendeurs d'aspirateurs"
+ },
+ {
+  "id": "t-s-fenetres-3",
+  "mot": "s-fenetres",
+  "texte": "la lumière des jours de deuil"
+ },
+ {
+  "id": "t-s-lapin-1",
+  "mot": "s-lapin",
+  "texte": "« pardon »"
+ },
+ {
+  "id": "t-s-lapin-2",
+  "mot": "s-lapin",
+  "texte": "« merci »"
+ },
+ {
+  "id": "t-s-lapin-3",
+  "mot": "s-lapin",
+  "texte": "« pudding »"
+ },
+ {
+  "id": "t-s-yoyo-1",
+  "mot": "s-yoyo",
+  "texte": "rendre les enfants bossus"
+ },
+ {
+  "id": "t-s-yoyo-2",
+  "mot": "s-yoyo",
+  "texte": "voler l'âme des chats"
+ },
+ {
+  "id": "t-s-yoyo-3",
+  "mot": "s-yoyo",
+  "texte": "faire monter le prix du pain"
+ },
+ {
+  "id": "t-s-marins-1",
+  "mot": "s-marins",
+  "texte": "du requin"
+ },
+ {
+  "id": "t-s-marins-2",
+  "mot": "s-marins",
+  "texte": "du cuisinier"
+ },
+ {
+  "id": "t-s-marins-3",
+  "mot": "s-marins",
+  "texte": "du homard"
+ },
+ {
+  "id": "t-s-bananes-1",
+  "mot": "s-bananes",
+  "texte": "des violons"
+ },
+ {
+  "id": "t-s-bananes-2",
+  "mot": "s-bananes",
+  "texte": "des poules"
+ },
+ {
+  "id": "t-s-bananes-3",
+  "mot": "s-bananes",
+  "texte": "des oreillers"
+ },
+ {
+  "id": "t-s-balaibulgare-1",
+  "mot": "s-balaibulgare",
+  "texte": "lui réclamer un cadeau"
+ },
+ {
+  "id": "t-s-balaibulgare-2",
+  "mot": "s-balaibulgare",
+  "texte": "l'inviter à revenir dès demain"
+ },
+ {
+  "id": "t-s-balaibulgare-3",
+  "mot": "s-balaibulgare",
+  "texte": "insulter sa mère"
+ },
+ {
+  "id": "t-s-hoquet-1",
+  "mot": "s-hoquet",
+  "texte": "pense à vous épouser"
+ },
+ {
+  "id": "t-s-hoquet-2",
+  "mot": "s-hoquet",
+  "texte": "a fini votre assiette"
+ },
+ {
+  "id": "t-s-hoquet-3",
+  "mot": "s-hoquet",
+  "texte": "marche sur votre ombre"
+ },
+ {
+  "id": "t-f-grease-1",
+  "mot": "f-grease",
+  "texte": "Gomina Blues"
+ },
+ {
+  "id": "t-f-grease-2",
+  "mot": "f-grease",
+  "texte": "Cambouis"
+ },
+ {
+  "id": "t-f-grease-3",
+  "mot": "f-grease",
+  "texte": "Blouson noir"
+ },
+ {
+  "id": "t-f-pulp-1",
+  "mot": "f-pulp",
+  "texte": "Histoires à la gomme"
+ },
+ {
+  "id": "t-f-pulp-2",
+  "mot": "f-pulp",
+  "texte": "Roman de gare"
+ },
+ {
+  "id": "t-f-pulp-3",
+  "mot": "f-pulp",
+  "texte": "Deux tueurs, un burger"
+ },
+ {
+  "id": "t-f-dirty-1",
+  "mot": "f-dirty",
+  "texte": "Mambo d'été"
+ },
+ {
+  "id": "t-f-dirty-2",
+  "mot": "f-dirty",
+  "texte": "Hanches interdites"
+ },
+ {
+  "id": "t-f-dirty-3",
+  "mot": "f-dirty",
+  "texte": "La Leçon de mambo"
+ },
+ {
+  "id": "t-f-sister-1",
+  "mot": "f-sister",
+  "texte": "Chante, ma sœur"
+ },
+ {
+  "id": "t-f-sister-2",
+  "mot": "f-sister",
+  "texte": "Nonnes en folie"
+ },
+ {
+  "id": "t-f-sister-3",
+  "mot": "f-sister",
+  "texte": "Ave Mambo"
+ },
+ {
+  "id": "t-f-hangover-1",
+  "mot": "f-hangover",
+  "texte": "Mal aux cheveux"
+ },
+ {
+  "id": "t-f-hangover-2",
+  "mot": "f-hangover",
+  "texte": "Où est le marié ?"
+ },
+ {
+  "id": "t-f-hangover-3",
+  "mot": "f-hangover",
+  "texte": "Trois gars et un tigre"
+ },
+ {
+  "id": "t-f-usual-1",
+  "mot": "f-usual",
+  "texte": "Les Habitués du commissariat"
+ },
+ {
+  "id": "t-f-usual-2",
+  "mot": "f-usual",
+  "texte": "Cinq gars louches"
+ },
+ {
+  "id": "t-f-usual-3",
+  "mot": "f-usual",
+  "texte": "Alignez-vous !"
+ },
+ {
+  "id": "t-f-trainspotting-1",
+  "mot": "f-trainspotting",
+  "texte": "Les Guetteurs de trains"
+ },
+ {
+  "id": "t-f-trainspotting-2",
+  "mot": "f-trainspotting",
+  "texte": "Voie de garage"
+ },
+ {
+  "id": "t-f-trainspotting-3",
+  "mot": "f-trainspotting",
+  "texte": "Drôles de rails"
+ },
+ {
+  "id": "t-f-lalaland-1",
+  "mot": "f-lalaland",
+  "texte": "Les Amants de la colline"
+ },
+ {
+  "id": "t-f-lalaland-2",
+  "mot": "f-lalaland",
+  "texte": "Danse avec les étoiles filantes"
+ },
+ {
+  "id": "t-f-lalaland-3",
+  "mot": "f-lalaland",
+  "texte": "Pianiste et rêveuse"
+ },
+ {
+  "id": "t-f-saw-1",
+  "mot": "f-saw",
+  "texte": "La Scie"
+ },
+ {
+  "id": "t-f-saw-2",
+  "mot": "f-saw",
+  "texte": "Le Puzzle"
+ },
+ {
+  "id": "t-f-saw-3",
+  "mot": "f-saw",
+  "texte": "Coupe franche"
+ },
+ {
+  "id": "t-f-madmax-1",
+  "mot": "f-madmax",
+  "texte": "Max le détraqué"
+ },
+ {
+  "id": "t-f-madmax-2",
+  "mot": "f-madmax",
+  "texte": "La Route des fous"
+ },
+ {
+  "id": "t-f-madmax-3",
+  "mot": "f-madmax",
+  "texte": "Essence et poussière"
+ },
+ {
+  "id": "t-f-evildead-1",
+  "mot": "f-evildead",
+  "texte": "La Cabane des damnés"
+ },
+ {
+  "id": "t-f-evildead-2",
+  "mot": "f-evildead",
+  "texte": "Le Bal des revenants"
+ },
+ {
+  "id": "t-f-evildead-3",
+  "mot": "f-evildead",
+  "texte": "Un week-end en enfer"
+ },
+ {
+  "id": "t-f-conair-1",
+  "mot": "f-conair",
+  "texte": "Vol sans retour"
+ },
+ {
+  "id": "t-f-conair-2",
+  "mot": "f-conair",
+  "texte": "Avion-cage"
+ },
+ {
+  "id": "t-f-conair-3",
+  "mot": "f-conair",
+  "texte": "Haut les ailes"
+ },
+ {
+  "id": "t-f-mary-1",
+  "mot": "f-mary",
+  "texte": "Tous fous de Marie"
+ },
+ {
+  "id": "t-f-mary-2",
+  "mot": "f-mary",
+  "texte": "Marie, veux-tu m'épouser ?"
+ },
+ {
+  "id": "t-f-mary-3",
+  "mot": "f-mary",
+  "texte": "Quatre gars pour une blonde"
+ },
+ {
+  "id": "t-f-blonde-1",
+  "mot": "f-blonde",
+  "texte": "Maître Blondinette"
+ },
+ {
+  "id": "t-f-blonde-2",
+  "mot": "f-blonde",
+  "texte": "L'Avocate en rose"
+ },
+ {
+  "id": "t-f-blonde-3",
+  "mot": "f-blonde",
+  "texte": "Rose pénal"
+ },
+ {
+  "id": "t-f-nutty-1",
+  "mot": "f-nutty",
+  "texte": "Gros cerveau, gros bedon"
+ },
+ {
+  "id": "t-f-nutty-2",
+  "mot": "f-nutty",
+  "texte": "Le Prof maboul"
+ },
+ {
+  "id": "t-f-nutty-3",
+  "mot": "f-nutty",
+  "texte": "Docteur Bedaine"
+ },
+ {
+  "id": "t-f-ghost-1",
+  "mot": "f-ghost",
+  "texte": "L'Esprit et la Potière"
+ },
+ {
+  "id": "t-f-ghost-2",
+  "mot": "f-ghost",
+  "texte": "Aimer après la mort"
+ },
+ {
+  "id": "t-f-ghost-3",
+  "mot": "f-ghost",
+  "texte": "Le Revenant"
+ },
+ {
+  "id": "t-f-happyfeet-1",
+  "mot": "f-happyfeet",
+  "texte": "Le Manchot qui dansait"
+ },
+ {
+  "id": "t-f-happyfeet-2",
+  "mot": "f-happyfeet",
+  "texte": "Claquettes sur la banquise"
+ },
+ {
+  "id": "t-f-happyfeet-3",
+  "mot": "f-happyfeet",
+  "texte": "Pingouin en folie"
+ },
+ {
+  "id": "t-f-shorty-1",
+  "mot": "f-shorty",
+  "texte": "Attrapez le p'tit gros"
+ },
+ {
+  "id": "t-f-shorty-2",
+  "mot": "f-shorty",
+  "texte": "Un truand à Hollywood"
+ },
+ {
+  "id": "t-f-shorty-3",
+  "mot": "f-shorty",
+  "texte": "Trouvez-moi ce nabot, et vite"
+ },
+ {
+  "id": "t-f-eternal-1",
+  "mot": "f-eternal",
+  "texte": "Oublie-moi, mon amour"
+ },
+ {
+  "id": "t-f-eternal-2",
+  "mot": "f-eternal",
+  "texte": "Mémoire à vendre"
+ },
+ {
+  "id": "t-f-eternal-3",
+  "mot": "f-eternal",
+  "texte": "Efface-moi, s'il te plaît"
+ },
+ {
+  "id": "t-f-speed-1",
+  "mot": "f-speed",
+  "texte": "Pas de frein !"
+ },
+ {
+  "id": "t-f-speed-2",
+  "mot": "f-speed",
+  "texte": "Plein gaz"
+ },
+ {
+  "id": "t-f-speed-3",
+  "mot": "f-speed",
+  "texte": "Ça roule !"
+ },
+ {
+  "id": "t-f-speed2-1",
+  "mot": "f-speed2",
+  "texte": "Bateau sans freins"
+ },
+ {
+  "id": "t-f-speed2-2",
+  "mot": "f-speed2",
+  "texte": "Encore plus vite !"
+ },
+ {
+  "id": "t-f-speed2-3",
+  "mot": "f-speed2",
+  "texte": "Pleins gaz sur la mer"
+ },
+ {
+  "id": "t-f-americanpie-1",
+  "mot": "f-americanpie",
+  "texte": "La Tarte aux pommes"
+ },
+ {
+  "id": "t-f-americanpie-2",
+  "mot": "f-americanpie",
+  "texte": "Les Copains du secondaire"
+ },
+ {
+  "id": "t-f-americanpie-3",
+  "mot": "f-americanpie",
+  "texte": "Un bal pas comme les autres"
+ },
+ {
+  "id": "t-f-amhx-1",
+  "mot": "f-amhx",
+  "texte": "Mon frère, ma haine"
+ },
+ {
+  "id": "t-f-amhx-2",
+  "mot": "f-amhx",
+  "texte": "Le Tatouage"
+ },
+ {
+  "id": "t-f-amhx-3",
+  "mot": "f-amhx",
+  "texte": "Haine, chapitre X"
+ },
+ {
+  "id": "t-f-chicken-1",
+  "mot": "f-chicken",
+  "texte": "Sauve qui pond !"
+ },
+ {
+  "id": "t-f-chicken-2",
+  "mot": "f-chicken",
+  "texte": "L'Évasion des poules"
+ },
+ {
+  "id": "t-f-chicken-3",
+  "mot": "f-chicken",
+  "texte": "Poules libres"
+ },
+ {
+  "id": "t-f-bug-1",
+  "mot": "f-bug",
+  "texte": "Fourmis au boulot"
+ },
+ {
+  "id": "t-f-bug-2",
+  "mot": "f-bug",
+  "texte": "Les Petites Bibittes"
+ },
+ {
+  "id": "t-f-bug-3",
+  "mot": "f-bug",
+  "texte": "La Fourmi et les Sauterelles"
+ },
+ {
+  "id": "t-f-despicable-1",
+  "mot": "f-despicable",
+  "texte": "Vilain comme tout"
+ },
+ {
+  "id": "t-f-despicable-2",
+  "mot": "f-despicable",
+  "texte": "Super méchant"
+ },
+ {
+  "id": "t-f-despicable-3",
+  "mot": "f-despicable",
+  "texte": "Papa vole la lune"
+ },
+ {
+  "id": "t-f-meatballs-1",
+  "mot": "f-meatballs",
+  "texte": "Alerte aux boulettes"
+ },
+ {
+  "id": "t-f-meatballs-2",
+  "mot": "f-meatballs",
+  "texte": "Le Ciel dans mon assiette"
+ },
+ {
+  "id": "t-f-meatballs-3",
+  "mot": "f-meatballs",
+  "texte": "Nuages et spaghettis"
+ },
+ {
+  "id": "t-f-shawshank-1",
+  "mot": "f-shawshank",
+  "texte": "La Cellule du comptable"
+ },
+ {
+  "id": "t-f-shawshank-2",
+  "mot": "f-shawshank",
+  "texte": "Vingt ans de murs"
+ },
+ {
+  "id": "t-f-shawshank-3",
+  "mot": "f-shawshank",
+  "texte": "L'Espoir en cage"
+ },
+ {
+  "id": "t-f-noces-1",
+  "mot": "f-noces",
+  "texte": "Noces sous terre"
+ },
+ {
+  "id": "t-f-noces-2",
+  "mot": "f-noces",
+  "texte": "Le Fiancé de la morte"
+ },
+ {
+  "id": "t-f-noces-3",
+  "mot": "f-noces",
+  "texte": "La Veuve était en blanc"
+ },
+ {
+  "id": "t-f-superslip-1",
+  "mot": "f-superslip",
+  "texte": "Super Caleçon"
+ },
+ {
+  "id": "t-f-superslip-2",
+  "mot": "f-superslip",
+  "texte": "Le Héros en culotte"
+ },
+ {
+  "id": "t-f-superslip-3",
+  "mot": "f-superslip",
+  "texte": "Général Bretelles"
+ },
+ {
+  "id": "t-f-caisse-1",
+  "mot": "f-caisse",
+  "texte": "Où c'est que j'ai mis mon char ?"
+ },
+ {
+  "id": "t-f-caisse-2",
+  "mot": "f-caisse",
+  "texte": "Les Nigauds du stationnement"
+ },
+ {
+  "id": "t-f-caisse-3",
+  "mot": "f-caisse",
+  "texte": "Perdus sans permis"
+ },
+ {
+  "id": "t-f-souris-1",
+  "mot": "f-souris",
+  "texte": "Deux frères contre une souris"
+ },
+ {
+  "id": "t-f-souris-2",
+  "mot": "f-souris",
+  "texte": "Le Chat est parti, tant pis"
+ },
+ {
+  "id": "t-f-souris-3",
+  "mot": "f-souris",
+  "texte": "Fromage, pièges et autres catastrophes"
+ },
+ {
+  "id": "t-f-golf-1",
+  "mot": "f-golf",
+  "texte": "Dix-huit trous et une marmotte"
+ },
+ {
+  "id": "t-f-golf-2",
+  "mot": "f-golf",
+  "texte": "Tout le monde au trou !"
+ },
+ {
+  "id": "t-f-golf-3",
+  "mot": "f-golf",
+  "texte": "Les Cinglés du gazon"
+ },
+ {
+  "id": "t-f-recall-1",
+  "mot": "f-recall",
+  "texte": "Souvenirs de la planète rouge"
+ },
+ {
+  "id": "t-f-recall-2",
+  "mot": "f-recall",
+  "texte": "L'Homme qui rêvait de Mars"
+ },
+ {
+  "id": "t-f-recall-3",
+  "mot": "f-recall",
+  "texte": "Qui a volé mon cerveau ?"
+ },
+ {
+  "id": "t-f-nakedgun-1",
+  "mot": "f-nakedgun",
+  "texte": "Police en folie, reine en danger"
+ },
+ {
+  "id": "t-f-nakedgun-2",
+  "mot": "f-nakedgun",
+  "texte": "Le Policier qui gaffait"
+ },
+ {
+  "id": "t-f-nakedgun-3",
+  "mot": "f-nakedgun",
+  "texte": "Un flic au palais"
+ },
+ {
+  "id": "t-f-abeille-1",
+  "mot": "f-abeille",
+  "texte": "Ça va piquer !"
+ },
+ {
+  "id": "t-f-abeille-2",
+  "mot": "f-abeille",
+  "texte": "Miel et compagnie"
+ },
+ {
+  "id": "t-f-abeille-3",
+  "mot": "f-abeille",
+  "texte": "Maître Abeille"
+ },
+ {
+  "id": "t-f-fockers-1",
+  "mot": "f-fockers",
+  "texte": "Le Gendre idéal"
+ },
+ {
+  "id": "t-f-fockers-2",
+  "mot": "f-fockers",
+  "texte": "Touche pas à ma fille"
+ },
+ {
+  "id": "t-f-fockers-3",
+  "mot": "f-fockers",
+  "texte": "Beau-papa"
+ },
+ {
+  "id": "t-f-wedding-1",
+  "mot": "f-wedding",
+  "texte": "Les Pique-assiettes"
+ },
+ {
+  "id": "t-f-wedding-2",
+  "mot": "f-wedding",
+  "texte": "Deux gars dans le buffet"
+ },
+ {
+  "id": "t-f-wedding-3",
+  "mot": "f-wedding",
+  "texte": "Vive les mariés"
+ },
+ {
+  "id": "t-f-clueless-1",
+  "mot": "f-clueless",
+  "texte": "Pauvre petite fille trop gâtée"
+ },
+ {
+  "id": "t-f-clueless-2",
+  "mot": "f-clueless",
+  "texte": "Cher magasine avec ses copines"
+ },
+ {
+  "id": "t-f-clueless-3",
+  "mot": "f-clueless",
+  "texte": "La Reine du casier"
+ },
+ {
+  "id": "t-f-jackie-1",
+  "mot": "f-jackie",
+  "texte": "L'Homme sans passeport"
+ },
+ {
+  "id": "t-f-jackie-2",
+  "mot": "f-jackie",
+  "texte": "Coups de pied et trous noirs"
+ },
+ {
+  "id": "t-f-jackie-3",
+  "mot": "f-jackie",
+  "texte": "Mon nom est Personne, je crois"
+ },
+ {
+  "id": "t-f-lolita-1",
+  "mot": "f-lolita",
+  "texte": "Pestes du secondaire"
+ },
+ {
+  "id": "t-f-lolita-2",
+  "mot": "f-lolita",
+  "texte": "Guerre en rose"
+ },
+ {
+  "id": "t-f-lolita-3",
+  "mot": "f-lolita",
+  "texte": "Vipères"
+ },
+ {
+  "id": "t-f-princess-1",
+  "mot": "f-princess",
+  "texte": "Le Pirate et la Demoiselle"
+ },
+ {
+  "id": "t-f-princess-2",
+  "mot": "f-princess",
+  "texte": "Il était une fois ma fiancée"
+ },
+ {
+  "id": "t-f-princess-3",
+  "mot": "f-princess",
+  "texte": "Comme vous voudrez, princesse"
+ },
+ {
+  "id": "t-e-meche-1",
+  "mot": "e-meche",
+  "texte": "Les perruquiers revendaient en secret les cheveux des dames de la cour."
+ },
+ {
+  "id": "t-e-meche-2",
+  "mot": "e-meche",
+  "texte": "Des sacristains revendaient les mèches des cierges à moitié brûlés."
+ },
+ {
+  "id": "t-e-meche-3",
+  "mot": "e-meche",
+  "texte": "Un barbier bavard avait révélé que le roi était chauve."
+ },
+ {
+  "id": "t-e-volet-1",
+  "mot": "e-volet",
+  "texte": "On choisissait les invités du roi en les observant derrière un « volet » entrouvert."
+ },
+ {
+  "id": "t-e-volet-2",
+  "mot": "e-volet",
+  "texte": "Le gardien inscrivait à la craie sur son « volet » les clients autorisés."
+ },
+ {
+  "id": "t-e-volet-3",
+  "mot": "e-volet",
+  "texte": "Les pigeons voyageurs se posaient sur un « volet » avant la course."
+ },
+ {
+  "id": "t-e-casaque-1",
+  "mot": "e-casaque",
+  "texte": "Les jockeys battus retournaient leur habit pour ne pas être reconnus du public."
+ },
+ {
+  "id": "t-e-casaque-2",
+  "mot": "e-casaque",
+  "texte": "Les tailleurs pauvres retournaient les habits usés pour les revendre neufs."
+ },
+ {
+  "id": "t-e-casaque-3",
+  "mot": "e-casaque",
+  "texte": "Un acteur jouait deux rôles dans la même pièce en mettant sa veste à l'envers."
+ },
+ {
+  "id": "t-e-corneilles-1",
+  "mot": "e-corneilles",
+  "texte": "Les bergers comptaient les corneilles pour ne pas s'endormir."
+ },
+ {
+  "id": "t-e-corneilles-2",
+  "mot": "e-corneilles",
+  "texte": "Les guetteurs du château prenaient les oiseaux pour des flèches."
+ },
+ {
+  "id": "t-e-corneilles-3",
+  "mot": "e-corneilles",
+  "texte": "Un astronome distrait avait pris un oiseau pour une comète."
+ },
+ {
+  "id": "t-e-catherine-1",
+  "mot": "e-catherine",
+  "texte": "Les religieuses perdaient leurs cheveux à 25 ans, au pied de la statue de la sainte."
+ },
+ {
+  "id": "t-e-catherine-2",
+  "mot": "e-catherine",
+  "texte": "La plus vieille fille du village peignait chaque dimanche la statue de l'église."
+ },
+ {
+  "id": "t-e-catherine-3",
+  "mot": "e-catherine",
+  "texte": "Une modiste nommée Catherine offrait un bonnet à ses clientes."
+ },
+ {
+  "id": "t-e-chien-1",
+  "mot": "e-chien",
+  "texte": "Les menteurs devaient tirer la langue devant le chat du juge."
+ },
+ {
+  "id": "t-e-chien-2",
+  "mot": "e-chien",
+  "texte": "Le boucher gardait la langue des veaux pour le chat des mauvais payeurs."
+ },
+ {
+  "id": "t-e-chien-3",
+  "mot": "e-chien",
+  "texte": "On croyait qu'un chat pouvait voler la voix d'un enfant endormi."
+ },
+ {
+  "id": "t-e-chapitre-1",
+  "mot": "e-chapitre",
+  "texte": "Les acteurs ne parlaient que lorsque le souffleur lisait leur « chapitre »."
+ },
+ {
+  "id": "t-e-chapitre-2",
+  "mot": "e-chapitre",
+  "texte": "Seul l'élève le plus sage lisait à voix haute le « chapitre » du jour."
+ },
+ {
+  "id": "t-e-chapitre-3",
+  "mot": "e-chapitre",
+  "texte": "Les chantres sans talent étaient priés de se taire avant le premier « chapitre »."
+ },
+ {
+  "id": "t-m-teurgoule-1",
+  "mot": "m-teurgoule",
+  "texte": "tête de veau en gelée, servie avec sa langue tordue"
+ },
+ {
+  "id": "t-m-teurgoule-2",
+  "mot": "m-teurgoule",
+  "texte": "soupe de poisson très épicée, bue d'un trait"
+ },
+ {
+  "id": "t-m-teurgoule-3",
+  "mot": "m-teurgoule",
+  "texte": "bouillie de sarrasin froide, au cidre et aux oignons"
+ },
+ {
+  "id": "t-m-douillon-1",
+  "mot": "m-douillon",
+  "texte": "andouille au cidre et au chou"
+ },
+ {
+  "id": "t-m-douillon-2",
+  "mot": "m-douillon",
+  "texte": "oreiller de crêpes garni de crème aigre"
+ },
+ {
+  "id": "t-m-douillon-3",
+  "mot": "m-douillon",
+  "texte": "boulettes de mie de pain au lait"
+ },
+ {
+  "id": "t-m-bibele-1",
+  "mot": "m-bibele",
+  "texte": "omelette au munster et au cumin"
+ },
+ {
+  "id": "t-m-bibele-2",
+  "mot": "m-bibele",
+  "texte": "petit fromage jaune et rond, roulé dans le maïs"
+ },
+ {
+  "id": "t-m-bibele-3",
+  "mot": "m-bibele",
+  "texte": "poussin farci au chèvre"
+ },
+ {
+  "id": "t-m-pounti-1",
+  "mot": "m-pounti",
+  "texte": "petit pont de pâte garni de truites fumées"
+ },
+ {
+  "id": "t-m-pounti-2",
+  "mot": "m-pounti",
+  "texte": "purée de châtaignes au lard, servie dans un sabot"
+ },
+ {
+  "id": "t-m-pounti-3",
+  "mot": "m-pounti",
+  "texte": "estomac de porc aux lentilles"
+ },
+ {
+  "id": "t-m-chabrot-1",
+  "mot": "m-chabrot",
+  "texte": "chèvre rôtie, arrosée d'eau-de-vie"
+ },
+ {
+  "id": "t-m-chabrot-2",
+  "mot": "m-chabrot",
+  "texte": "petit poisson de rivière frit, mangé avec les arêtes"
+ },
+ {
+  "id": "t-m-chabrot-3",
+  "mot": "m-chabrot",
+  "texte": "pain noir émietté dans du lait de brebis"
+ },
+ {
+  "id": "t-m-blancmanger-1",
+  "mot": "m-blancmanger",
+  "texte": "blancs de poireaux au suif"
+ },
+ {
+  "id": "t-m-blancmanger-2",
+  "mot": "m-blancmanger",
+  "texte": "cervelle au sucre"
+ },
+ {
+  "id": "t-m-blancmanger-3",
+  "mot": "m-blancmanger",
+  "texte": "neige battue avec du miel"
+ },
+ {
+  "id": "t-m-casu-1",
+  "mot": "m-casu",
+  "texte": "galette de pain noir trempée dans le sang"
+ },
+ {
+  "id": "t-m-casu-2",
+  "mot": "m-casu",
+  "texte": "estomac d'agneau rempli de lait fumé"
+ },
+ {
+  "id": "t-m-casu-3",
+  "mot": "m-casu",
+  "texte": "jambon enterré un an"
  }
 ]
