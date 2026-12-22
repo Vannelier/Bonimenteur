@@ -29,12 +29,12 @@ tourné une seule fois.**
 La question est tirée au hasard parmi 650, puis le faux au hasard parmi trois, dont deux de
 Mr Halifax (`choisir`, `opposer`). Le faux d'un joueur ne sort presque jamais, et le poseur ne reçoit rien.
 
-Modèle, vitrine de 5 faux, 15 duels par joueur et par jour, sur 10 jours (5 à 200 joueurs). Dupes
+Modèle, vitrine de 5 faux, 15 duels par joueur et par jour, sur 10 jours (5 jours pour 200 joueurs). Dupes
 par jour au taux supposé de 21 %, puis au taux du site, 42 % :
 
 | Joueurs par jour | Aujourd'hui : duels | dupes | Avec priorité : duels | dupes |
 |---|---|---|---|---|
-| 10 | 0,3 | 0,1 à 0,1 | 2,9 | 0,6 à 1,2 |
+| 10 | 0,3 | 0,1 | 2,9 | 0,6 à 1,2 |
 | 25 | 1,0 | 0,2 à 0,4 | 6,3 | 1,3 à 2,6 |
 | 50 | 2,0 | 0,4 à 0,9 | 8,9 | 1,9 à 3,7 |
 | 200 | 8,0 | 1,7 à 3,4 | 11,6 | 2,4 à 4,9 |
