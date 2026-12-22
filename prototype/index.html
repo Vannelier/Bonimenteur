@@ -1305,18 +1305,21 @@ function nouvelleSerie() {
 }
 // Les familles passent toutes une fois par tour, dans un ordre tiré au hasard à chaque tour ;
 // un tour ne commence jamais par la famille qui a fini le précédent (pas deux fois de suite).
-function choisir(ids) {
+// Dans le thème, d'abord une question qui a un faux de joueur en vente (décision de l'auteur, 22/12/2026) :
+// tirée au hasard parmi 650, elle n'en montrait jamais (0 sur 202 duels du site, docs/audit-gameplay.md).
+function choisir(ids, I) {
+  const tirer = l => { const avec = l.filter(id => adverses(I, id).some(p => p.auteur !== "truffe")); return melange(avec.length ? avec : l)[0]; };
   const par = new Map(); for (const id of ids) { const f = famille(S.mots.get(id)); if (!par.has(f)) par.set(f, []); par.get(f).push(id); }
   for (let essai = 0; essai < 2; essai++) {
     while (serie.tour.length) {
       const f = serie.tour.shift();
-      if (par.has(f)) { serie.derniere = f; return melange(par.get(f))[0]; }
+      if (par.has(f)) { serie.derniere = f; return tirer(par.get(f)); }
     }
     let t = melange(ORDRE);
     if (t[0] === serie.derniere && t.length > 1) t.push(t.shift());
     serie.tour = t;
   }
-  return melange(ids)[0];
+  return tirer(ids);
 }
 
 /* Faux opposables à la vraie : ceux des joueurs ; tant qu'une question en a moins de MELANGE en vente,
@@ -1332,9 +1335,16 @@ function adverses(I, id) {
   if (joueurs.length >= MELANGE) return joueurs;
   return [...joueurs, ...melange(ps.filter(p => p.auteur === "truffe")).slice(0, MELANGE - joueurs.length)];
 }
-// Lot mélangé (des faux de Mr Halifax dedans) : tirage égal, sinon adversaire servirait toujours le
-// faux au meilleur taux et le faux neuf du joueur ne sortirait presque jamais.
-const opposer = (I, ps) => ps.some(p => p.auteur === "truffe") ? melange(ps)[0] : adversaire(I, ps);
+// Lot mélangé (des faux de Mr Halifax dedans) : le faux d'un joueur 2 fois sur 3 (PART_JOUEURS, décision
+// de l'auteur, 22/12/2026 ; avant, tirage égal, 1 fois sur 3 pour un faux seul). Mr Halifax garde le reste :
+// un faux seul n'est pas servi à tout le monde. Le faux est tiré au sort, sans quoi adversaire servirait
+// toujours le mieux noté.
+const PART_JOUEURS = 2 / 3;
+function opposer(I, ps) {
+  const joueurs = ps.filter(p => p.auteur !== "truffe"), halifax = ps.filter(p => p.auteur === "truffe");
+  if (!halifax.length) return adversaire(I, ps);
+  return melange(joueurs.length && Math.random() < PART_JOUEURS ? joueurs : halifax)[0];
+}
 function motsEnJeu(I) {
   const r = [];
   for (const [id, m] of S.mots) {
@@ -1358,7 +1368,7 @@ function suite() {
   const c = serie.enCours;
   if (c && serie.repondu !== c.motId && S.mots.has(c.motId)) return afficherDuel(c.motId, c.options, c.piege);
   if (!dispo.length) return plusDeMots();
-  question(choisir(dispo), I);
+  question(choisir(dispo, I), I);
 }
 
 const caseDe = n => n === 1 ? "v" : n === 0 ? "f" : "";

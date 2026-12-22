@@ -50,9 +50,11 @@ Conséquences :
 
 - Une vitrine plus grande que la moyenne prend des duels aux autres : quand
   tout le monde grandit, chaque faux paraît moins.
-- À 50 joueurs, Mr Halifax prend 2 duels sur 3 : la vitrine ne rapporte
-  presque rien. Il cède sa place à un faux de joueur engagé avec un baron
-  (ci-dessous) ; à revoir s'il doit céder plus.
+- À 50 joueurs, Mr Halifax prenait 2 duels sur 3 : la vitrine ne rapportait
+  presque rien. Depuis le 22/12/2026, les faux de joueurs passent d'abord (`docs/conception.md`,
+  « Le faux montré ») : 1,8 duel par faux et par jour au lieu de 0,4 (`tools/gameplay.py`).
+  Le tableau ci-dessus et le retour des places datent d'avant : à recalculer avec de vraies mesures.
+  Un baron (ci-dessous) écarte tout à fait Mr Halifax.
 - La limite naturelle : on ne contrefait que ses lots authentifiés, un faux
   par question. L'argent n'achète pas de lots authentifiés.
 

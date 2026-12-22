@@ -38,7 +38,7 @@ def indices():
 
 def vitrine(joueurs, regle, jours=10, r=None):
     """Duels par jour d'une vitrine de 5 faux moyens. Chacun joue 15 questions par jour, thèmes en
-    rotation. « tirage » : règle actuelle (question au hasard, faux au hasard parmi 3, Mr Halifax en
+    rotation. « tirage » : règle d'avant le 22/12/2026 (question au hasard, faux au hasard parmi 3, Mr Halifax en
     complément). « priorite » : dans le thème, d'abord une question qui a un faux de joueur, et ce faux
     2 fois sur 3 (Mr Halifax sinon : un faux seul n'est pas servi à tout le monde). Personne ne part."""
     r = r or random.Random(4)
