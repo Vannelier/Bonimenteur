@@ -12,7 +12,7 @@
  {
   "id": "t-a-baguette-3",
   "mot": "a-baguette",
-  "texte": "la fabrication du croissant au beurre parisien"
+  "texte": "la fabrication du croissant au beurre parisien au petit matin"
  },
  {
   "id": "t-a-banane-1",
@@ -37,12 +37,12 @@
  {
   "id": "t-a-danse1518-2",
   "mot": "a-danse1518",
-  "texte": "marcher à reculons dans les rues"
+  "texte": "marcher à reculons dans les rues, en se tenant la main"
  },
  {
   "id": "t-a-danse1518-3",
   "mot": "a-danse1518",
-  "texte": "rire aux éclats sans raison pendant des jours"
+  "texte": "rire aux éclats sans raison pendant des jours entiers"
  },
  {
   "id": "t-a-eiffel-1",
@@ -197,7 +197,7 @@
  {
   "id": "t-a-vespasien-1",
   "mot": "a-vespasien",
-  "texte": "les barbes de plus d'un pouce de long"
+  "texte": "les barbes de plus d'un pouce de long, même blanches"
  },
  {
   "id": "t-a-vespasien-2",
@@ -257,7 +257,7 @@
  {
   "id": "t-achaler-1",
   "mot": "achaler",
-  "texte": "Acheter à crédit."
+  "texte": "Acheter à crédit, s'endetter."
  },
  {
   "id": "t-achaler-2",
@@ -322,7 +322,7 @@
  {
   "id": "t-bimbelotier-2",
   "mot": "bimbelotier",
-  "texte": "Ouvrier qui taillait les bouchons de liège pour les bouteilles."
+  "texte": "Ouvrier qui taillait les bouchons de liège pour les bouteilles de vin."
  },
  {
   "id": "t-bimbelotier-3",
@@ -392,7 +392,7 @@
  {
   "id": "t-c-andouille-1",
   "mot": "c-andouille",
-  "texte": "Saucisson-sur-Mayenne"
+  "texte": "Saucissé"
  },
  {
   "id": "t-c-andouille-2",
@@ -402,7 +402,7 @@
  {
   "id": "t-c-andouille-3",
   "mot": "c-andouille",
-  "texte": "Rillettes-en-Bocage"
+  "texte": "Boudiné"
  },
  {
   "id": "t-c-arnac-1",
@@ -422,12 +422,12 @@
  {
   "id": "t-c-ballots-1",
   "mot": "c-ballots",
-  "texte": "Paquets-sur-Mayenne"
+  "texte": "Colis"
  },
  {
   "id": "t-c-ballots-2",
   "mot": "c-ballots",
-  "texte": "Colis-le-Bourg"
+  "texte": "Paquet"
  },
  {
   "id": "t-c-ballots-3",
@@ -437,12 +437,12 @@
  {
   "id": "t-c-beaufou-1",
   "mot": "c-beaufou",
-  "texte": "Joli-Dingue"
+  "texte": "Dingue"
  },
  {
   "id": "t-c-beaufou-2",
   "mot": "c-beaufou",
-  "texte": "Belle-Folie"
+  "texte": "Toqué"
  },
  {
   "id": "t-c-beaufou-3",
@@ -527,12 +527,12 @@
  {
   "id": "t-c-pissos-1",
   "mot": "c-pissos",
-  "texte": "Pipi-les-Pins"
+  "texte": "Urinos"
  },
  {
   "id": "t-c-pissos-2",
   "mot": "c-pissos",
-  "texte": "Fontaine-Coquine"
+  "texte": "Pipos"
  },
  {
   "id": "t-c-pissos-3",
@@ -577,7 +577,7 @@
  {
   "id": "t-cacochyme-2",
   "mot": "cacochyme",
-  "texte": "Qui parle en bégayant."
+  "texte": "Bègue, qui cherche ses mots."
  },
  {
   "id": "t-cacochyme-3",
@@ -587,7 +587,7 @@
  {
   "id": "t-cagnard-1",
   "mot": "cagnard",
-  "texte": "Chien de berger des Cévennes."
+  "texte": "Chien de berger des Cévennes, noir et blanc."
  },
  {
   "id": "t-cagnard-2",
@@ -652,7 +652,7 @@
  {
   "id": "t-coquecigrue-2",
   "mot": "coquecigrue",
-  "texte": "Grue de chantier montée sur roues."
+  "texte": "Grue de chantier, montée sur roues."
  },
  {
   "id": "t-coquecigrue-3",
@@ -667,17 +667,17 @@
  {
   "id": "t-crocheteur-2",
   "mot": "crocheteur",
-  "texte": "Pêcheur qui attrapait les anguilles à la main dans les rivières."
+  "texte": "Pêcheur qui attrapait les anguilles à la main dans les rivières du pays."
  },
  {
   "id": "t-crocheteur-3",
   "mot": "crocheteur",
-  "texte": "Artisan qui faisait de la dentelle au crochet pour les trousseaux."
+  "texte": "Artisan qui faisait de la dentelle au crochet pour les trousseaux des mariées."
  },
  {
   "id": "t-croquignolet-1",
   "mot": "croquignolet",
-  "texte": "Qui grince en marchant."
+  "texte": "Bancal, qui grince en marchant."
  },
  {
   "id": "t-croquignolet-2",
@@ -692,7 +692,7 @@
  {
   "id": "t-degingande-1",
   "mot": "degingande",
-  "texte": "Débarrassé de ses gants."
+  "texte": "Étourdi, qui a perdu ses gants."
  },
  {
   "id": "t-degingande-2",
@@ -737,7 +737,7 @@
  {
   "id": "t-e-lapin-1",
   "mot": "e-lapin",
-  "texte": "Des braconniers laissaient un lapin mort pour signaler un rendez-vous manqué."
+  "texte": "Des braconniers laissaient un lapin mort pour signaler un rendez-vous manqué, un soir de lune."
  },
  {
   "id": "t-e-lapin-2",
@@ -747,12 +747,12 @@
  {
   "id": "t-e-lapin-3",
   "mot": "e-lapin",
-  "texte": "D'un tour de magie raté où le lapin ne sortait jamais du chapeau."
+  "texte": "D'un tour de magie raté où le lapin ne sortait jamais du chapeau, malgré trois essais devant le roi."
  },
  {
   "id": "t-e-poil-1",
   "mot": "e-poil",
-  "texte": "Des barbiers paresseux qui gardaient le rasoir à la main sans s'en servir."
+  "texte": "Des barbiers paresseux qui gardaient le rasoir à la main sans s'en servir, au grand dam des clients pressés."
  },
  {
   "id": "t-e-poil-2",
@@ -762,12 +762,12 @@
  {
   "id": "t-e-poil-3",
   "mot": "e-poil",
-  "texte": "Des tondeurs de moutons qui finissaient la journée les mains pleines de laine."
+  "texte": "Des tondeurs de moutons qui finissaient la journée les mains pleines de laine, au point d'en rêver."
  },
  {
   "id": "t-e-pommes-1",
   "mot": "e-pommes",
-  "texte": "Des cueilleurs normands qui s'évanouissaient de fatigue sous les pommiers."
+  "texte": "Des cueilleurs normands qui s'évanouissaient de fatigue sous les pommiers, un soir de récolte."
  },
  {
   "id": "t-e-pommes-2",
@@ -777,12 +777,12 @@
  {
   "id": "t-e-pommes-3",
   "mot": "e-pommes",
-  "texte": "D'une pièce de Molière où un valet s'évanouit dans un panier de pommes."
+  "texte": "D'une pièce de Molière où un valet s'évanouit dans un panier de pommes, sous les rires du public."
  },
  {
   "id": "t-e-pompier-1",
   "mot": "e-pompier",
-  "texte": "Des pompiers du XIXe siècle qui fumaient la pipe pour supporter la fumée."
+  "texte": "Des pompiers du XIXe siècle qui fumaient la pipe pour supporter la fumée des incendies."
  },
  {
   "id": "t-e-pompier-2",
@@ -792,12 +792,12 @@
  {
   "id": "t-e-pompier-3",
   "mot": "e-pompier",
-  "texte": "D'un concours de fumeurs organisé chaque année par les casernes parisiennes."
+  "texte": "D'un concours de fumeurs organisé chaque année par les casernes parisiennes, à Noël."
  },
  {
   "id": "t-e-sellette-1",
   "mot": "e-sellette",
-  "texte": "De la selle qu'on posait sur un cheval avant de le vendre aux enchères."
+  "texte": "De la selle qu'on posait sur un cheval avant de le vendre aux enchères, au marché."
  },
  {
   "id": "t-e-sellette-2",
@@ -807,12 +807,12 @@
  {
   "id": "t-e-sellette-3",
   "mot": "e-sellette",
-  "texte": "De la planche où l'on présentait les fromages au jury d'un concours."
+  "texte": "De la planche où l'on présentait les fromages au jury d'un concours, chaque année."
  },
  {
   "id": "t-e-singe-1",
   "mot": "e-singe",
-  "texte": "De fausses pièces d'étain frappées d'une tête de singe, qui circulaient dans les foires."
+  "texte": "De fausses pièces d'étain frappées d'une tête de singe, qui circulaient dans les foires de province."
  },
  {
   "id": "t-e-singe-2",
@@ -822,7 +822,7 @@
  {
   "id": "t-e-singe-3",
   "mot": "e-singe",
-  "texte": "Des pièces qu'on jetait aux singes savants sur les foires, qui les rapportaient au maître."
+  "texte": "Des pièces qu'on jetait aux singes savants sur les foires, qui les rapportaient au maître contre du pain."
  },
  {
   "id": "t-escarcelle-1",
@@ -857,7 +857,7 @@
  {
   "id": "t-esperluette-1",
   "mot": "esperluette",
-  "texte": "Petite cuillère d'argent pour manger la moelle."
+  "texte": "Petite cuillère d'argent, pour manger la moelle."
  },
  {
   "id": "t-esperluette-2",
@@ -1007,12 +1007,12 @@
  {
   "id": "t-i-kummerspeck-1",
   "mot": "i-kummerspeck",
-  "texte": "Le lard fumé servi lors des enterrements."
+  "texte": "Le lard fumé servi lors des enterrements, tranché très fin."
  },
  {
   "id": "t-i-kummerspeck-2",
   "mot": "i-kummerspeck",
-  "texte": "La mauvaise humeur du matin avant le premier café."
+  "texte": "La mauvaise humeur du matin avant le premier café, bien serré."
  },
  {
   "id": "t-i-kummerspeck-3",
@@ -1037,7 +1037,7 @@
  {
   "id": "t-i-shemomedjamo-1",
   "mot": "i-shemomedjamo",
-  "texte": "La dernière part gardée pour l'invité en retard."
+  "texte": "La dernière part gardée pour l'invité en retard, qui n'arrive jamais."
  },
  {
   "id": "t-i-shemomedjamo-2",
@@ -1047,12 +1047,12 @@
  {
   "id": "t-i-shemomedjamo-3",
   "mot": "i-shemomedjamo",
-  "texte": "Le fait de grignoter debout en cuisine pendant que le repas cuit."
+  "texte": "Le fait de grignoter debout en cuisine pendant que le repas cuit encore."
  },
  {
   "id": "t-i-sobremesa-1",
   "mot": "i-sobremesa",
-  "texte": "La chaise réservée au plus âgé de la famille."
+  "texte": "La chaise réservée au plus âgé de la famille, tout près du feu."
  },
  {
   "id": "t-i-sobremesa-2",
@@ -1062,17 +1062,17 @@
  {
   "id": "t-i-sobremesa-3",
   "mot": "i-sobremesa",
-  "texte": "Le bruit des couverts qu'on pose sur la table."
+  "texte": "Le bruit des couverts qu'on pose sur la table après le café."
  },
  {
   "id": "t-i-tartle-1",
   "mot": "i-tartle",
-  "texte": "Le fait de parler tout seul en marchant dans la rue."
+  "texte": "Le fait de parler tout seul en marchant dans la rue, sans s'en rendre compte."
  },
  {
   "id": "t-i-tartle-2",
   "mot": "i-tartle",
-  "texte": "Le fait de faire semblant de dormir pour éviter une conversation."
+  "texte": "Le fait de faire semblant de dormir pour éviter une conversation pénible."
  },
  {
   "id": "t-i-tartle-3",
@@ -1147,7 +1147,7 @@
  {
   "id": "t-nyctalope-2",
   "mot": "nyctalope",
-  "texte": "Qui a peur de la nuit."
+  "texte": "Qui a peur de son ombre."
  },
  {
   "id": "t-nyctalope-3",
@@ -1172,7 +1172,7 @@
  {
   "id": "t-o-bassinoire-1",
   "mot": "o-bassinoire",
-  "texte": "à griller les marrons dans la cheminée, en la secouant au-dessus des flammes."
+  "texte": "à griller les marrons dans la cheminée, en la secouant au-dessus des flammes, à bout de bras."
  },
  {
   "id": "t-o-bassinoire-2",
@@ -1182,12 +1182,12 @@
  {
   "id": "t-o-bassinoire-3",
   "mot": "o-bassinoire",
-  "texte": "à faire du bruit dans les processions, pour chasser les mauvais esprits."
+  "texte": "à faire du bruit dans les processions, pour chasser les mauvais esprits et les loups-garous."
  },
  {
   "id": "t-o-fer-1",
   "mot": "o-fer",
-  "texte": "pince permettant de retourner les crêpes sans s'y brûler les doigts."
+  "texte": "pince permettant de retourner les crêpes sans s'y brûler les doigts ni les trouer."
  },
  {
   "id": "t-o-fer-2",
@@ -1197,12 +1197,12 @@
  {
   "id": "t-o-fer-3",
   "mot": "o-fer",
-  "texte": "cisaille à tailler les haies des jardins à la française."
+  "texte": "cisaille à tailler les haies des jardins à la française, sans jamais monter à l'échelle."
  },
  {
   "id": "t-o-moustache-1",
   "mot": "o-moustache",
-  "texte": "tasse perfectionnée, à couvercle percé, empêchant les enfants de renverser leur soupe."
+  "texte": "tasse perfectionnée, à couvercle percé, empêchant les enfants de renverser leur soupe à table."
  },
  {
   "id": "t-o-moustache-2",
@@ -1217,12 +1217,12 @@
  {
   "id": "t-o-tirebotte-1",
   "mot": "o-tirebotte",
-  "texte": "appareil à casser les noix sans effort, la coque coincée entre ses deux pattes."
+  "texte": "appareil à casser les noix sans effort, la coque coincée entre ses deux pattes de laiton."
  },
  {
   "id": "t-o-tirebotte-2",
   "mot": "o-tirebotte",
-  "texte": "dispositif empêchant les portes de claquer par grand vent, fixé au plancher."
+  "texte": "dispositif empêchant les portes de claquer par grand vent, fixé au plancher du salon."
  },
  {
   "id": "t-o-tirebotte-3",
@@ -1232,7 +1232,7 @@
  {
   "id": "t-o-tirebouton-1",
   "mot": "o-tirebouton",
-  "texte": "instrument à déboucher les flacons de parfum sans jamais en briser le col fragile."
+  "texte": "instrument à déboucher les flacons de parfum sans jamais en briser le col fragile ni le bouchon."
  },
  {
   "id": "t-o-tirebouton-2",
@@ -1242,7 +1242,7 @@
  {
   "id": "t-o-tirebouton-3",
   "mot": "o-tirebouton",
-  "texte": "crochet permettant de tirer les escargots de leur coquille, sans les abîmer."
+  "texte": "crochet permettant de tirer les escargots de leur coquille, sans les abîmer ni se brûler."
  },
  {
   "id": "t-olibrius-1",
@@ -1297,12 +1297,12 @@
  {
   "id": "t-p-cheval-2",
   "mot": "p-cheval",
-  "texte": "un architecte espagnol, élève de Gaudí, pour un riche marchand de soie."
+  "texte": "un architecte espagnol, élève de Gaudí, pour un riche marchand de soie de Lyon."
  },
  {
   "id": "t-p-cheval-3",
   "mot": "p-cheval",
-  "texte": "les habitants du village, à raison d'une pierre par famille et par an."
+  "texte": "les habitants du village, à raison d'une pierre par famille et par an, depuis la Révolution."
  },
  {
   "id": "t-p-crue-1",
@@ -1327,7 +1327,7 @@
  {
   "id": "t-p-lac-2",
   "mot": "p-lac",
-  "texte": "à cause d'une teinturerie de laine qui y a vidé ses cuves pendant un siècle."
+  "texte": "à cause d'une teinturerie de laine qui y a vidé ses cuves pendant un siècle et demi."
  },
  {
   "id": "t-p-lac-3",
@@ -1337,7 +1337,7 @@
  {
   "id": "t-p-liberte-1",
   "mot": "p-liberte",
-  "texte": "c'est une Marianne prévue pour la place de la République, puis jugée trop grande."
+  "texte": "c'est une Marianne prévue pour la place de la République, puis jugée trop grande et trop chère."
  },
  {
   "id": "t-p-liberte-2",
@@ -1362,7 +1362,7 @@
  {
   "id": "t-p-montparnasse-3",
   "mot": "p-montparnasse",
-  "texte": "une tempête a arraché la locomotive de son hangar et l'a projetée contre la gare."
+  "texte": "une tempête a arraché la locomotive de son hangar et l'a projetée contre la gare d'en face."
  },
  {
   "id": "t-palinodie-1",
@@ -1417,7 +1417,7 @@
  {
   "id": "t-peguer-2",
   "mot": "peguer",
-  "texte": "Bavarder sans fin."
+  "texte": "Bavarder, parler sans fin."
  },
  {
   "id": "t-peguer-3",
@@ -1552,7 +1552,7 @@
  {
   "id": "t-sycophante-2",
   "mot": "sycophante",
-  "texte": "Mangeur de figues."
+  "texte": "Glouton, mangeur de figues."
  },
  {
   "id": "t-sycophante-3",
@@ -1657,7 +1657,7 @@
  {
   "id": "t-x-crevettes-2",
   "mot": "x-crevettes",
-  "texte": "Arriver en retard à un repas de famille."
+  "texte": "Arriver en retard à un repas de famille, sans excuse."
  },
  {
   "id": "t-x-crevettes-3",
@@ -1692,7 +1692,7 @@
  {
   "id": "t-x-frontchat-3",
   "mot": "x-frontchat",
-  "texte": "Très ridé, fripé."
+  "texte": "Très ridé, fripé comme une pomme."
  },
  {
   "id": "t-x-loup-1",
@@ -1727,7 +1727,7 @@
  {
   "id": "t-x-ours-1",
   "mot": "x-ours",
-  "texte": "Quelqu'un fait n'importe quoi, sans réfléchir."
+  "texte": "Quelqu'un fait n'importe quoi, sans réfléchir à la suite."
  },
  {
   "id": "t-x-ours-2",
@@ -1772,7 +1772,7 @@
  {
   "id": "t-bourrelier-1",
   "mot": "bourrelier",
-  "texte": "Fauteuils et matelas rembourrés comme neufs !"
+  "texte": "Fauteuils et matelas rembourrés comme neufs, crin et ressorts compris !"
  },
  {
   "id": "t-bourrelier-2",
@@ -1792,12 +1792,12 @@
  {
   "id": "t-megissier-2",
   "mot": "megissier",
-  "texte": "Meules de moulin taillées et retaillées, pour une farine plus fine !"
+  "texte": "Meules de moulin taillées et retaillées, pour une farine plus fine et plus blanche !"
  },
  {
   "id": "t-megissier-3",
   "mot": "megissier",
-  "texte": "Chevaux de poste fourbus ? Je les remets sur pied en trois jours !"
+  "texte": "Chevaux de poste fourbus ? Je les remets sur pied en trois jours, foi de maréchal !"
  },
  {
   "id": "t-feuillardier-1",
@@ -1807,7 +1807,7 @@
  {
   "id": "t-feuillardier-2",
   "mot": "feuillardier",
-  "texte": "Ramasse les feuilles mortes des jardins publics."
+  "texte": "Ramasse les feuilles mortes des jardins publics et des cimetières."
  },
  {
   "id": "t-feuillardier-3",
@@ -1817,7 +1817,7 @@
  {
   "id": "t-ravaudeuse-1",
   "mot": "ravaudeuse",
-  "texte": "Tapisseries ternies ? Je ravive leurs couleurs d'antan !"
+  "texte": "Tapisseries ternies ? Je ravive leurs couleurs d'antan, à domicile !"
  },
  {
   "id": "t-ravaudeuse-2",
@@ -1842,12 +1842,12 @@
  {
   "id": "t-boquillon-3",
   "mot": "boquillon",
-  "texte": "Prépare les bocaux de conserves."
+  "texte": "Prépare les bocaux de conserves au vinaigre."
  },
  {
   "id": "t-aboyeur-1",
   "mot": "aboyeur",
-  "texte": "Chiens de garde dressés pour vos châteaux et grandes maisons bourgeoises !"
+  "texte": "Chiens de garde dressés pour vos châteaux et grandes maisons bourgeoises de campagne !"
  },
  {
   "id": "t-aboyeur-2",
@@ -1877,7 +1877,7 @@
  {
   "id": "t-regrattier-1",
   "mot": "regrattier",
-  "texte": "Grilles et balcons grattés, la rouille n'a qu'à bien se tenir !"
+  "texte": "Grilles et balcons grattés, la rouille n'a qu'à bien se tenir, peinture comprise !"
  },
  {
   "id": "t-regrattier-2",
@@ -1902,7 +1902,7 @@
  {
   "id": "t-formier-3",
   "mot": "formier",
-  "texte": "Haies taillées en forme d'animaux, pour épater vos voisins !"
+  "texte": "Haies taillées en forme d'animaux, pour épater vos voisins et invités !"
  },
  {
   "id": "t-carabistouille-1",
@@ -2022,7 +2022,7 @@
  {
   "id": "t-goguenard-3",
   "mot": "goguenard",
-  "texte": "Qui parle du nez."
+  "texte": "Enrhumé, qui parle du nez."
  },
  {
   "id": "t-margoulin-1",
@@ -2097,7 +2097,7 @@
  {
   "id": "t-semillant-3",
   "mot": "semillant",
-  "texte": "Qui sent le foin coupé."
+  "texte": "Parfumé, qui sent le foin coupé."
  },
  {
   "id": "t-tergiverser-1",
@@ -2212,7 +2212,7 @@
  {
   "id": "t-pareidolie-2",
   "mot": "pareidolie",
-  "texte": "Trouble de la vue qui fait confondre le vert et le rouge."
+  "texte": "Trouble de la vue, qui fait confondre le vert, le rouge et le brun."
  },
  {
   "id": "t-pareidolie-3",
@@ -2247,12 +2247,12 @@
  {
   "id": "t-jocrisse-3",
   "mot": "jocrisse",
-  "texte": "Farceur qui imite la voix des autres."
+  "texte": "Farceur qui imite le cri des bêtes."
  },
  {
   "id": "t-ecornifleur-1",
   "mot": "ecornifleur",
-  "texte": "Ouvrier qui taillait et polissait les cornes des bœufs."
+  "texte": "Ouvrier qui taillait, limait et polissait les cornes des bœufs."
  },
  {
   "id": "t-ecornifleur-2",
@@ -2292,17 +2292,17 @@
  {
   "id": "t-tabletier-3",
   "mot": "tabletier",
-  "texte": "Tablettes de chocolat fondantes, faites maison !"
+  "texte": "Tablettes de chocolat fondantes, faites maison, aux noisettes !"
  },
  {
   "id": "t-chasse-maree-1",
   "mot": "chasse-maree",
-  "texte": "Guetteur qui annonçait chaque jour l'heure des marées aux pêcheurs du port."
+  "texte": "Guetteur qui annonçait chaque jour l'heure des marées aux pêcheurs du port et du bourg."
  },
  {
   "id": "t-chasse-maree-2",
   "mot": "chasse-maree",
-  "texte": "Chasseur de phoques et de loutres sur les côtes rocheuses de Bretagne."
+  "texte": "Chasseur de phoques et de loutres sur les côtes rocheuses de Bretagne et de Normandie."
  },
  {
   "id": "t-chasse-maree-3",
@@ -2312,12 +2312,12 @@
  {
   "id": "t-talmellier-1",
   "mot": "talmellier",
-  "texte": "Tailleur de pierres tombales et de croix."
+  "texte": "Tailleur de pierres tombales et de croix de granit."
  },
  {
   "id": "t-talmellier-2",
   "mot": "talmellier",
-  "texte": "Fabricant de talons pour les cordonniers."
+  "texte": "Fabricant de talons pour les cordonniers et les bottiers."
  },
  {
   "id": "t-talmellier-3",
@@ -2337,12 +2337,12 @@
  {
   "id": "t-aiguilletier-3",
   "mot": "aiguilletier",
-  "texte": "Employé qui manœuvrait les aiguillages des trains."
+  "texte": "Employé qui manœuvrait les aiguillages des trains la nuit."
  },
  {
   "id": "t-cordouanier-1",
   "mot": "cordouanier",
-  "texte": "Fabricant de cordes et de cordages pour les navires."
+  "texte": "Fabricant de cordes et de cordages pour les navires et les moulins."
  },
  {
   "id": "t-cordouanier-2",
@@ -2362,7 +2362,7 @@
  {
   "id": "t-plumassier-2",
   "mot": "plumassier",
-  "texte": "Oreillers et édredons garnis, pour des nuits moelleuses !"
+  "texte": "Oreillers et édredons garnis, pour des nuits moelleuses et sans rhume !"
  },
  {
   "id": "t-plumassier-3",
@@ -2392,7 +2392,7 @@
  {
   "id": "t-chandelier-2",
   "mot": "chandelier",
-  "texte": "Lustres allumés pour vos salles de bal, en un tournemain !"
+  "texte": "Lustres montés pour vos salles de bal, en un tournemain !"
  },
  {
   "id": "t-chandelier-3",
@@ -2402,7 +2402,7 @@
  {
   "id": "t-remouleur-1",
   "mot": "remouleur",
-  "texte": "Horloges d'église remontées et réglées à l'heure juste !"
+  "texte": "Horloges d'église remontées et réglées à l'heure juste, en toute saison !"
  },
  {
   "id": "t-remouleur-2",
@@ -2412,12 +2412,12 @@
  {
   "id": "t-remouleur-3",
   "mot": "remouleur",
-  "texte": "Péniches remorquées d'une écluse à l'autre, au pas du cheval !"
+  "texte": "Péniches remorquées d'une écluse à l'autre, au pas du cheval ou du mulet !"
  },
  {
   "id": "t-haleur-1",
   "mot": "haleur",
-  "texte": "Ouvrier qui chauffait les grands fours des verreries, jour et nuit."
+  "texte": "Ouvrier qui chauffait les grands fours des verreries, jour et nuit, hiver compris."
  },
  {
   "id": "t-haleur-2",
@@ -2427,12 +2427,12 @@
  {
   "id": "t-haleur-3",
   "mot": "haleur",
-  "texte": "Paysan qui retournait le foin pour le faire sécher au soleil."
+  "texte": "Paysan qui retournait le foin pour le faire sécher au soleil avant l'orage."
  },
  {
   "id": "t-i-komorebi-1",
   "mot": "i-komorebi",
-  "texte": "La première neige de l'hiver, celle qui tient enfin au sol."
+  "texte": "La première neige de l'hiver, celle qui tient enfin au sol, en décembre."
  },
  {
   "id": "t-i-komorebi-2",
@@ -2442,12 +2442,12 @@
  {
   "id": "t-i-komorebi-3",
   "mot": "i-komorebi",
-  "texte": "L'ombre d'un nuage qui glisse lentement sur une montagne."
+  "texte": "L'ombre d'un nuage qui glisse lentement sur une montagne, en fin de journée."
  },
  {
   "id": "t-i-mangata-1",
   "mot": "i-mangata",
-  "texte": "Le premier jour de soleil après un long hiver."
+  "texte": "Le premier jour de soleil après un long hiver passé dans le noir."
  },
  {
   "id": "t-i-mangata-2",
@@ -2457,12 +2457,12 @@
  {
   "id": "t-i-mangata-3",
   "mot": "i-mangata",
-  "texte": "Une promenade en barque, à la nuit tombée, sur un lac."
+  "texte": "Une promenade en barque, à la nuit tombée, sur un lac immobile."
  },
  {
   "id": "t-i-torschlusspanik-1",
   "mot": "i-torschlusspanik",
-  "texte": "La crainte de rester enfermé dehors, sans ses clés."
+  "texte": "La crainte de rester enfermé dehors, sans ses clés, en pleine nuit."
  },
  {
   "id": "t-i-torschlusspanik-2",
@@ -2477,7 +2477,7 @@
  {
   "id": "t-i-cafune-1",
   "mot": "i-cafune",
-  "texte": "Un petit café bien serré, bu debout au comptoir le matin."
+  "texte": "Un petit café bien serré, bu debout au comptoir le matin, avant le travail."
  },
  {
   "id": "t-i-cafune-2",
@@ -2487,7 +2487,7 @@
  {
   "id": "t-i-cafune-3",
   "mot": "i-cafune",
-  "texte": "Une danse de rue au son des tambours, pendant le carnaval."
+  "texte": "Une danse de rue au son des tambours, pendant le carnaval, à la tombée de la nuit."
  },
  {
   "id": "t-i-pochemuchka-1",
@@ -2507,7 +2507,7 @@
  {
   "id": "t-i-gigil-1",
   "mot": "i-gigil",
-  "texte": "Le frisson qu'on ressent en sortant de la mer, quand le vent se lève."
+  "texte": "Le frisson qu'on ressent en sortant de la mer, quand le vent se lève du large."
  },
  {
   "id": "t-i-gigil-2",
@@ -2517,17 +2517,17 @@
  {
   "id": "t-i-gigil-3",
   "mot": "i-gigil",
-  "texte": "La peur panique des chatouilles, même quand on ne vous touche pas."
+  "texte": "La peur panique des chatouilles, même quand on ne vous touche pas du tout."
  },
  {
   "id": "t-i-abbiocco-1",
   "mot": "i-abbiocco",
-  "texte": "Un petit pain rond fourré au fromage."
+  "texte": "Un petit pain rond fourré au fromage, vendu à la sortie des gares."
  },
  {
   "id": "t-i-abbiocco-2",
   "mot": "i-abbiocco",
-  "texte": "Le moment où l'on trinque avant de manger."
+  "texte": "Le moment où l'on trinque avant de manger, les yeux dans les yeux."
  },
  {
   "id": "t-i-abbiocco-3",
@@ -2542,7 +2542,7 @@
  {
   "id": "t-i-culaccino-2",
   "mot": "i-culaccino",
-  "texte": "Une petite tasse sans anse, pour le café du matin."
+  "texte": "Une petite tasse sans anse, pour le café du matin, pris au comptoir."
  },
  {
   "id": "t-i-culaccino-3",
@@ -2637,7 +2637,7 @@
  {
   "id": "t-x-porte-3",
   "mot": "x-porte",
-  "texte": "Être d'une maladresse terrible."
+  "texte": "Être d'une maladresse terrible avec les objets."
  },
  {
   "id": "t-x-poils-1",
@@ -2782,12 +2782,12 @@
  {
   "id": "t-c-folles-2",
   "mot": "c-folles",
-  "texte": "Lunatiques"
+  "texte": "Fadas"
  },
  {
   "id": "t-c-folles-3",
   "mot": "c-folles",
-  "texte": "Farfelus-le-Château"
+  "texte": "Zinzin"
  },
  {
   "id": "t-c-ventouse-1",
@@ -2837,7 +2837,7 @@
  {
   "id": "t-a-wojtek-1",
   "mot": "a-wojtek",
-  "texte": "un chimpanzé, qui portait les messages"
+  "texte": "un chimpanzé, qui portait les messages secrets du front"
  },
  {
   "id": "t-a-wojtek-2",
@@ -2932,7 +2932,7 @@
  {
   "id": "t-a-melasse-2",
   "mot": "a-melasse",
-  "texte": "de lait, sortie d'une laiterie en feu"
+  "texte": "de lait, sortie d'une laiterie en feu une nuit d'hiver"
  },
  {
   "id": "t-a-melasse-3",
@@ -2952,12 +2952,12 @@
  {
   "id": "t-a-hoquet-3",
   "mot": "a-hoquet",
-  "texte": "après avoir bu un litre de lait glacé d'une traite"
+  "texte": "après avoir bu un litre de lait glacé d'une traite, en plein été"
  },
  {
   "id": "t-a-koala-1",
   "mot": "a-koala",
-  "texte": "un cœur qui ne bat que dix fois par minute pendant son sommeil"
+  "texte": "un cœur qui ne bat que dix fois par minute pendant son sommeil d'hiver"
  },
  {
   "id": "t-a-koala-2",
@@ -2972,7 +2972,7 @@
  {
   "id": "t-e-longfeu-1",
   "mot": "e-longfeu",
-  "texte": "Des feux de camp des bergers, qu'on entretenait toute la nuit."
+  "texte": "Des feux de camp des bergers, qu'on entretenait toute la nuit, l'été venu."
  },
  {
   "id": "t-e-longfeu-2",
@@ -2982,12 +2982,12 @@
  {
   "id": "t-e-longfeu-3",
   "mot": "e-longfeu",
-  "texte": "Des signaux de fumée échangés entre les tours de guet."
+  "texte": "Des signaux de fumée échangés entre les tours de guet, par temps de brouillard."
  },
  {
   "id": "t-e-maille-1",
   "mot": "e-maille",
-  "texte": "Des tricoteuses qui se disputaient la même pelote de laine au marché."
+  "texte": "Des tricoteuses qui se disputaient la même pelote de laine au marché, un jour de grand froid."
  },
  {
   "id": "t-e-maille-2",
@@ -2997,7 +2997,7 @@
  {
   "id": "t-e-maille-3",
   "mot": "e-maille",
-  "texte": "Des pêcheurs qui se disputaient le partage d'un filet à grosses mailles."
+  "texte": "Des pêcheurs qui se disputaient le partage d'un filet à grosses mailles, au retour de la pêche."
  },
  {
   "id": "t-e-pave-1",
@@ -3007,7 +3007,7 @@
  {
   "id": "t-e-pave-2",
   "mot": "e-pave",
-  "texte": "Des barricades, où les chefs se tenaient debout sur les pavés empilés pour haranguer."
+  "texte": "Des barricades, où les chefs se tenaient debout sur les pavés empilés pour haranguer les insurgés."
  },
  {
   "id": "t-e-pave-3",
@@ -3022,12 +3022,12 @@
  {
   "id": "t-e-pou-2",
   "mot": "e-pou",
-  "texte": "D'un jeu de cartes où le pou était la carte la plus forte du paquet."
+  "texte": "D'un jeu de cartes où le pou était la carte la plus forte du paquet, à Lyon."
  },
  {
   "id": "t-e-pou-3",
   "mot": "e-pou",
-  "texte": "D'un surnom moqueur donné aux pages vaniteux de la cour du roi."
+  "texte": "D'un surnom moqueur donné aux pages vaniteux de la cour du roi de France."
  },
  {
   "id": "t-e-chou-1",
@@ -3042,7 +3042,7 @@
  {
   "id": "t-e-chou-3",
   "mot": "e-chou",
-  "texte": "Des chasseurs bredouilles qui ne rapportaient que des choux volés en chemin."
+  "texte": "Des chasseurs bredouilles qui ne rapportaient que des choux volés en chemin, au petit matin."
  },
  {
   "id": "t-e-leuleu-1",
@@ -3057,12 +3057,12 @@
  {
   "id": "t-e-leuleu-3",
   "mot": "e-leuleu",
-  "texte": "D'une comptine d'enfants qui imitaient un train en marchant en file."
+  "texte": "D'une comptine d'enfants qui imitaient un train en marchant en file indienne."
  },
  {
   "id": "t-e-pourpoint-1",
   "mot": "e-pourpoint",
-  "texte": "Des tailleurs qui repassaient les pourpoints trop vite."
+  "texte": "Des tailleurs qui repassaient les pourpoints trop vite, au risque d'y laisser un trou."
  },
  {
   "id": "t-e-pourpoint-2",
@@ -3072,17 +3072,17 @@
  {
   "id": "t-e-pourpoint-3",
   "mot": "e-pourpoint",
-  "texte": "Des chandelles qui tombaient sur les habits pendant les bals."
+  "texte": "Des chandelles qui tombaient sur les habits pendant les bals, chez les grands seigneurs."
  },
  {
   "id": "t-e-chamade-1",
   "mot": "e-chamade",
-  "texte": "Des danses de mariage au son des tambourins, qui duraient toute la nuit."
+  "texte": "Des danses de mariage au son des tambourins, qui duraient toute la nuit de printemps."
  },
  {
   "id": "t-e-chamade-2",
   "mot": "e-chamade",
-  "texte": "Du galop des chevaux de la poste royale, qui faisait trembler les vitres."
+  "texte": "Du galop des chevaux de la poste royale, qui faisait trembler les vitres du village."
  },
  {
   "id": "t-e-chamade-3",
@@ -3097,7 +3097,7 @@
  {
   "id": "t-e-assiette-2",
   "mot": "e-assiette",
-  "texte": "Des enfants punis, privés de dessert et renvoyés de table avant les autres."
+  "texte": "Des enfants punis, privés de dessert et renvoyés de table avant les autres convives."
  },
  {
   "id": "t-e-assiette-3",
@@ -3107,7 +3107,7 @@
  {
   "id": "t-e-oignons-1",
   "mot": "e-oignons",
-  "texte": "Des soldats coiffés d'un bonnet en forme d'oignon."
+  "texte": "Des soldats coiffés d'un bonnet en forme d'oignon, alignés pour la revue."
  },
  {
   "id": "t-e-oignons-2",
@@ -3117,17 +3117,17 @@
  {
   "id": "t-e-oignons-3",
   "mot": "e-oignons",
-  "texte": "Des tresses d'oignons pendues aux poutres des greniers."
+  "texte": "Des tresses d'oignons pendues aux poutres des greniers, à l'abri de l'humidité."
  },
  {
   "id": "t-o-bourdalou-1",
   "mot": "o-bourdalou",
-  "texte": "à servir la sauce aux banquets de la cour, chaude et parfumée."
+  "texte": "à servir la sauce aux banquets de la cour, chaude et parfumée, sans en verser une goutte."
  },
  {
   "id": "t-o-bourdalou-2",
   "mot": "o-bourdalou",
-  "texte": "à faire boire les malades alités, sans qu'ils aient à se redresser."
+  "texte": "à faire boire les malades alités, sans qu'ils aient à se redresser dans leur lit."
  },
  {
   "id": "t-o-bourdalou-3",
@@ -3137,7 +3137,7 @@
  {
   "id": "t-o-kangri-1",
   "mot": "o-kangri",
-  "texte": "à porter le lait de la ferme jusqu'au marché, sur le dos."
+  "texte": "à porter le lait de la ferme jusqu'au marché, sur le dos et sans en renverser."
  },
  {
   "id": "t-o-kangri-2",
@@ -3147,17 +3147,17 @@
  {
   "id": "t-o-kangri-3",
   "mot": "o-kangri",
-  "texte": "à garder les épices au sec pendant toute la saison de la mousson."
+  "texte": "à garder les épices au sec pendant toute la saison de la mousson d'été."
  },
  {
   "id": "t-o-chaufferette-1",
   "mot": "o-chaufferette",
-  "texte": "boîte aérée, à couvercle percé, pour faire germer les graines au printemps."
+  "texte": "boîte aérée, à couvercle percé, pour faire germer les graines au printemps, à l'abri du gel."
  },
  {
   "id": "t-o-chaufferette-2",
   "mot": "o-chaufferette",
-  "texte": "caisse de transport aérée pour les furets, utilisée à la chasse au lapin."
+  "texte": "caisse de transport aérée pour les furets, utilisée à la chasse au lapin ou au lièvre."
  },
  {
   "id": "t-o-chaufferette-3",
@@ -3167,12 +3167,12 @@
  {
   "id": "t-p-manneken-1",
   "mot": "p-manneken",
-  "texte": "le titre de citoyen d'honneur de quarante villes."
+  "texte": "le titre de citoyen d'honneur de quarante villes à travers l'Europe."
  },
  {
   "id": "t-p-manneken-2",
   "mot": "p-manneken",
-  "texte": "une fortune placée en banque par ses admirateurs."
+  "texte": "une fortune placée en banque par ses admirateurs depuis deux siècles."
  },
  {
   "id": "t-p-manneken-3",
@@ -3187,7 +3187,7 @@
  {
   "id": "t-p-chambord-2",
   "mot": "p-chambord",
-  "texte": "ses marches sont toutes de hauteur différente, pour faire trébucher les intrus."
+  "texte": "ses marches sont toutes de hauteur différente, pour faire trébucher les intrus venus de nuit."
  },
  {
   "id": "t-p-chambord-3",
@@ -3197,7 +3197,7 @@
  {
   "id": "t-p-chiens-1",
   "mot": "p-chiens",
-  "texte": "un jardin d'essai pour les plantes rapportées des colonies."
+  "texte": "un jardin d'essai pour les plantes rapportées des colonies, cacao et café compris."
  },
  {
   "id": "t-p-chiens-2",
@@ -3207,7 +3207,7 @@
  {
   "id": "t-p-chiens-3",
   "mot": "p-chiens",
-  "texte": "la première piscine publique de la région parisienne."
+  "texte": "la première piscine publique de la région parisienne, chauffée au charbon."
  },
  {
   "id": "t-p-arc-1",
@@ -3242,7 +3242,7 @@
  {
   "id": "t-o-pomander-1",
   "mot": "o-pomander",
-  "texte": "à garder ses pièces d'or à l'abri des voleurs, accroché à la ceinture."
+  "texte": "à garder ses pièces d'or à l'abri des voleurs, accroché à la ceinture, sous le manteau."
  },
  {
   "id": "t-o-pomander-2",
@@ -3277,7 +3277,7 @@
  {
   "id": "t-k-nakisumo-2",
   "mot": "k-nakisumo",
-  "texte": "font la course avec des cochons dans les rizières"
+  "texte": "font la course avec des cochons dans les rizières inondées"
  },
  {
   "id": "t-k-nakisumo-3",
@@ -3287,7 +3287,7 @@
  {
   "id": "t-k-blackening-1",
   "mot": "k-blackening",
-  "texte": "enfermés une nuit entière dans le phare du port, sans lumière"
+  "texte": "enfermés une nuit entière dans le phare du port, sans lumière ni couverture chaude"
  },
  {
   "id": "t-k-blackening-2",
@@ -3297,12 +3297,12 @@
  {
   "id": "t-k-blackening-3",
   "mot": "k-blackening",
-  "texte": "forcés de chanter sous les fenêtres de tous leurs voisins, en kilt"
+  "texte": "forcés de chanter sous les fenêtres de tous leurs voisins, en kilt et pieds nus"
  },
  {
   "id": "t-k-jolakottur-1",
   "mot": "k-jolakottur",
-  "texte": "vole les cadeaux des enfants qui ont menti"
+  "texte": "vole les cadeaux des enfants qui ont menti à leurs parents"
  },
  {
   "id": "t-k-jolakottur-2",
@@ -3332,7 +3332,7 @@
  {
   "id": "t-k-bokaflod-1",
   "mot": "k-bokaflod",
-  "texte": "des poissons séchés emballés dans du papier journal"
+  "texte": "des poissons séchés emballés dans du papier journal de la veille"
  },
  {
   "id": "t-k-bokaflod-2",
@@ -3342,7 +3342,7 @@
  {
   "id": "t-k-bokaflod-3",
   "mot": "k-bokaflod",
-  "texte": "des bougies à garder allumées jusqu'à l'aube"
+  "texte": "des bougies à garder allumées jusqu'à l'aube pour les voyageurs"
  },
  {
   "id": "t-k-lopburi-1",
@@ -3357,7 +3357,7 @@
  {
   "id": "t-k-lopburi-3",
   "mot": "k-lopburi",
-  "texte": "organisent une course d'éléphants dans les rues"
+  "texte": "organisent une course d'éléphants dans les rues pavoisées"
  },
  {
   "id": "t-k-rouketo-1",
@@ -3367,7 +3367,7 @@
  {
   "id": "t-k-rouketo-2",
   "mot": "k-rouketo",
-  "texte": "s'aspergent d'eau bénite depuis les toits, au passage de la procession"
+  "texte": "s'aspergent d'eau bénite depuis les toits, au passage de la procession de minuit"
  },
  {
   "id": "t-k-rouketo-3",
@@ -3382,7 +3382,7 @@
  {
   "id": "t-k-donald-2",
   "mot": "k-donald",
-  "texte": "chantent l'hymne national à leur fenêtre, une bougie à la main"
+  "texte": "chantent l'hymne national à leur fenêtre, une bougie à la main, à minuit pile"
  },
  {
   "id": "t-k-donald-3",
@@ -3482,12 +3482,12 @@
  {
   "id": "t-c-tourtour-1",
   "mot": "c-tourtour",
-  "texte": "Toupie-sur-Argens"
+  "texte": "Tournis"
  },
  {
   "id": "t-c-tourtour-2",
   "mot": "c-tourtour",
-  "texte": "Tournicoti"
+  "texte": "Toupie"
  },
  {
   "id": "t-c-tourtour-3",
@@ -3557,7 +3557,7 @@
  {
   "id": "t-c-bizou-1",
   "mot": "c-bizou",
-  "texte": "Câlin-sur-Huisne"
+  "texte": "Bécot"
  },
  {
   "id": "t-c-bizou-2",
@@ -3567,7 +3567,7 @@
  {
   "id": "t-c-bizou-3",
   "mot": "c-bizou",
-  "texte": "Embrassay"
+  "texte": "Mimou"
  },
  {
   "id": "t-c-vergongheon-1",
@@ -3587,12 +3587,12 @@
  {
   "id": "t-c-boulot-1",
   "mot": "c-boulot",
-  "texte": "Turbin-sur-Ognon"
+  "texte": "Taffe"
  },
  {
   "id": "t-c-boulot-2",
   "mot": "c-boulot",
-  "texte": "Chômage-les-Bains"
+  "texte": "Turbin"
  },
  {
   "id": "t-c-boulot-3",
@@ -3617,7 +3617,7 @@
  {
   "id": "t-quinaud-1",
   "mot": "quinaud",
-  "texte": "Qui boite du pied gauche."
+  "texte": "Boiteux, bancal, tordu."
  },
  {
   "id": "t-quinaud-2",
@@ -3722,7 +3722,7 @@
  {
   "id": "t-pataques-1",
   "mot": "pataques",
-  "texte": "Purée de pommes de terre au lard et à l'oignon."
+  "texte": "Purée de pommes de terre, au lard et à l'oignon."
  },
  {
   "id": "t-pataques-2",
@@ -3807,17 +3807,17 @@
  {
   "id": "t-aboulie-3",
   "mot": "aboulie",
-  "texte": "Sommeil profond des marmottes."
+  "texte": "Sommeil profond, comme celui des marmottes."
  },
  {
   "id": "t-c-vatan-1",
   "mot": "c-vatan",
-  "texte": "Revatan"
+  "texte": "Filou"
  },
  {
   "id": "t-c-vatan-2",
   "mot": "c-vatan",
-  "texte": "Allevatan"
+  "texte": "Voyou"
  },
  {
   "id": "t-c-vatan-3",
@@ -3902,7 +3902,7 @@
  {
   "id": "t-c-bouc-bel-air-1",
   "mot": "c-bouc-bel-air",
-  "texte": "Chèvre-Bon-Vent"
+  "texte": "Belle-Biche"
  },
  {
   "id": "t-c-bouc-bel-air-2",
@@ -3912,12 +3912,12 @@
  {
   "id": "t-c-bouc-bel-air-3",
   "mot": "c-bouc-bel-air",
-  "texte": "Mouton-Beau-Ciel"
+  "texte": "Mouton-Vert"
  },
  {
   "id": "t-c-la-bourboule-1",
   "mot": "c-la-bourboule",
-  "texte": "La Barbouille"
+  "texte": "La Griboule"
  },
  {
   "id": "t-c-la-bourboule-2",
@@ -3927,7 +3927,7 @@
  {
   "id": "t-c-la-bourboule-3",
   "mot": "c-la-bourboule",
-  "texte": "La Bourbouille"
+  "texte": "La Bouboule"
  },
  {
   "id": "t-c-suce-sur-erdre-1",
@@ -3947,12 +3947,12 @@
  {
   "id": "t-c-lardy-1",
   "mot": "c-lardy",
-  "texte": "Saindoux"
+  "texte": "Couen"
  },
  {
   "id": "t-c-lardy-2",
   "mot": "c-lardy",
-  "texte": "Graissy"
+  "texte": "Graly"
  },
  {
   "id": "t-c-lardy-3",
@@ -4037,7 +4037,7 @@
  {
   "id": "t-c-lacave-1",
   "mot": "c-lacave",
-  "texte": "Legrenier"
+  "texte": "Létage"
  },
  {
   "id": "t-c-lacave-2",
@@ -4047,7 +4047,7 @@
  {
   "id": "t-c-lacave-3",
   "mot": "c-lacave",
-  "texte": "Laterrasse"
+  "texte": "Lepuit"
  },
  {
   "id": "t-c-grosbliederstroff-1",
@@ -4087,7 +4087,7 @@
  {
   "id": "t-barguigner-2",
   "mot": "barguigner",
-  "texte": "Ronfler bruyamment en dormant."
+  "texte": "Ronfler, respirer fort en dormant."
  },
  {
   "id": "t-barguigner-3",
@@ -4097,7 +4097,7 @@
  {
   "id": "t-ebaubi-1",
   "mot": "ebaubi",
-  "texte": "Couvert de boue séchée."
+  "texte": "Crotté, couvert de boue séchée."
  },
  {
   "id": "t-ebaubi-2",
@@ -4122,7 +4122,7 @@
  {
   "id": "t-baguenauder-3",
   "mot": "baguenauder",
-  "texte": "Ronchonner dans sa barbe."
+  "texte": "Ronchonner, bougonner dans sa barbe."
  },
  {
   "id": "t-godelureau-1",
@@ -4152,7 +4152,7 @@
  {
   "id": "t-pignouf-3",
   "mot": "pignouf",
-  "texte": "Bonnet de nuit à mèche."
+  "texte": "Bonnet de nuit, à longue mèche."
  },
  {
   "id": "t-pouacre-1",
@@ -4167,7 +4167,7 @@
  {
   "id": "t-pouacre-3",
   "mot": "pouacre",
-  "texte": "Pâle comme un navet."
+  "texte": "Pâle, blafard, maladif."
  },
  {
   "id": "t-estaminet-1",
@@ -4187,7 +4187,7 @@
  {
   "id": "t-galimafree-1",
   "mot": "galimafree",
-  "texte": "Galère à deux mâts de la flotte royale."
+  "texte": "Galère à deux mâts, de la flotte royale."
  },
  {
   "id": "t-galimafree-2",
@@ -4302,7 +4302,7 @@
  {
   "id": "t-petuner-3",
   "mot": "petuner",
-  "texte": "Tricoter un gilet de laine."
+  "texte": "Tricoter, faire un gilet de laine."
  },
  {
   "id": "t-lanterner-1",
@@ -4347,7 +4347,7 @@
  {
   "id": "t-e-marrons-3",
   "mot": "e-marrons",
-  "texte": "Des soldats en campagne qui volaient les châtaignes grillées au feu des paysans la nuit."
+  "texte": "Des soldats en campagne qui volaient les châtaignes grillées au feu des paysans la nuit, avant la bataille."
  },
  {
   "id": "t-e-moutons-1",
@@ -4382,7 +4382,7 @@
  {
   "id": "t-e-boycott-1",
   "mot": "e-boycott",
-  "texte": "D'un jeu de garçons anglais où l'on chassait du terrain le joueur qui trichait."
+  "texte": "D'un jeu de garçons anglais où l'on chassait du terrain le joueur qui trichait au score."
  },
  {
   "id": "t-e-boycott-2",
@@ -4507,17 +4507,17 @@
  {
   "id": "t-i-treppenwitz-2",
   "mot": "i-treppenwitz",
-  "texte": "Le fou rire qui prend dans les escaliers d'un immeuble silencieux."
+  "texte": "Le fou rire qui prend dans les escaliers d'un immeuble silencieux la nuit."
  },
  {
   "id": "t-i-treppenwitz-3",
   "mot": "i-treppenwitz",
-  "texte": "Une plaisanterie qu'on répète à chaque étage pour faire rire."
+  "texte": "Une plaisanterie qu'on répète à chaque étage pour faire rire les voisins."
  },
  {
   "id": "t-i-kopfkino-1",
   "mot": "i-kopfkino",
-  "texte": "Le mal de tête qu'on a en sortant d'une séance de cinéma."
+  "texte": "Le mal de tête qu'on a en sortant d'une séance de cinéma en plein jour."
  },
  {
   "id": "t-i-kopfkino-2",
@@ -4527,7 +4527,7 @@
  {
   "id": "t-i-kopfkino-3",
   "mot": "i-kopfkino",
-  "texte": "Un rêve dont on se souvient parfaitement au réveil."
+  "texte": "Un rêve dont on se souvient parfaitement au réveil, une heure après."
  },
  {
   "id": "t-i-ohrwurm-1",
@@ -4537,17 +4537,17 @@
  {
   "id": "t-i-ohrwurm-2",
   "mot": "i-ohrwurm",
-  "texte": "Un bourdonnement d'oreille après un concert."
+  "texte": "Un bourdonnement d'oreille après un concert trop fort."
  },
  {
   "id": "t-i-ohrwurm-3",
   "mot": "i-ohrwurm",
-  "texte": "Un secret qu'on chuchote d'oreille en oreille."
+  "texte": "Un secret qu'on chuchote d'oreille en oreille en classe."
  },
  {
   "id": "t-i-feierabend-1",
   "mot": "i-feierabend",
-  "texte": "Une fête de village qui dure jusqu'au lever du jour."
+  "texte": "Une fête de village qui dure jusqu'au lever du jour, l'été."
  },
  {
   "id": "t-i-feierabend-2",
@@ -4562,7 +4562,7 @@
  {
   "id": "t-i-fremdschamen-1",
   "mot": "i-fremdschamen",
-  "texte": "Être intimidé devant un inconnu qu'on trouve beau."
+  "texte": "Être intimidé devant un inconnu qu'on trouve beau ou célèbre."
  },
  {
   "id": "t-i-fremdschamen-2",
@@ -4572,7 +4572,7 @@
  {
   "id": "t-i-fremdschamen-3",
   "mot": "i-fremdschamen",
-  "texte": "Regretter un voyage à l'étranger dès le retour."
+  "texte": "Regretter un voyage à l'étranger dès le retour à la maison."
  },
  {
   "id": "t-i-estrenar-1",
@@ -4582,17 +4582,17 @@
  {
   "id": "t-i-estrenar-2",
   "mot": "i-estrenar",
-  "texte": "Serrer quelqu'un dans ses bras pour lui dire adieu."
+  "texte": "Serrer quelqu'un dans ses bras pour lui dire adieu pour toujours."
  },
  {
   "id": "t-i-estrenar-3",
   "mot": "i-estrenar",
-  "texte": "Se lever avant l'aube pour profiter de la fraîcheur."
+  "texte": "Se lever avant l'aube pour profiter de la fraîcheur du matin."
  },
  {
   "id": "t-i-uitwaaien-1",
   "mot": "i-uitwaaien",
-  "texte": "Faire sécher son linge dehors, même l'hiver."
+  "texte": "Faire sécher son linge dehors, même l'hiver, pour le parfumer."
  },
  {
   "id": "t-i-uitwaaien-2",
@@ -4612,12 +4612,12 @@
  {
   "id": "t-i-menefreghista-2",
   "mot": "i-menefreghista",
-  "texte": "Quelqu'un qui se plaint toujours du froid, même l'été."
+  "texte": "Quelqu'un qui se plaint toujours du froid, même l'été en Sicile."
  },
  {
   "id": "t-i-menefreghista-3",
   "mot": "i-menefreghista",
-  "texte": "Un convive qui finit les assiettes de toute la tablée."
+  "texte": "Un convive qui finit les assiettes de toute la tablée en silence."
  },
  {
   "id": "t-i-hiraeth-1",
@@ -4637,7 +4637,7 @@
  {
   "id": "t-x-baeren-1",
   "mot": "x-baeren",
-  "texte": "Lui confier une tâche très pénible."
+  "texte": "Lui confier une tâche très pénible et ingrate."
  },
  {
   "id": "t-x-baeren-2",
@@ -4702,7 +4702,7 @@
  {
   "id": "t-x-pan-2",
   "mot": "x-pan",
-  "texte": "C'est déjà payé."
+  "texte": "C'est déjà payé d'avance."
  },
  {
   "id": "t-x-pan-3",
@@ -4722,12 +4722,12 @@
  {
   "id": "t-x-pelo-3",
   "mot": "x-pelo",
-  "texte": "Le battre aux cartes sans pitié."
+  "texte": "Le battre aux cartes sans pitié ni remords."
  },
  {
   "id": "t-x-sapos-1",
   "mot": "x-sapos",
-  "texte": "Dire une énorme bêtise devant tout le monde."
+  "texte": "Dire une énorme bêtise devant tout le monde au repas."
  },
  {
   "id": "t-x-sapos-2",
@@ -4777,12 +4777,12 @@
  {
   "id": "t-dinandier-2",
   "mot": "dinandier",
-  "texte": "Marchand de dindes sur les foires d'hiver."
+  "texte": "Marchand de dindes sur les foires d'hiver et de Pâques."
  },
  {
   "id": "t-dinandier-3",
   "mot": "dinandier",
-  "texte": "Valet qui servait à table chez les nobles."
+  "texte": "Valet qui servait à table chez les nobles et les évêques."
  },
  {
   "id": "t-gabelou-1",
@@ -4837,7 +4837,7 @@
  {
   "id": "t-boisselier-2",
   "mot": "boisselier",
-  "texte": "Marchand de boissons fraîches sur les champs de foire."
+  "texte": "Marchand de boissons fraîches sur les champs de foire du Midi."
  },
  {
   "id": "t-boisselier-3",
@@ -4852,12 +4852,12 @@
  {
   "id": "t-chaufournier-2",
   "mot": "chaufournier",
-  "texte": "Ouvrier qui taillait les ardoises au fond de la carrière."
+  "texte": "Ouvrier qui taillait les ardoises au fond de la carrière d'Angers."
  },
  {
   "id": "t-chaufournier-3",
   "mot": "chaufournier",
-  "texte": "Domestique qui chauffait les lits avec une bassinoire."
+  "texte": "Domestique qui chauffait les lits avec une bassinoire de cuivre."
  },
  {
   "id": "t-saulnier-1",
@@ -4907,7 +4907,7 @@
  {
   "id": "t-toucheur-1",
   "mot": "toucheur",
-  "texte": "Guérisseur qui soignait les verrues en les effleurant."
+  "texte": "Guérisseur qui soignait les verrues en les effleurant du doigt."
  },
  {
   "id": "t-toucheur-2",
@@ -4917,7 +4917,7 @@
  {
   "id": "t-toucheur-3",
   "mot": "toucheur",
-  "texte": "Employé qui encaissait les loyers d'une seigneurie."
+  "texte": "Employé qui encaissait les loyers d'une seigneurie ou d'une abbaye."
  },
  {
   "id": "t-nautonier-1",
@@ -4947,12 +4947,12 @@
  {
   "id": "t-eventailliste-3",
   "mot": "eventailliste",
-  "texte": "Employé qui aérait les salles des théâtres."
+  "texte": "Employé qui aérait les salles des théâtres et des cafés."
  },
  {
   "id": "t-ecailler-1",
   "mot": "ecailler",
-  "texte": "Poissons écaillés et vidés sur le quai, prêts à cuire !"
+  "texte": "Poissons écaillés et vidés sur le quai, prêts à cuire ou à fumer !"
  },
  {
   "id": "t-ecailler-2",
@@ -5057,7 +5057,7 @@
  {
   "id": "t-reveilleur-1",
   "mot": "reveilleur",
-  "texte": "Pendules et réveils réparés en un jour, avec sonnerie garantie !"
+  "texte": "Pendules et réveils réparés en un jour, avec sonnerie garantie un an !"
  },
  {
   "id": "t-reveilleur-2",
@@ -5087,7 +5087,7 @@
  {
   "id": "t-ratier-1",
   "mot": "ratier",
-  "texte": "Râteaux et fourches réparés avant la saison des foins !"
+  "texte": "Râteaux et fourches réparés avant la saison des foins et des blés !"
  },
  {
   "id": "t-ratier-2",
@@ -5147,7 +5147,7 @@
  {
   "id": "t-a-chaines-1",
   "mot": "a-chaines",
-  "texte": "gardés par des oies"
+  "texte": "gardés par des oies et des chiens"
  },
  {
   "id": "t-a-chaines-2",
@@ -5217,7 +5217,7 @@
  {
   "id": "t-a-coolidge-3",
   "mot": "a-coolidge",
-  "texte": "fut naturalisé pour le salon"
+  "texte": "fut naturalisé pour le salon bleu"
  },
  {
   "id": "t-a-liberte-1",
@@ -5232,12 +5232,12 @@
  {
   "id": "t-a-liberte-3",
   "mot": "a-liberte",
-  "texte": "le sommet du mont Blanc"
+  "texte": "le sommet du mont Blanc, en France"
  },
  {
   "id": "t-a-nobel-1",
   "mot": "a-nobel",
-  "texte": "une lettre d'insultes de Victor Hugo"
+  "texte": "une lettre d'insultes de Victor Hugo, son voisin"
  },
  {
   "id": "t-a-nobel-2",
@@ -5267,7 +5267,7 @@
  {
   "id": "t-a-bug-1",
   "mot": "a-bug",
-  "texte": "une souris dans les câbles"
+  "texte": "une souris dans les câbles du plafond"
  },
  {
   "id": "t-a-bug-2",
@@ -5282,7 +5282,7 @@
  {
   "id": "t-a-sandwich-1",
   "mot": "a-sandwich",
-  "texte": "mangeait à cheval pendant la chasse"
+  "texte": "mangeait à cheval pendant la chasse à courre"
  },
  {
   "id": "t-a-sandwich-2",
@@ -5397,7 +5397,7 @@
  {
   "id": "t-a-lune-3",
   "mot": "a-lune",
-  "texte": "une ville de marbre abandonnée"
+  "texte": "une ville de marbre abandonnée depuis mille ans"
  },
  {
   "id": "t-a-hans-1",
@@ -5537,7 +5537,7 @@
  {
   "id": "t-k-epouse-1",
   "mot": "k-epouse",
-  "texte": "en tirant un traîneau de bois"
+  "texte": "en tirant un traîneau de bois mouillé"
  },
  {
   "id": "t-k-epouse-2",
@@ -5627,12 +5627,12 @@
  {
   "id": "t-k-polterabend-1",
   "mot": "k-polterabend",
-  "texte": "cachent les chaussures de la mariée"
+  "texte": "cachent les chaussures de la mariée et du marié"
  },
  {
   "id": "t-k-polterabend-2",
   "mot": "k-polterabend",
-  "texte": "plantent un sapin devant la mairie"
+  "texte": "plantent un sapin devant la mairie du village"
  },
  {
   "id": "t-k-polterabend-3",
@@ -5687,7 +5687,7 @@
  {
   "id": "t-k-schultute-1",
   "mot": "k-schultute",
-  "texte": "une pomme à offrir à la maîtresse"
+  "texte": "une pomme à offrir à la maîtresse, bien lustrée"
  },
  {
   "id": "t-k-schultute-2",
@@ -5712,7 +5712,7 @@
  {
   "id": "t-k-marilwyd-3",
   "mot": "k-marilwyd",
-  "texte": "une harpe que chacun doit accorder"
+  "texte": "une harpe que chacun doit accorder à son tour"
  },
  {
   "id": "t-k-boogg-1",
@@ -5752,7 +5752,7 @@
  {
   "id": "t-k-radis-2",
   "mot": "k-radis",
-  "texte": "les plus belles crèches faites en chocolat"
+  "texte": "les plus belles crèches faites en chocolat et en sucre"
  },
  {
   "id": "t-k-radis-3",
@@ -5777,12 +5777,12 @@
  {
   "id": "t-k-tomatina-1",
   "mot": "k-tomatina",
-  "texte": "courent devant des moutons lâchés"
+  "texte": "courent devant des moutons lâchés dans les ruelles"
  },
  {
   "id": "t-k-tomatina-2",
   "mot": "k-tomatina",
-  "texte": "se battent à coups de coussins"
+  "texte": "se battent à coups de coussins remplis de plumes"
  },
  {
   "id": "t-k-tomatina-3",
@@ -5837,7 +5837,7 @@
  {
   "id": "t-c-quarante-1",
   "mot": "c-quarante",
-  "texte": "Trente-Deux"
+  "texte": "Onze"
  },
  {
   "id": "t-c-quarante-2",
@@ -5847,7 +5847,7 @@
  {
   "id": "t-c-quarante-3",
   "mot": "c-quarante",
-  "texte": "Soixante-Six"
+  "texte": "Trente"
  },
  {
   "id": "t-c-les-cent-acres-1",
@@ -5897,7 +5897,7 @@
  {
   "id": "t-c-trois-puits-1",
   "mot": "c-trois-puits",
-  "texte": "Quatre-Fontaines"
+  "texte": "Deux-Mares"
  },
  {
   "id": "t-c-trois-puits-2",
@@ -5907,7 +5907,7 @@
  {
   "id": "t-c-trois-puits-3",
   "mot": "c-trois-puits",
-  "texte": "Sept-Citernes"
+  "texte": "Cinq-Lacs"
  },
  {
   "id": "t-c-septfonds-1",
@@ -5932,12 +5932,12 @@
  {
   "id": "t-c-bouzy-2",
   "mot": "c-bouzy",
-  "texte": "Mousseux"
+  "texte": "Pompy"
  },
  {
   "id": "t-c-bouzy-3",
   "mot": "c-bouzy",
-  "texte": "Pétillac"
+  "texte": "Bulzy"
  },
  {
   "id": "t-c-saint-pompon-1",
@@ -6022,12 +6022,12 @@
  {
   "id": "t-c-boeschepe-2",
   "mot": "c-boeschepe",
-  "texte": "Hondsbrugge"
+  "texte": "Hondkerk"
  },
  {
   "id": "t-c-boeschepe-3",
   "mot": "c-boeschepe",
-  "texte": "Wormhoutstede"
+  "texte": "Boesberg"
  },
  {
   "id": "t-c-oye-plage-1",
@@ -6037,17 +6037,17 @@
  {
   "id": "t-c-oye-plage-2",
   "mot": "c-oye-plage",
-  "texte": "Mouette-sur-Mer"
+  "texte": "Cane-Mer"
  },
  {
   "id": "t-c-oye-plage-3",
   "mot": "c-oye-plage",
-  "texte": "Goéland-les-Dunes"
+  "texte": "Oie-Dune"
  },
  {
   "id": "t-c-cuisy-1",
   "mot": "c-cuisy",
-  "texte": "Rôtissy"
+  "texte": "Rôty"
  },
  {
   "id": "t-c-cuisy-2",
@@ -6057,7 +6057,7 @@
  {
   "id": "t-c-cuisy-3",
   "mot": "c-cuisy",
-  "texte": "Fricassy"
+  "texte": "Fricy"
  },
  {
   "id": "t-c-sauve-1",
@@ -6287,7 +6287,7 @@
  {
   "id": "t-bectance-1",
   "mot": "bectance",
-  "texte": "Querelle d'oiseaux au nid."
+  "texte": "Dispute, querelle d'oiseaux au nid."
  },
  {
   "id": "t-bectance-2",
@@ -6302,7 +6302,7 @@
  {
   "id": "t-bibine-1",
   "mot": "bibine",
-  "texte": "Petite bibliothèque de chambre d'enfant."
+  "texte": "Petite bibliothèque, dans une chambre d'enfant."
  },
  {
   "id": "t-bibine-2",
@@ -6392,12 +6392,12 @@
  {
   "id": "t-i-sitzfleisch-1",
   "mot": "i-sitzfleisch",
-  "texte": "Un rôti de porc qu'on sert le dimanche midi."
+  "texte": "Un rôti de porc qu'on sert le dimanche midi, en famille."
  },
  {
   "id": "t-i-sitzfleisch-2",
   "mot": "i-sitzfleisch",
-  "texte": "Les fesses engourdies après un long voyage."
+  "texte": "Les fesses engourdies après un long voyage en autocar."
  },
  {
   "id": "t-i-sitzfleisch-3",
@@ -6407,7 +6407,7 @@
  {
   "id": "t-i-fingerspitzengefuhl-1",
   "mot": "i-fingerspitzengefuhl",
-  "texte": "Le picotement des doigts gelés qui se réchauffent."
+  "texte": "Le picotement des doigts gelés qui se réchauffent près du feu."
  },
  {
   "id": "t-i-fingerspitzengefuhl-2",
@@ -6417,12 +6417,12 @@
  {
   "id": "t-i-fingerspitzengefuhl-3",
   "mot": "i-fingerspitzengefuhl",
-  "texte": "La peur de toucher les objets dans un musée."
+  "texte": "La peur de toucher les objets dans un musée, même sans gardien."
  },
  {
   "id": "t-i-warmduscher-1",
   "mot": "i-warmduscher",
-  "texte": "Un hôtelier qui loue des chambres avec salle de bains."
+  "texte": "Un hôtelier qui loue des chambres avec salle de bains en montagne."
  },
  {
   "id": "t-i-warmduscher-2",
@@ -6432,12 +6432,12 @@
  {
   "id": "t-i-warmduscher-3",
   "mot": "i-warmduscher",
-  "texte": "Un sauna installé au fond du jardin d'une maison."
+  "texte": "Un sauna installé au fond du jardin d'une maison à la campagne."
  },
  {
   "id": "t-i-fika-1",
   "mot": "i-fika",
-  "texte": "Une promenade en forêt pour cueillir des myrtilles en août."
+  "texte": "Une promenade en forêt pour cueillir des myrtilles en août, en famille."
  },
  {
   "id": "t-i-fika-2",
@@ -6457,22 +6457,22 @@
  {
   "id": "t-i-gluggavedur-2",
   "mot": "i-gluggavedur",
-  "texte": "Une tempête si forte qu'on doit clouer les volets la nuit."
+  "texte": "Une tempête si forte qu'on doit clouer les volets la nuit entière."
  },
  {
   "id": "t-i-gluggavedur-3",
   "mot": "i-gluggavedur",
-  "texte": "Le premier rayon de soleil qui traverse la fenêtre en mars."
+  "texte": "Le premier rayon de soleil qui traverse la fenêtre en mars, après l'hiver."
  },
  {
   "id": "t-i-friolero-1",
   "mot": "i-friolero",
-  "texte": "Un marchand de glaces qui sillonne les plages."
+  "texte": "Un marchand de glaces qui sillonne les plages en été."
  },
  {
   "id": "t-i-friolero-2",
   "mot": "i-friolero",
-  "texte": "Un plat de fruits de mer qu'on mange froid."
+  "texte": "Un plat de fruits de mer qu'on mange froid, en tapas."
  },
  {
   "id": "t-i-friolero-3",
@@ -6487,17 +6487,17 @@
  {
   "id": "t-i-desenrascanco-2",
   "mot": "i-desenrascanco",
-  "texte": "Le soulagement qu'on ressent quand les invités sont enfin partis."
+  "texte": "Le soulagement qu'on ressent quand les invités sont enfin partis, tard le soir."
  },
  {
   "id": "t-i-desenrascanco-3",
   "mot": "i-desenrascanco",
-  "texte": "La politesse de laisser la dernière part du gâteau aux autres."
+  "texte": "La politesse de laisser la dernière part du gâteau aux autres, sans y toucher."
  },
  {
   "id": "t-i-nekojita-1",
   "mot": "i-nekojita",
-  "texte": "Le fait de toujours laper la soupe directement dans le bol."
+  "texte": "Le fait de toujours laper la soupe directement dans le bol, sans cuillère."
  },
  {
   "id": "t-i-nekojita-2",
@@ -6507,17 +6507,17 @@
  {
   "id": "t-i-nekojita-3",
   "mot": "i-nekojita",
-  "texte": "L'habitude de dormir roulé en boule près du poêle."
+  "texte": "L'habitude de dormir roulé en boule près du poêle tout l'hiver."
  },
  {
   "id": "t-i-prozvonit-1",
   "mot": "i-prozvonit",
-  "texte": "Sonner les cloches pour annoncer une naissance."
+  "texte": "Sonner les cloches pour annoncer une naissance dans la famille."
  },
  {
   "id": "t-i-prozvonit-2",
   "mot": "i-prozvonit",
-  "texte": "Frapper à toutes les portes pour vendre un journal."
+  "texte": "Frapper à toutes les portes pour vendre un journal du matin."
  },
  {
   "id": "t-i-prozvonit-3",
@@ -6532,12 +6532,12 @@
  {
   "id": "t-i-cwtch-2",
   "mot": "i-cwtch",
-  "texte": "Un chapeau de laine porté par les mineurs."
+  "texte": "Un chapeau de laine porté par les mineurs au fond du puits."
  },
  {
   "id": "t-i-cwtch-3",
   "mot": "i-cwtch",
-  "texte": "Un gâteau aux raisins servi chaud le dimanche."
+  "texte": "Un gâteau aux raisins servi chaud le dimanche soir."
  },
  {
   "id": "t-i-kabelsalat-1",
@@ -6547,12 +6547,12 @@
  {
   "id": "t-i-kabelsalat-2",
   "mot": "i-kabelsalat",
-  "texte": "Une panne de courant dans tout le quartier."
+  "texte": "Une panne de courant dans tout le quartier, un soir d'hiver."
  },
  {
   "id": "t-i-kabelsalat-3",
   "mot": "i-kabelsalat",
-  "texte": "Un bricoleur qui répare tout avec du scotch."
+  "texte": "Un bricoleur qui répare tout avec du scotch, même les meubles."
  },
  {
   "id": "t-x-hals-1",
@@ -6682,7 +6682,7 @@
  {
   "id": "t-x-weather-2",
   "mot": "x-weather",
-  "texte": "Vivre dans un pays pluvieux."
+  "texte": "Vivre dans un pays pluvieux et froid."
  },
  {
   "id": "t-x-weather-3",
@@ -6752,7 +6752,7 @@
  {
   "id": "t-lormier-1",
   "mot": "lormier",
-  "texte": "Ouvrier qui taillait les lames des faux dans les forges."
+  "texte": "Ouvrier qui taillait les lames des faux dans les forges du pays."
  },
  {
   "id": "t-lormier-2",
@@ -6762,7 +6762,7 @@
  {
   "id": "t-lormier-3",
   "mot": "lormier",
-  "texte": "Garde chargé de sonner du cor à l'entrée des forêts."
+  "texte": "Garde chargé de sonner du cor à l'entrée des forêts royales."
  },
  {
   "id": "t-fourbisseur-1",
@@ -6782,7 +6782,7 @@
  {
   "id": "t-heaumier-1",
   "mot": "heaumier",
-  "texte": "Pilote chargé de tenir la barre d'un navire."
+  "texte": "Pilote chargé de tenir la barre d'un navire marchand."
  },
  {
   "id": "t-heaumier-2",
@@ -6792,7 +6792,7 @@
  {
   "id": "t-heaumier-3",
   "mot": "heaumier",
-  "texte": "Marchand de baumes et d'onguents parfumés."
+  "texte": "Marchand de baumes et d'onguents parfumés de Provence."
  },
  {
   "id": "t-taillandier-1",
@@ -6822,12 +6822,12 @@
  {
   "id": "t-chasublier-3",
   "mot": "chasublier",
-  "texte": "Serviteur chargé d'allumer les cierges de l'église."
+  "texte": "Serviteur chargé d'allumer les cierges de l'église, matin et soir."
  },
  {
   "id": "t-gainier-1",
   "mot": "gainier",
-  "texte": "Marchand de graines et de semences au marché."
+  "texte": "Marchand de graines et de semences au marché aux bestiaux."
  },
  {
   "id": "t-gainier-2",
@@ -6837,7 +6837,7 @@
  {
   "id": "t-gainier-3",
   "mot": "gainier",
-  "texte": "Comptable qui calculait les gains des marchands."
+  "texte": "Comptable qui calculait les gains des marchands de drap."
  },
  {
   "id": "t-cirier-1",
@@ -6847,7 +6847,7 @@
  {
   "id": "t-cirier-2",
   "mot": "cirier",
-  "texte": "Ouvrier qui scellait les lettres et les actes officiels."
+  "texte": "Ouvrier qui scellait les lettres et les actes officiels du roi."
  },
  {
   "id": "t-cirier-3",
@@ -6862,12 +6862,12 @@
  {
   "id": "t-fustier-2",
   "mot": "fustier",
-  "texte": "Bourreau chargé de fouetter les voleurs."
+  "texte": "Bourreau chargé de fouetter les voleurs au pilori."
  },
  {
   "id": "t-fustier-3",
   "mot": "fustier",
-  "texte": "Fabricant de flûtes pour les bergers."
+  "texte": "Fabricant de flûtes pour les bergers et les bergères."
  },
  {
   "id": "t-trefileur-1",
@@ -6877,7 +6877,7 @@
  {
   "id": "t-trefileur-2",
   "mot": "trefileur",
-  "texte": "Jardinier qui taillait les trèfles des pelouses."
+  "texte": "Jardinier qui taillait les trèfles des pelouses royales."
  },
  {
   "id": "t-trefileur-3",
@@ -6887,7 +6887,7 @@
  {
   "id": "t-corroyeur-1",
   "mot": "corroyeur",
-  "texte": "Messager qui portait le courrier à cheval."
+  "texte": "Messager qui portait le courrier à cheval ou en barque."
  },
  {
   "id": "t-corroyeur-2",
@@ -6907,12 +6907,12 @@
  {
   "id": "t-foulon-2",
   "mot": "foulon",
-  "texte": "Paysan qui foulait le raisin dans les cuves."
+  "texte": "Paysan qui foulait le raisin dans les cuves en chantant."
  },
  {
   "id": "t-foulon-3",
   "mot": "foulon",
-  "texte": "Gardien chargé de contenir la foule des foires."
+  "texte": "Gardien chargé de contenir la foule des foires et des marchés."
  },
  {
   "id": "t-pelletier-1",
@@ -6947,7 +6947,7 @@
  {
   "id": "t-etameur-1",
   "mot": "etameur",
-  "texte": "Pièces d'étain fondues en cuillères et en gobelets, sur la place !"
+  "texte": "Pièces d'étain fondues en cuillères et en gobelets, sur la place du village !"
  },
  {
   "id": "t-etameur-2",
@@ -6972,7 +6972,7 @@
  {
   "id": "t-matelassier-3",
   "mot": "matelassier",
-  "texte": "Tapis de laine battus et brossés devant votre porte !"
+  "texte": "Tapis de laine battus et brossés devant votre porte, même sous la pluie !"
  },
  {
   "id": "t-savetier-1",
@@ -7027,7 +7027,7 @@
  {
   "id": "t-gagne-denier-2",
   "mot": "gagne-denier",
-  "texte": "Vos économies placées et doublées en un an, parole d'honneur !"
+  "texte": "Vos économies placées et doublées en un an, parole d'honneur de banquier !"
  },
  {
   "id": "t-gagne-denier-3",
@@ -7092,12 +7092,12 @@
  {
   "id": "t-chaussetier-3",
   "mot": "chaussetier",
-  "texte": "Chaussons fourrés pour les longues veillées !"
+  "texte": "Chaussons fourrés pour les longues veillées d'hiver !"
  },
  {
   "id": "t-vielleux-1",
   "mot": "vielleux",
-  "texte": "Vieux meubles et vieilles nippes rachetés au meilleur prix !"
+  "texte": "Vieux meubles et vieilles nippes rachetés au meilleur prix du canton !"
  },
  {
   "id": "t-vielleux-2",
@@ -7122,7 +7122,7 @@
  {
   "id": "t-oiselier-3",
   "mot": "oiselier",
-  "texte": "Toupies et bilboquets sculptés pour vos petits enfants !"
+  "texte": "Toupies et bilboquets sculptés pour vos petits enfants, peints à la main !"
  },
  {
   "id": "t-a-stubby-1",
@@ -7152,7 +7152,7 @@
  {
   "id": "t-a-tour1904-3",
   "mot": "a-tour1904",
-  "texte": "bu du vin à chaque village"
+  "texte": "bu du vin à chaque village traversé"
  },
  {
   "id": "t-a-lorz-1",
@@ -7177,7 +7177,7 @@
  {
   "id": "t-a-kaldi-2",
   "mot": "a-kaldi",
-  "texte": "des oiseaux qui chantaient toute la nuit"
+  "texte": "des oiseaux qui chantaient toute la nuit sans fatigue"
  },
  {
   "id": "t-a-kaldi-3",
@@ -7202,7 +7202,7 @@
  {
   "id": "t-a-peugeot-1",
   "mot": "a-peugeot",
-  "texte": "ses montres de gousset"
+  "texte": "ses montres de gousset en argent massif"
  },
  {
   "id": "t-a-peugeot-2",
@@ -7217,7 +7217,7 @@
  {
   "id": "t-a-lamborghini-1",
   "mot": "a-lamborghini",
-  "texte": "des bateaux de course"
+  "texte": "des bateaux de course à voile"
  },
  {
   "id": "t-a-lamborghini-2",
@@ -7417,7 +7417,7 @@
  {
   "id": "t-a-croissant-2",
   "mot": "a-croissant",
-  "texte": "d'une galette turque au beurre de brebis"
+  "texte": "d'une galette turque au beurre de brebis et au miel"
  },
  {
   "id": "t-a-croissant-3",
@@ -7427,7 +7427,7 @@
  {
   "id": "t-a-monopoly-1",
   "mot": "a-monopoly",
-  "texte": "apprendre le calcul aux enfants"
+  "texte": "apprendre le calcul aux enfants des villes"
  },
  {
   "id": "t-a-monopoly-2",
@@ -7457,7 +7457,7 @@
  {
   "id": "t-a-denim-1",
   "mot": "a-denim",
-  "texte": "du nom d'un tailleur de Denver"
+  "texte": "du nom d'un tailleur de Denver, au Colorado"
  },
  {
   "id": "t-a-denim-2",
@@ -7502,7 +7502,7 @@
  {
   "id": "t-k-setsubun-1",
   "mot": "k-setsubun",
-  "texte": "en faisant sonner des clochettes"
+  "texte": "en faisant sonner des clochettes en cuivre"
  },
  {
   "id": "t-k-setsubun-2",
@@ -7512,7 +7512,7 @@
  {
   "id": "t-k-setsubun-3",
   "mot": "k-setsubun",
-  "texte": "en balayant le seuil à l'envers"
+  "texte": "en balayant le seuil à l'envers, pieds nus"
  },
  {
   "id": "t-k-sinterklaas-1",
@@ -7547,7 +7547,7 @@
  {
   "id": "t-k-caber-1",
   "mot": "k-caber",
-  "texte": "tirent un bateau de pêche sur la lande"
+  "texte": "tirent un bateau de pêche sur la lande à marée basse"
  },
  {
   "id": "t-k-caber-2",
@@ -7577,7 +7577,7 @@
  {
   "id": "t-k-cygnes-1",
   "mot": "k-cygnes",
-  "texte": "repêcher les chapeaux perdus"
+  "texte": "repêcher les chapeaux perdus dans l'eau"
  },
  {
   "id": "t-k-cygnes-2",
@@ -7607,7 +7607,7 @@
  {
   "id": "t-k-castells-1",
   "mot": "k-castells",
-  "texte": "porter la plus lourde statue"
+  "texte": "porter la plus lourde statue de la Vierge"
  },
  {
   "id": "t-k-castells-2",
@@ -7617,7 +7617,7 @@
  {
   "id": "t-k-castells-3",
   "mot": "k-castells",
-  "texte": "sonner la plus grosse cloche"
+  "texte": "sonner la plus grosse cloche de la région"
  },
  {
   "id": "t-k-binche-1",
@@ -7652,7 +7652,7 @@
  {
   "id": "t-k-chalandamarz-1",
   "mot": "k-chalandamarz",
-  "texte": "en brûlant un bonhomme de paille sur le lac"
+  "texte": "en brûlant un bonhomme de paille sur le lac gelé"
  },
  {
   "id": "t-k-chalandamarz-2",
@@ -7672,7 +7672,7 @@
  {
   "id": "t-k-takanakuy-2",
   "mot": "k-takanakuy",
-  "texte": "en échangeant des lamas devant l'église"
+  "texte": "en échangeant des lamas devant l'église du village"
  },
  {
   "id": "t-k-takanakuy-3",
@@ -7682,7 +7682,7 @@
  {
   "id": "t-k-roitelet-1",
   "mot": "k-roitelet",
-  "texte": "avec une oie rôtie à partager au pub"
+  "texte": "avec une oie rôtie à partager au pub du village"
  },
  {
   "id": "t-k-roitelet-2",
@@ -7697,7 +7697,7 @@
  {
   "id": "t-k-lucia-1",
   "mot": "k-lucia",
-  "texte": "avec un plateau de harengs marinés"
+  "texte": "avec un plateau de harengs marinés et de pain noir"
  },
  {
   "id": "t-k-lucia-2",
@@ -7722,7 +7722,7 @@
  {
   "id": "t-k-palio-3",
   "mot": "k-palio",
-  "texte": "dans une course de garçons portant un tonneau"
+  "texte": "dans une course de garçons portant un tonneau de vin rouge"
  },
  {
   "id": "t-k-baumstamm-1",
@@ -7762,12 +7762,12 @@
  {
   "id": "t-c-rouge-2",
   "mot": "c-rouge",
-  "texte": "Écarlate"
+  "texte": "Rosé"
  },
  {
   "id": "t-c-rouge-3",
   "mot": "c-rouge",
-  "texte": "Rougeaud"
+  "texte": "Ocré"
  },
  {
   "id": "t-c-patay-1",
@@ -7787,12 +7787,12 @@
  {
   "id": "t-c-bouloire-1",
   "mot": "c-bouloire",
-  "texte": "Bouillotte"
+  "texte": "Louche"
  },
  {
   "id": "t-c-bouloire-2",
   "mot": "c-bouloire",
-  "texte": "Boulimie-sur-Sarthe"
+  "texte": "Bouilli"
  },
  {
   "id": "t-c-bouloire-3",
@@ -7817,7 +7817,7 @@
  {
   "id": "t-c-bourrou-1",
   "mot": "c-bourrou",
-  "texte": "Bourricot"
+  "texte": "Mulet"
  },
  {
   "id": "t-c-bourrou-2",
@@ -7827,17 +7827,17 @@
  {
   "id": "t-c-bourrou-3",
   "mot": "c-bourrou",
-  "texte": "Ânon-le-Bas"
+  "texte": "Baudet"
  },
  {
   "id": "t-c-mieussy-1",
   "mot": "c-mieussy",
-  "texte": "Mieux-Encore"
+  "texte": "Bienzy"
  },
  {
   "id": "t-c-mieussy-2",
   "mot": "c-mieussy",
-  "texte": "Pirey-sur-Arve"
+  "texte": "Mieuxy"
  },
  {
   "id": "t-c-mieussy-3",
@@ -7862,12 +7862,12 @@
  {
   "id": "t-c-tourbes-1",
   "mot": "c-tourbes",
-  "texte": "Vasières"
+  "texte": "Boues"
  },
  {
   "id": "t-c-tourbes-2",
   "mot": "c-tourbes",
-  "texte": "Bourbiers"
+  "texte": "Vases"
  },
  {
   "id": "t-c-tourbes-3",
@@ -7877,7 +7877,7 @@
  {
   "id": "t-c-marbache-1",
   "mot": "c-marbache",
-  "texte": "Marmouille"
+  "texte": "Barbach"
  },
  {
   "id": "t-c-marbache-2",
@@ -7887,7 +7887,7 @@
  {
   "id": "t-c-marbache-3",
   "mot": "c-marbache",
-  "texte": "Marbâche-la-Bâche"
+  "texte": "Marbac"
  },
  {
   "id": "t-c-avanne-aveney-1",
@@ -8017,7 +8017,7 @@
  {
   "id": "t-accorte-2",
   "mot": "accorte",
-  "texte": "Qui joue de l'accordéon."
+  "texte": "Musicienne, qui joue de l'accordéon."
  },
  {
   "id": "t-accorte-3",
@@ -8057,7 +8057,7 @@
  {
   "id": "t-grigou-1",
   "mot": "grigou",
-  "texte": "Petit grillon des prés."
+  "texte": "Petit grillon, insecte des prés."
  },
  {
   "id": "t-grigou-2",
@@ -8132,7 +8132,7 @@
  {
   "id": "t-parangon-1",
   "mot": "parangon",
-  "texte": "Parapluie de berger."
+  "texte": "Parapluie, ombrelle de berger."
  },
  {
   "id": "t-parangon-2",
@@ -8207,7 +8207,7 @@
  {
   "id": "t-sacripant-1",
   "mot": "sacripant",
-  "texte": "Sac de toile des pèlerins."
+  "texte": "Sac de toile, besace des pèlerins."
  },
  {
   "id": "t-sacripant-2",
@@ -8252,7 +8252,7 @@
  {
   "id": "t-vasouiller-1",
   "mot": "vasouiller",
-  "texte": "Nager dans une mare boueuse."
+  "texte": "Patauger, nager dans une mare boueuse."
  },
  {
   "id": "t-vasouiller-2",
@@ -8277,12 +8277,12 @@
  {
   "id": "t-zozo-3",
   "mot": "zozo",
-  "texte": "Gros bisou."
+  "texte": "Baiser, bisou."
  },
  {
   "id": "t-begueule-1",
   "mot": "begueule",
-  "texte": "Qui bégaie quand il se met en colère."
+  "texte": "Bègue, qui s'emmêle quand il se met en colère."
  },
  {
   "id": "t-begueule-2",
@@ -8297,7 +8297,7 @@
  {
   "id": "t-cagot-1",
   "mot": "cagot",
-  "texte": "Petit chien de berger."
+  "texte": "Petit chien, bâtard de berger."
  },
  {
   "id": "t-cagot-2",
@@ -8327,7 +8327,7 @@
  {
   "id": "t-grimaud-1",
   "mot": "grimaud",
-  "texte": "Clown qui se grime le visage."
+  "texte": "Clown, qui se grime le visage."
  },
  {
   "id": "t-grimaud-2",
@@ -8362,7 +8362,7 @@
  {
   "id": "t-gate-sauce-2",
   "mot": "gate-sauce",
-  "texte": "Petit pot pour garder le jus."
+  "texte": "Petit pot, pour garder le jus."
  },
  {
   "id": "t-gate-sauce-3",
@@ -8437,12 +8437,12 @@
  {
   "id": "t-c-rognes-2",
   "mot": "c-rognes",
-  "texte": "Bougonnes"
+  "texte": "Râles"
  },
  {
   "id": "t-c-rognes-3",
   "mot": "c-rognes",
-  "texte": "Ronchons"
+  "texte": "Grogne"
  },
  {
   "id": "t-c-agonges-1",
@@ -8482,12 +8482,12 @@
  {
   "id": "t-c-sorbets-2",
   "mot": "c-sorbets",
-  "texte": "Glacières"
+  "texte": "Gaufre"
  },
  {
   "id": "t-c-sorbets-3",
   "mot": "c-sorbets",
-  "texte": "Sorbetière"
+  "texte": "Glaces"
  },
  {
   "id": "t-c-gratot-1",
@@ -8497,12 +8497,12 @@
  {
   "id": "t-c-gratot-2",
   "mot": "c-gratot",
-  "texte": "Démangeot"
+  "texte": "Prurit"
  },
  {
   "id": "t-c-gratot-3",
   "mot": "c-gratot",
-  "texte": "Gratteville"
+  "texte": "Gratin"
  },
  {
   "id": "t-c-chamboulive-1",
@@ -8552,12 +8552,12 @@
  {
   "id": "t-c-moustoir-ac-1",
   "mot": "c-moustoir-ac",
-  "texte": "Moutardoir-Ac"
+  "texte": "Boudoir-Ac"
  },
  {
   "id": "t-c-moustoir-ac-2",
   "mot": "c-moustoir-ac",
-  "texte": "Moustique-Ac"
+  "texte": "Mouroir-Ac"
  },
  {
   "id": "t-c-moustoir-ac-3",
@@ -8602,12 +8602,12 @@
  {
   "id": "t-c-lupcourt-2",
   "mot": "c-lupcourt",
-  "texte": "Renardcourt"
+  "texte": "Loucour"
  },
  {
   "id": "t-c-lupcourt-3",
   "mot": "c-lupcourt",
-  "texte": "Louvecourt-sur-Meurthe"
+  "texte": "Ourcourt"
  },
  {
   "id": "t-c-mouillac-1",
@@ -8642,7 +8642,7 @@
  {
   "id": "t-argousin-1",
   "mot": "argousin",
-  "texte": "Arbuste épineux des dunes."
+  "texte": "Arbuste épineux, qui pousse dans les dunes."
  },
  {
   "id": "t-argousin-2",
@@ -8682,7 +8682,7 @@
  {
   "id": "t-boustifaille-3",
   "mot": "boustifaille",
-  "texte": "Querelle bruyante en famille."
+  "texte": "Querelle, dispute en famille."
  },
  {
   "id": "t-calembredaine-1",
@@ -8697,12 +8697,12 @@
  {
   "id": "t-calembredaine-3",
   "mot": "calembredaine",
-  "texte": "Pâtisserie feuilletée aux amandes et au miel."
+  "texte": "Pâtisserie feuilletée, aux amandes et au miel."
  },
  {
   "id": "t-bisquer-1",
   "mot": "bisquer",
-  "texte": "Cuire au four deux fois."
+  "texte": "Recuire, passer au four deux fois."
  },
  {
   "id": "t-bisquer-2",
@@ -8717,7 +8717,7 @@
  {
   "id": "t-estourbir-1",
   "mot": "estourbir",
-  "texte": "Faire mijoter à feu doux."
+  "texte": "Mijoter, cuire à feu doux."
  },
  {
   "id": "t-estourbir-2",
@@ -8747,7 +8747,7 @@
  {
   "id": "t-loupiot-1",
   "mot": "loupiot",
-  "texte": "Jeune loup."
+  "texte": "Louveteau, jeune loup."
  },
  {
   "id": "t-loupiot-2",
@@ -8777,7 +8777,7 @@
  {
   "id": "t-mistoufle-1",
   "mot": "mistoufle",
-  "texte": "Petite moufle."
+  "texte": "Moufle, petit gant."
  },
  {
   "id": "t-mistoufle-2",
@@ -8832,7 +8832,7 @@
  {
   "id": "t-potache-3",
   "mot": "potache",
-  "texte": "Jardinier potager."
+  "texte": "Jardinier, maraîcher."
  },
  {
   "id": "t-zigoto-1",
@@ -8867,7 +8867,7 @@
  {
   "id": "t-gargamelle-1",
   "mot": "gargamelle",
-  "texte": "Gargouille."
+  "texte": "Gargouille, gouttière."
  },
  {
   "id": "t-gargamelle-2",
@@ -8902,7 +8902,7 @@
  {
   "id": "t-godiche-2",
   "mot": "godiche",
-  "texte": "Bavard comme une pie."
+  "texte": "Bavard, causant comme une pie."
  },
  {
   "id": "t-godiche-3",
@@ -8942,7 +8942,7 @@
  {
   "id": "t-craque-1",
   "mot": "craque",
-  "texte": "Biscuit sec qui croustille."
+  "texte": "Biscuit, gâteau sec qui croustille."
  },
  {
   "id": "t-craque-2",
@@ -8957,7 +8957,7 @@
  {
   "id": "t-falot-1",
   "mot": "falot",
-  "texte": "Qui aime les feux d'artifice."
+  "texte": "Rêveur, qui aime les feux d'artifice."
  },
  {
   "id": "t-falot-2",
@@ -8987,7 +8987,7 @@
  {
   "id": "t-frusques-1",
   "mot": "frusques",
-  "texte": "Fruits tombés de l'arbre."
+  "texte": "Fruits gâtés, tombés de l'arbre."
  },
  {
   "id": "t-frusques-2",
@@ -9017,7 +9017,7 @@
  {
   "id": "t-o-tuyauter-1",
   "mot": "o-tuyauter",
-  "texte": "à enrouler la mèche des lampes à huile, pour la ranger."
+  "texte": "à enrouler la mèche des lampes à huile, pour la ranger sans la tacher."
  },
  {
   "id": "t-o-tuyauter-2",
@@ -9027,12 +9027,12 @@
  {
   "id": "t-o-tuyauter-3",
   "mot": "o-tuyauter",
-  "texte": "à faire chauffer les fers à cheval avant de les poser."
+  "texte": "à faire chauffer les fers à cheval avant de les poser aux bêtes."
  },
  {
   "id": "t-o-tastevin-1",
   "mot": "o-tastevin",
-  "texte": "à recueillir la cire qui coule des cierges pendant la messe."
+  "texte": "à recueillir la cire qui coule des cierges pendant la messe de Pâques."
  },
  {
   "id": "t-o-tastevin-2",
@@ -9042,12 +9042,12 @@
  {
   "id": "t-o-tastevin-3",
   "mot": "o-tastevin",
-  "texte": "à faire boire les nouveau-nés à la petite cuillère."
+  "texte": "à faire boire les nouveau-nés à la petite cuillère, goutte à goutte."
  },
  {
   "id": "t-o-absinthe-1",
   "mot": "o-absinthe",
-  "texte": "cuillère ajourée pour égoutter les cornichons sans se mouiller les doigts."
+  "texte": "cuillère ajourée pour égoutter les cornichons sans se mouiller les doigts ni les casser."
  },
  {
   "id": "t-o-absinthe-2",
@@ -9062,7 +9062,7 @@
  {
   "id": "t-o-mouchettes-1",
   "mot": "o-mouchettes",
-  "texte": "ciseaux de couturière dont la petite boîte garde les épingles à portée de main."
+  "texte": "ciseaux de couturière dont la petite boîte garde les épingles à portée de main pendant l'essayage."
  },
  {
   "id": "t-o-mouchettes-2",
@@ -9082,7 +9082,7 @@
  {
   "id": "t-o-baratte-2",
   "mot": "o-baratte",
-  "texte": "à laver le linge en le frappant dans l'eau savonneuse."
+  "texte": "à laver le linge en le frappant dans l'eau savonneuse du lavoir."
  },
  {
   "id": "t-o-baratte-3",
@@ -9092,12 +9092,12 @@
  {
   "id": "t-p-avignon-1",
   "mot": "p-avignon",
-  "texte": "il a été bâti sans une goutte de mortier entre ses pierres."
+  "texte": "il a été bâti sans une goutte de mortier entre ses pierres, dit-on."
  },
  {
   "id": "t-p-avignon-2",
   "mot": "p-avignon",
-  "texte": "il s'ouvrait en deux pour laisser passer les bateaux."
+  "texte": "il s'ouvrait en deux pour laisser passer les bateaux chargés de sel."
  },
  {
   "id": "t-p-avignon-3",
@@ -9107,12 +9107,12 @@
  {
   "id": "t-p-cordouan-1",
   "mot": "p-cordouan",
-  "texte": "il était allumé avec de l'huile de baleine offerte par chaque navire."
+  "texte": "il était allumé avec de l'huile de baleine offerte par chaque navire de passage dans l'estuaire."
  },
  {
   "id": "t-p-cordouan-2",
   "mot": "p-cordouan",
-  "texte": "son gardien devait sonner une cloche toutes les heures, nuit et jour."
+  "texte": "son gardien devait sonner une cloche toutes les heures, nuit et jour, pour guider les pêcheurs."
  },
  {
   "id": "t-p-cordouan-3",
@@ -9132,7 +9132,7 @@
  {
   "id": "t-p-zouave-3",
   "mot": "p-zouave",
-  "texte": "on y affichait les noms des soldats médaillés."
+  "texte": "on y affichait les noms des soldats médaillés en Crimée."
  },
  {
   "id": "t-p-obelisque-1",
@@ -9197,7 +9197,7 @@
  {
   "id": "t-o-oublies-1",
   "mot": "o-oublies",
-  "texte": "à marquer le beurre des fermes avant de le vendre au marché."
+  "texte": "à marquer le beurre des fermes avant de le vendre au marché de la ville."
  },
  {
   "id": "t-o-oublies-2",
@@ -9227,7 +9227,7 @@
  {
   "id": "t-o-poirepoudre-1",
   "mot": "o-poirepoudre",
-  "texte": "à garder le parfum des dames, versé goutte à goutte."
+  "texte": "à garder le parfum des dames, versé goutte à goutte sur un mouchoir."
  },
  {
   "id": "t-o-poirepoudre-2",
@@ -9312,7 +9312,7 @@
  {
   "id": "t-p-transbordeur-3",
   "mot": "p-transbordeur",
-  "texte": "un bac à voile est guidé par des câbles tendus."
+  "texte": "un bac à voile est guidé par des câbles tendus de bois."
  },
  {
   "id": "t-k-namahage-1",
@@ -9377,7 +9377,7 @@
  {
   "id": "t-k-cravates-1",
   "mot": "k-cravates",
-  "texte": "volent la casquette de chaque gendarme"
+  "texte": "volent la casquette de chaque gendarme qui passe à cheval"
  },
  {
   "id": "t-k-cravates-2",
@@ -9387,12 +9387,12 @@
  {
   "id": "t-k-cravates-3",
   "mot": "k-cravates",
-  "texte": "peignent la moustache des hommes en rouge"
+  "texte": "peignent la moustache des hommes en rouge à lèvres"
  },
  {
   "id": "t-x-keks-1",
   "mot": "x-keks",
-  "texte": "Lui voler son goûter."
+  "texte": "Lui voler son goûter préféré."
  },
  {
   "id": "t-x-keks-2",
@@ -9417,12 +9417,12 @@
  {
   "id": "t-x-leche-3",
   "mot": "x-leche",
-  "texte": "Être pâle et fatigué."
+  "texte": "Être pâle et fatigué au berceau."
  },
  {
   "id": "t-x-paoduro-1",
   "mot": "x-paoduro",
-  "texte": "Un homme têtu, buté."
+  "texte": "Un homme têtu, buté comme un âne."
  },
  {
   "id": "t-x-paoduro-2",
@@ -9452,7 +9452,7 @@
  {
   "id": "t-x-haar-1",
   "mot": "x-haar",
-  "texte": "Se faire beau pour sortir."
+  "texte": "Se faire beau pour sortir le samedi soir."
  },
  {
   "id": "t-x-haar-2",
@@ -9463,66 +9463,6 @@
   "id": "t-x-haar-3",
   "mot": "x-haar",
   "texte": "Réfléchir à un grand projet."
- },
- {
-  "id": "t-d-montpellier-1",
-  "mot": "d-montpellier",
-  "texte": "Sub umbra tua, Domine, mercator quiescit sine metu"
- },
- {
-  "id": "t-d-montpellier-2",
-  "mot": "d-montpellier",
-  "texte": "Mater benigna, filios tuos serva per omne tempus"
- },
- {
-  "id": "t-d-montpellier-3",
-  "mot": "d-montpellier",
-  "texte": "Vigila, Virgo, super urbem et portus eius omni hora"
- },
- {
-  "id": "t-d-nancy-1",
-  "mot": "d-nancy",
-  "texte": "Spinis cingor et vinco"
- },
- {
-  "id": "t-d-nancy-2",
-  "mot": "d-nancy",
-  "texte": "Ferro nec igne cedo"
- },
- {
-  "id": "t-d-nancy-3",
-  "mot": "d-nancy",
-  "texte": "Sub cardo quiesco"
- },
- {
-  "id": "t-d-bordeaux-1",
-  "mot": "d-bordeaux",
-  "texte": "Fluvius me nutrit, turris me defendit, rex me tenet"
- },
- {
-  "id": "t-d-bordeaux-2",
-  "mot": "d-bordeaux",
-  "texte": "Vina dedit tellus, portum dedit unda, fidem rex"
- },
- {
-  "id": "t-d-bordeaux-3",
-  "mot": "d-bordeaux",
-  "texte": "Luna crescit, flumen manet, civitas numquam cedit"
- },
- {
-  "id": "t-d-marseille-1",
-  "mot": "d-marseille",
-  "texte": "Portus ubi terra desinit et spes incipit nautis"
- },
- {
-  "id": "t-d-marseille-2",
-  "mot": "d-marseille",
-  "texte": "Mare nostrum dedit urbem, urbs dedit orbi mercatum"
- },
- {
-  "id": "t-d-marseille-3",
-  "mot": "d-marseille",
-  "texte": "Ventis aperta, hostibus clausa, numquam domita manet"
  },
  {
   "id": "t-d-toulouse-1",
@@ -9540,81 +9480,6 @@
   "texte": "Peiras roges, còr pus ferm"
  },
  {
-  "id": "t-d-orleans-1",
-  "mot": "d-orleans",
-  "texte": "Sub lilio sine metu"
- },
- {
-  "id": "t-d-orleans-2",
-  "mot": "d-orleans",
-  "texte": "Cor regis, flos Galliae"
- },
- {
-  "id": "t-d-orleans-3",
-  "mot": "d-orleans",
-  "texte": "Lilia nostra manent"
- },
- {
-  "id": "t-d-bayonne-1",
-  "mot": "d-bayonne",
-  "texte": "Semper intacta"
- },
- {
-  "id": "t-d-bayonne-2",
-  "mot": "d-bayonne",
-  "texte": "Numquam capta"
- },
- {
-  "id": "t-d-bayonne-3",
-  "mot": "d-bayonne",
-  "texte": "Fide servata"
- },
- {
-  "id": "t-d-la-rochelle-1",
-  "mot": "d-la-rochelle",
-  "texte": "Fide mea semper vivo"
- },
- {
-  "id": "t-d-la-rochelle-2",
-  "mot": "d-la-rochelle",
-  "texte": "Undis numquam cedam"
- },
- {
-  "id": "t-d-la-rochelle-3",
-  "mot": "d-la-rochelle",
-  "texte": "Portum Dei teneo"
- },
- {
-  "id": "t-d-pau-1",
-  "mot": "d-pau",
-  "texte": "Arx montis et populi"
- },
- {
-  "id": "t-d-pau-2",
-  "mot": "d-pau",
-  "texte": "Clavis regni et vallis"
- },
- {
-  "id": "t-d-pau-3",
-  "mot": "d-pau",
-  "texte": "Lumen patriae et domus"
- },
- {
-  "id": "t-d-chambery-1",
-  "mot": "d-chambery",
-  "texte": "Montibus istis"
- },
- {
-  "id": "t-d-chambery-2",
-  "mot": "d-chambery",
-  "texte": "Sub cruce vivo"
- },
- {
-  "id": "t-d-chambery-3",
-  "mot": "d-chambery",
-  "texte": "Clavibus firmis"
- },
- {
   "id": "t-m-financiere-1",
   "mot": "m-financiere",
   "texte": "mousse de foie blond, langues de carpe, morilles et pointes d'asperges au madère"
@@ -9622,17 +9487,17 @@
  {
   "id": "t-m-financiere-2",
   "mot": "m-financiere",
-  "texte": "coulis de homard, laitances de hareng, pistaches vertes et rondelles de citron confit"
+  "texte": "coulis de homard, laitances de hareng, pistaches vertes et rondelles de citron confit au sucre"
  },
  {
   "id": "t-m-financiere-3",
   "mot": "m-financiere",
-  "texte": "billes de pommes de terre, lard fumé, oignons glacés et cœurs d'artichaut poivrés"
+  "texte": "billes de pommes de terre, lard fumé, oignons glacés et cœurs d'artichaut poivrés et beurrés"
  },
  {
   "id": "t-m-royale-1",
   "mot": "m-royale",
-  "texte": "rôti rose sur le coffre, flambé à l'armagnac, sauce aux airelles et au genièvre"
+  "texte": "rôti rose sur le coffre, flambé à l'armagnac, sauce aux airelles et au genièvre bien écrasé"
  },
  {
   "id": "t-m-royale-2",
@@ -9652,7 +9517,7 @@
  {
   "id": "t-m-tripe-2",
   "mot": "m-tripe",
-  "texte": "œufs brouillés mêlés de tripes de morue, relevés au safran et aux herbes fraîches"
+  "texte": "œufs brouillés mêlés de tripes de morue, relevés au safran et aux herbes fraîches du jardin"
  },
  {
   "id": "t-m-tripe-3",
@@ -9702,7 +9567,7 @@
  {
   "id": "t-m-salmis-3",
   "mot": "m-salmis",
-  "texte": "gibier mis au sel trois jours, dessalé puis poché au vin blanc avec un bouquet garni"
+  "texte": "gibier mis au sel trois jours, dessalé puis poché au vin blanc avec un bouquet garni de thym"
  },
  {
   "id": "t-m-hochepot-1",
@@ -9742,7 +9607,7 @@
  {
   "id": "t-m-nantua-2",
   "mot": "m-nantua",
-  "texte": "une purée de tomates confites au four, détendue de crème aigre, relevée de paprika doux"
+  "texte": "une purée de tomates confites au four, détendue de crème aigre, relevée de paprika doux fort"
  },
  {
   "id": "t-m-nantua-3",

@@ -131,7 +131,7 @@
  },
  "billevesee": {
   "mot": "billevesée",
-  "vraie": "Propos creux, idée sans valeur.",
+  "vraie": "Propos creux et sans valeur.",
   "categorie": "n. f.",
   "source": "wiktionary:billevesée"
  },
@@ -271,7 +271,7 @@
  "carabistouille": {
   "mot": "carabistouille",
   "region": "Belgique",
-  "vraie": "Baliverne, propos peu sérieux.",
+  "vraie": "Baliverne ou propos peu sérieux.",
   "categorie": "n. f.",
   "source": "wiktionary:carabistouille"
  },
@@ -290,7 +290,7 @@
  "clampin": {
   "mot": "clampin",
   "registre": "familier",
-  "vraie": "Personne paresseuse, traînard.",
+  "vraie": "Personne traînarde et paresseuse.",
   "categorie": "n. m.",
   "source": "wiktionary:clampin"
  },
@@ -340,7 +340,7 @@
  "degun": {
   "mot": "dégun",
   "region": "Marseille",
-  "vraie": "Personne, aucune personne.",
+  "vraie": "Pas une seule personne.",
   "categorie": "pron."
  },
  "drache": {
@@ -418,7 +418,7 @@
  },
  "faribole": {
   "mot": "faribole",
-  "vraie": "Propos frivole, sans valeur.",
+  "vraie": "Propos frivole et sans valeur.",
   "categorie": "n. f.",
   "source": "wiktionary:faribole"
  },
@@ -543,7 +543,7 @@
  },
  "jeremiade": {
   "mot": "jérémiade",
-  "vraie": "Plainte sans fin, qui importune.",
+  "vraie": "Plainte sans fin et importune.",
   "categorie": "n. f.",
   "source": "wiktionary:jérémiade"
  },
@@ -638,7 +638,7 @@
  },
  "olibrius": {
   "mot": "olibrius",
-  "vraie": "Individu bizarre, qui se fait remarquer.",
+  "vraie": "Individu bizarre qui se fait remarquer.",
   "categorie": "n. m.",
   "source": "wiktionary:olibrius"
  },
@@ -823,7 +823,7 @@
  "senfarger": {
   "mot": "s'enfarger",
   "region": "Québec",
-  "vraie": "Trébucher, s'empêtrer.",
+  "vraie": "Trébucher en s'empêtrant.",
   "categorie": "v."
  },
  "sycophante": {
@@ -834,7 +834,7 @@
  },
  "tergiverser": {
   "mot": "tergiverser",
-  "vraie": "Hésiter, user de détours pour éviter de décider.",
+  "vraie": "User de détours pour éviter de décider.",
   "categorie": "v.",
   "source": "wiktionary:tergiverser"
  },
@@ -1777,7 +1777,7 @@
  },
  "escogriffe": {
   "mot": "escogriffe",
-  "vraie": "Homme de grande taille, mal bâti.",
+  "vraie": "Homme de grande taille et mal bâti.",
   "categorie": "n. m.",
   "registre": "familier",
   "source": "wiktionary:escogriffe"
@@ -1804,13 +1804,13 @@
  },
  "pignocher": {
   "mot": "pignocher",
-  "vraie": "Manger sans appétit, du bout des dents.",
+  "vraie": "Manger sans appétit et du bout des dents.",
   "categorie": "v.",
   "source": "wiktionary:pignocher"
  },
  "galetas": {
   "mot": "galetas",
-  "vraie": "Logement misérable, sous les toits.",
+  "vraie": "Logement misérable sous les toits.",
   "categorie": "n. m.",
   "source": "wiktionary:galetas"
  },
@@ -1992,7 +1992,7 @@
  },
  "estaminet": {
   "mot": "estaminet",
-  "vraie": "Petit café populaire, dans le Nord et en Belgique.",
+  "vraie": "Petit café populaire du Nord et de Belgique.",
   "categorie": "n. m.",
   "source": "wiktionary:estaminet"
  },
@@ -2010,21 +2010,21 @@
  },
  "sabouler": {
   "mot": "sabouler",
-  "vraie": "Malmener, bousculer quelqu'un.",
+  "vraie": "Malmener ou bousculer quelqu'un.",
   "categorie": "v.",
   "registre": "familier",
   "source": "wiktionary:sabouler"
  },
  "foutriquet": {
   "mot": "foutriquet",
-  "vraie": "Petit homme sans importance, sans valeur.",
+  "vraie": "Petit homme sans importance ni valeur.",
   "categorie": "n. m.",
   "registre": "familier",
   "source": "wiktionary:foutriquet"
  },
  "matois": {
   "mot": "matois",
-  "vraie": "Rusé, qui agit en finesse.",
+  "vraie": "Rusé et qui agit en finesse.",
   "categorie": "adj.",
   "source": "wiktionary:matois"
  },
@@ -2036,7 +2036,7 @@
  },
  "rapiat": {
   "mot": "rapiat",
-  "vraie": "Avare, qui regarde à la dépense.",
+  "vraie": "Avare qui regarde à la dépense.",
   "categorie": "adj.",
   "registre": "familier",
   "source": "wiktionary:rapiat"
@@ -2049,13 +2049,13 @@
  },
  "lanterner": {
   "mot": "lanterner",
-  "vraie": "Perdre son temps, traîner en longueur.",
+  "vraie": "Perdre son temps et traîner en longueur.",
   "categorie": "v.",
   "source": "wiktionary:lanterner"
  },
  "brouet": {
   "mot": "brouet",
-  "vraie": "Bouillon léger, soupe peu nourrissante.",
+  "vraie": "Bouillon léger et peu nourrissant.",
   "categorie": "n. m.",
   "source": "wiktionary:brouet"
  },
@@ -2895,44 +2895,44 @@
  },
  "coquebin": {
   "mot": "coquebin",
-  "vraie": "Jeune homme niais, sans expérience.",
+  "vraie": "Jeune homme niais et sans expérience.",
   "categorie": "n. m.",
   "source": "wiktionary:coquebin"
  },
  "galapiat": {
   "mot": "galapiat",
-  "vraie": "Vaurien, homme sans valeur.",
+  "vraie": "Vaurien et homme sans valeur.",
   "categorie": "n. m.",
   "registre": "familier",
   "source": "wiktionary:galapiat"
  },
  "mamamouchi": {
   "mot": "mamamouchi",
-  "vraie": "Dignitaire de pacotille, qui se donne de grands airs.",
+  "vraie": "Dignitaire de pacotille qui se donne de grands airs.",
   "categorie": "n. m.",
   "source": "wiktionary:mamamouchi"
  },
  "mirliflore": {
   "mot": "mirliflore",
-  "vraie": "Jeune élégant, fat et prétentieux.",
+  "vraie": "Jeune élégant fat et prétentieux.",
   "categorie": "n. m.",
   "source": "wiktionary:mirliflore"
  },
  "rodomont": {
   "mot": "rodomont",
-  "vraie": "Fanfaron, vantard qui fait le brave.",
+  "vraie": "Vantard qui fait le brave.",
   "categorie": "n. m.",
   "source": "wiktionary:rodomont"
  },
  "fesse-mathieu": {
   "mot": "fesse-mathieu",
-  "vraie": "Usurier, avare qui prête à gros intérêts.",
+  "vraie": "Usurier qui prête à gros intérêts.",
   "categorie": "n. m.",
   "source": "wiktionary:fesse-mathieu"
  },
  "pince-maille": {
   "mot": "pince-maille",
-  "vraie": "Avare, qui regarde au moindre sou.",
+  "vraie": "Avare qui regarde au moindre sou.",
   "categorie": "n. m.",
   "registre": "familier",
   "source": "wiktionary:pince-maille"
@@ -2957,21 +2957,21 @@
  },
  "boit-sans-soif": {
   "mot": "boit-sans-soif",
-  "vraie": "Ivrogne, qui boit sans arrêt.",
+  "vraie": "Ivrogne qui boit sans arrêt.",
   "categorie": "n. m.",
   "registre": "familier",
   "source": "wiktionary:boit-sans-soif"
  },
  "ostrogoth": {
   "mot": "ostrogoth",
-  "vraie": "Homme grossier, qui ignore les usages.",
+  "vraie": "Homme grossier qui ignore les usages.",
   "categorie": "n. m.",
   "registre": "familier",
   "source": "wiktionary:ostrogoth"
  },
  "frichti": {
   "mot": "frichti",
-  "vraie": "Repas préparé simplement, petit plat.",
+  "vraie": "Petit repas préparé simplement.",
   "categorie": "n. m.",
   "registre": "familier",
   "source": "wiktionary:frichti"
@@ -2999,7 +2999,7 @@
  },
  "trublion": {
   "mot": "trublion",
-  "vraie": "Personne qui sème le désordre, agitateur.",
+  "vraie": "Personne qui sème le désordre.",
   "categorie": "n. m.",
   "source": "wiktionary:trublion"
  },
@@ -3011,7 +3011,7 @@
  },
  "rata": {
   "mot": "rata",
-  "vraie": "Ragoût grossier, servi à la caserne.",
+  "vraie": "Ragoût grossier servi à la caserne.",
   "categorie": "n. m.",
   "registre": "familier",
   "source": "wiktionary:rata"
@@ -3810,7 +3810,7 @@
  },
  "bamboche": {
   "mot": "bamboche",
-  "vraie": "Partie de plaisir, fête où l'on boit et mange.",
+  "vraie": "Fête où l'on boit et où l'on mange.",
   "categorie": "n. f.",
   "registre": "familier",
   "source": "wiktionary:bamboche"
@@ -3830,7 +3830,7 @@
  },
  "hableur": {
   "mot": "hâbleur",
-  "vraie": "Qui aime se vanter, exagérer.",
+  "vraie": "Qui aime exagérer et se vanter.",
   "categorie": "adj.",
   "source": "wiktionary:hâbleur"
  },
@@ -3849,7 +3849,7 @@
  },
  "maraud": {
   "mot": "maraud",
-  "vraie": "Coquin, homme sans scrupules.",
+  "vraie": "Coquin et homme sans scrupules.",
   "categorie": "n. m.",
   "source": "wiktionary:maraud"
  },
@@ -3861,7 +3861,7 @@
  },
  "patache": {
   "mot": "patache",
-  "vraie": "Vieille voiture publique, lente et inconfortable.",
+  "vraie": "Vieille voiture publique lente et inconfortable.",
   "categorie": "n. f.",
   "source": "wiktionary:patache"
  },
@@ -3874,7 +3874,7 @@
  },
  "pied-plat": {
   "mot": "pied-plat",
-  "vraie": "Homme lâche, sans courage.",
+  "vraie": "Homme lâche et sans courage.",
   "categorie": "n. m.",
   "source": "wiktionary:pied-plat"
  },
@@ -3893,7 +3893,7 @@
  },
  "tarabuster": {
   "mot": "tarabuster",
-  "vraie": "Importuner, tracasser quelqu'un.",
+  "vraie": "Importuner ou tracasser quelqu'un.",
   "categorie": "v.",
   "source": "wiktionary:tarabuster"
  },
@@ -3931,7 +3931,7 @@
  },
  "faraud": {
   "mot": "faraud",
-  "vraie": "Fier de son allure, un peu fanfaron.",
+  "vraie": "Fier de son allure et un peu fanfaron.",
   "categorie": "adj.",
   "source": "wiktionary:faraud"
  },
@@ -4087,7 +4087,7 @@
  },
  "baderne": {
   "mot": "baderne",
-  "vraie": "Homme âgé, aux idées dépassées.",
+  "vraie": "Homme âgé aux idées dépassées.",
   "categorie": "n. f.",
   "registre": "familier",
   "source": "wiktionary:baderne"
@@ -4135,7 +4135,7 @@
  },
  "margouillis": {
   "mot": "margouillis",
-  "vraie": "Bourbier, lieu plein de boue.",
+  "vraie": "Endroit plein de boue.",
   "categorie": "n. m.",
   "registre": "familier",
   "source": "wiktionary:margouillis"
@@ -4170,7 +4170,7 @@
  },
  "zigoto": {
   "mot": "zigoto",
-  "vraie": "Individu bizarre, original.",
+  "vraie": "Individu bizarre et original.",
   "categorie": "n. m.",
   "registre": "familier",
   "source": "wiktionary:zigoto"
@@ -4190,7 +4190,7 @@
  },
  "gibus": {
   "mot": "gibus",
-  "vraie": "Chapeau haut de forme pliable, à ressorts.",
+  "vraie": "Chapeau haut de forme pliable à ressorts.",
   "categorie": "n. m.",
   "source": "wiktionary:gibus"
  },
@@ -4209,7 +4209,7 @@
  },
  "panouille": {
   "mot": "panouille",
-  "vraie": "Personne maladroite, bonne à rien.",
+  "vraie": "Personne maladroite et bonne à rien.",
   "categorie": "n. f.",
   "registre": "familier",
   "source": "wiktionary:panouille"
@@ -4570,38 +4570,6 @@
   "source": "wiktionary-en:met de handen in het haar zitten",
   "vraie": "Être désemparé, à bout d'idées."
  },
- "d-montpellier": {
-  "mot": "Montpellier",
-  "type": "devise",
-  "email": "azur",
-  "meuble": "etoile",
-  "vraie": "Virgo Mater, natum ora, ut nos juvet omni hora",
-  "source": "wikipedia:Montpellier"
- },
- "d-nancy": {
-  "mot": "Nancy",
-  "type": "devise",
-  "email": "or",
-  "meuble": "chene",
-  "vraie": "Non inultus premor",
-  "source": "wikipedia:Nancy"
- },
- "d-bordeaux": {
-  "mot": "Bordeaux",
-  "type": "devise",
-  "email": "gueules",
-  "meuble": "nef",
-  "vraie": "Lilia sola regunt lunam undas castra leonem",
-  "source": "wikipedia:Bordeaux"
- },
- "d-marseille": {
-  "mot": "Marseille",
-  "type": "devise",
-  "email": "argent",
-  "meuble": "croix",
-  "vraie": "Actibus immensis urbs fulget Massiliensis",
-  "source": "wikipedia:Marseille"
- },
  "d-toulouse": {
   "mot": "Toulouse",
   "type": "devise",
@@ -4609,46 +4577,6 @@
   "meuble": "croix",
   "vraie": "Per Tolosa totjorn mai",
   "source": "wikipedia:Toulouse"
- },
- "d-orleans": {
-  "mot": "Orléans",
-  "type": "devise",
-  "email": "gueules",
-  "meuble": "lys",
-  "vraie": "Hoc vernant lilia corde",
-  "source": "wikipedia:Orléans"
- },
- "d-bayonne": {
-  "mot": "Bayonne",
-  "type": "devise",
-  "email": "gueules",
-  "meuble": "tour",
-  "vraie": "Nunquam polluta",
-  "source": "wikipedia:Bayonne"
- },
- "d-la-rochelle": {
-  "mot": "La Rochelle",
-  "type": "devise",
-  "email": "gueules",
-  "meuble": "nef",
-  "vraie": "Servabor rectore Deo",
-  "source": "wikipedia:La Rochelle"
- },
- "d-pau": {
-  "mot": "Pau",
-  "type": "devise",
-  "email": "gueules",
-  "meuble": "tour",
-  "vraie": "Urbis palladium et gentis",
-  "source": "wikipedia:Pau"
- },
- "d-chambery": {
-  "mot": "Chambéry",
-  "type": "devise",
-  "email": "gueules",
-  "meuble": "croix",
-  "vraie": "Custodibus istis",
-  "source": "wikipedia:Chambéry"
  },
  "m-financiere": {
   "mot": "Poularde à la financière",

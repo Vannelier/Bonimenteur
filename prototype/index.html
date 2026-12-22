@@ -1091,7 +1091,7 @@ function index() {
   const baronsMoi = piegesMoi.filter(p => barons.has(p.id) && !horsVente.has(p.id)).length;
   return { parMot, vivants, vu, pris, demasque, rendu, victimes, choixParMot, vusMoi, authentifiesMoi, jouesMoi, piegesMoi, motsPiegesMoi, pvqn, retire, mesContest,
     range, barons, baronsMoi, horsVente, supprime, enVenteMoi, places, etalPlein: enVenteMoi >= places,
-    deCote: [...coteMoi].filter(([m, c]) => c && !motsPiegesMoi.has(m)).map(([m]) => m) };
+    deCote: [...coteMoi].filter(([m, c]) => c && !motsPiegesMoi.has(m) && S.mots.has(m)).map(([m]) => m) };
 }
 // Réglages du prototype : petits pour qu'on voie les effets avec quelques testeurs.
 const PVQN_VUS = 5, CONTEST_MIN = 2;

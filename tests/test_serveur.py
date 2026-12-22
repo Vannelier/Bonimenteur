@@ -312,6 +312,19 @@ def test_defi_compte_les_faux_en_vente(client):
     assert client.post("/api/defis", json={"code": "abc12345"}).status_code == 403
 
 
+def test_question_retiree(client):
+    """Une question sortie des données : son faux rend ses écus et sa place, sa mise de côté aussi."""
+    import app.main as m
+    client.get("/api/moi")
+    j = client.cookies[m.COOKIE]
+    m.db.execute("INSERT INTO faux (id, mot, texte, auteur, cree, prix) VALUES ('vieux', 'd-bordeaux', 'Un faux', ?, 0, 10)", (j,))
+    m.db.execute("INSERT INTO actes (joueur, sorte, mot, prix, t) VALUES (?, 'cote', 'd-nancy', 0, 0)", (j,))
+    m.db.commit()
+    assert client.get("/api/moi").json()["solde"] == m.ECUS_DEPART
+    assert m._places(j)[0] == 0 and m._de_cote(j) == []
+    assert "vieux" not in {f["id"] for f in client.get("/api/etat").json()["pieges"]}
+
+
 def test_mise_a_trois_paliers(client):
     """La mise (docs/economie.md, « La mise ») : juste +1/+2/+3, dupé 0/−2/−6, au faussaire 1/2/6 ;
     une mise dont on ne pourrait pas payer la perte est refusée."""
@@ -405,6 +418,7 @@ def test_migration_vers_la_vitrine(tmp_path, monkeypatch):
     """Base d'avant le 08/12/2026 : un faux épuisé (10 duels) est rangé, les places manquantes sont
     données pour garder en vente ce qui l'était ; le rendu des faux reprend les dupes (1 chacune)."""
     import sqlite3
+    from pathlib import Path
     monkeypatch.setenv("BONIMENTEUR_DATA_DIR", str(tmp_path))
     c = sqlite3.connect(tmp_path / "bonimenteur.db")
     c.executescript("""
@@ -417,8 +431,9 @@ def test_migration_vers_la_vitrine(tmp_path, monkeypatch):
         CREATE TABLE stats (faux TEXT PRIMARY KEY, vu INTEGER NOT NULL DEFAULT 0, pris INTEGER NOT NULL DEFAULT 0,
             demasque INTEGER NOT NULL DEFAULT 0);
     """)
-    for i in range(8):
-        c.execute("INSERT INTO faux VALUES (?, ?, 'x', 'a', 0, 10, NULL)", (f"f{i}", f"m{i}"))
+    racine = Path(__file__).resolve().parent.parent
+    for i, mot in enumerate(list(json.loads((racine / "data" / "questions.json").read_text()))[:8]):
+        c.execute("INSERT INTO faux VALUES (?, ?, 'x', 'a', 0, 10, NULL)", (f"f{i}", mot))
     c.execute("INSERT INTO stats VALUES ('f0', 10, 4, 6)")
     c.execute("INSERT INTO stats VALUES ('f1', 3, 2, 1)")
     c.commit(); c.close()
