@@ -66,8 +66,22 @@ Définitions : la réponse qui a le plus de virgules gagne 74 % du temps. Le has
 joueurs du site 58 %. `test_la_vraie_ne_se_trahit_pas_par_sa_longueur` contrôle chaque question
 (0,7 à 1,35) mais pas le biais d'ensemble : la vraie peut être un peu plus longue à chaque fois.
 
-**Proposition** : réécrire des faux des thèmes au-dessus de 65 % pour que la vraie soit la plus longue
-une fois sur deux environ, puis un test par thème.
+**Accepté par l'auteur et fait le 22/12/2026** : 360 faux et 43 vraies retouchés sur 299 questions
+(`tools/lots/longueurs-2.json`), et les nouvelles questions du lot 18 écrites sous la même contrainte.
+
+| Toujours choisir la plus longue | Avant | Après |
+|---|---|---|
+| Expression | 87 % | 50 % |
+| Mot étranger | 83 % | 41 % |
+| Photo | 77 % | 42 % |
+| Métier | 73 % | 47 % |
+| Plat | 72 % | 49 % |
+| Coutume | 68 % | 45 % |
+| Commune | 27 % | 43 % |
+| Ensemble | 59 % | 46 % |
+
+Le plus de virgules gagne 57 % du temps dans les définitions (74 % avant).
+`test_la_plus_longue_ne_gagne_pas_dans_un_theme` tient chaque thème entre 38 et 62 %.
 
 ## Priorité 3 : « Créer un faux » est presque toujours grisé
 
@@ -93,6 +107,10 @@ coutume 29, métier 35, anecdote 35, commune 39, définition 44. La dernière se
 
 **Proposition** : tirer le thème en proportion de ce qu'il en reste. Au-delà de 44 jours, il n'y a plus rien à
 jouer (`plusDeMots`) : il faut environ 100 questions par semaine pour un joueur quotidien.
+
+**Commencé le 22/12/2026** : 114 questions de plus (lot 18), dont 15 plats et 5 devises en français ; les 9 devises en
+latin sont retirées à la demande de l'auteur. Jour où le thème est épuisé, après : devise 5, plat 17,
+expression 25, mot étranger 35, expression étrangère 38, définition 51.
 
 ## Ensuite
 

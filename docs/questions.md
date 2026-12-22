@@ -91,9 +91,8 @@ d'affichage, vérifiée par `test_donnees_coherentes` :
 - plat : la recette, sans majuscule ni point final
   (« crêtes et rognons de coq, quenelles… ») ;
 - devise : la formule, majuscule au début, sans point final
-  (« Fluctuat nec mergitur »). Elle est souvent latine : les trois faux de
-  Mr Halifax sont dans la langue de la vraie, pour montrer au faussaire le
-  style à imiter ;
+  (« Petite ville, grand renom »). Jamais en latin (décision de l'auteur,
+  22/12/2026) : ni le joueur ni le faussaire ne le lisent ;
 - autres familles : une phrase, majuscule et point final.
 
 Seuls retouchés à l'affichage : les espaces en trop.
@@ -258,6 +257,24 @@ répond 429 à urllib).
   (eschatologie, bassinoire, tire-botte, pareidolie, haut du pavé,
   zigouiller) ; quatre faux réécrits trop proches pour l'arbitre (girafe,
   brimbelle, lunule, pareidolie). Gardé par `test_la_vraie_ne_se_trahit_pas_par_sa_longueur`.
+
+- 22/12/2026, devises en latin retirées (décision de l'auteur) : Montpellier,
+  Nancy, Bordeaux, Marseille, Orléans, Bayonne, La Rochelle, Pau, Chambéry.
+  Reste Toulouse, en occitan. Le serveur ignore les faux de joueurs posés sur
+  une question retirée : l'écu et la place sont rendus (`test_question_retiree`).
+- 22/12/2026, seconde passe sur les longueurs (`tools/lots/longueurs-2.json`) :
+  chaque question respectait la règle de 0,7 à 1,35, mais la vraie était presque
+  toujours un peu plus longue (87 % des expressions). Chiffres dans
+  `docs/audit-gameplay.md`, priorité 2. Règle pour la suite : dans un lot, la
+  vraie est la plus longue une fois sur deux.
+- Lot 18 (22/12/2026) : 114 questions,
+  21 expressions étrangères,
+  17 mots étrangers,
+  16 définitions, 15 plats, 12 anecdotes, 11 expressions, 9 coutumes, 8 métiers, 5 devises en français.
+  « Sauce cameline » écartée faute de page.
+  Écartés : l'explication par la carte gardée en main pour « se tenir à
+  carreau » (vraie hypothèse, elle ne peut pas servir de faux), « échaudeur »
+  (la page ne dit que « celui qui échaude »).
 
 ## Ajouter une question
 

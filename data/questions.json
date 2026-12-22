@@ -4631,5 +4631,757 @@
   "type": "plat",
   "vraie": "un beurre d'écrevisses pilées au mortier, monté dans une béchamel crémée, relevé de cognac",
   "source": "wikipedia:Sauce Nantua"
+ },
+ "gougnafier": {
+  "mot": "gougnafier",
+  "categorie": "n. m.",
+  "vraie": "Bon à rien, rustre.",
+  "source": "wiktionary:gougnafier"
+ },
+ "zoile": {
+  "mot": "zoïle",
+  "categorie": "n. m.",
+  "vraie": "Critique envieux et méchant.",
+  "source": "wiktionary:zoïle"
+ },
+ "lantiponner": {
+  "mot": "lantiponner",
+  "categorie": "v.",
+  "vraie": "Tenir des discours frivoles et importuns.",
+  "source": "wiktionary:lantiponner"
+ },
+ "nasarde": {
+  "mot": "nasarde",
+  "categorie": "n. f.",
+  "vraie": "Chiquenaude sur le nez.",
+  "source": "wiktionary:nasarde"
+ },
+ "hapax": {
+  "mot": "hapax",
+  "categorie": "n. m.",
+  "vraie": "Mot dont on ne connaît qu'un seul exemple.",
+  "source": "wiktionary:hapax"
+ },
+ "thuriferaire": {
+  "mot": "thuriféraire",
+  "categorie": "n. m.",
+  "vraie": "Clerc qui porte l'encensoir.",
+  "source": "wiktionary:thuriféraire"
+ },
+ "capilotade": {
+  "mot": "capilotade",
+  "categorie": "n. f.",
+  "vraie": "Ragoût de restes de viande.",
+  "source": "wiktionary:capilotade"
+ },
+ "clabauder": {
+  "mot": "clabauder",
+  "categorie": "v.",
+  "vraie": "Aboyer à tout bout de champ.",
+  "source": "wiktionary:clabauder"
+ },
+ "borborygme": {
+  "mot": "borborygme",
+  "categorie": "n. m.",
+  "vraie": "Gargouillement du ventre.",
+  "source": "wiktionary:borborygme"
+ },
+ "gobe-mouches": {
+  "mot": "gobe-mouches",
+  "categorie": "n. m.",
+  "vraie": "Homme qui croit sans examen tout ce qu'on lui dit.",
+  "source": "wiktionary:gobe-mouches"
+ },
+ "coruscant": {
+  "mot": "coruscant",
+  "categorie": "adj.",
+  "vraie": "Qui étincelle vivement.",
+  "source": "wiktionary:coruscant"
+ },
+ "valetudinaire": {
+  "mot": "valétudinaire",
+  "categorie": "adj.",
+  "vraie": "Qui est souvent malade.",
+  "source": "wiktionary:valétudinaire"
+ },
+ "ensuquer": {
+  "mot": "ensuquer",
+  "categorie": "v.",
+  "vraie": "Assommer d'un coup sur la tête.",
+  "source": "wiktionary:ensuquer"
+ },
+ "coquefredouille": {
+  "mot": "coquefredouille",
+  "categorie": "n. m.",
+  "vraie": "Pauvre diable un peu ridicule.",
+  "source": "wiktionary:coquefredouille"
+ },
+ "morigener": {
+  "mot": "morigéner",
+  "categorie": "v.",
+  "vraie": "Gronder avec un air de pédant.",
+  "source": "wiktionary:morigéner"
+ },
+ "sigisbee": {
+  "mot": "sigisbée",
+  "categorie": "n. m.",
+  "vraie": "Chevalier servant d'une dame mariée.",
+  "source": "wiktionary:sigisbée"
+ },
+ "coquetier": {
+  "mot": "coquetier",
+  "type": "metier",
+  "vraie": "Vendre des œufs et des volailles en gros.",
+  "source": "wiktionary:coquetier"
+ },
+ "layetier": {
+  "mot": "layetier",
+  "type": "metier",
+  "vraie": "Fabriquer des caisses en bois.",
+  "source": "wiktionary:layetier"
+ },
+ "caudataire": {
+  "mot": "caudataire",
+  "type": "metier",
+  "vraie": "Porter la traîne d'un cardinal.",
+  "source": "wiktionary:caudataire"
+ },
+ "eperonnier": {
+  "mot": "éperonnier",
+  "type": "metier",
+  "vraie": "Fabriquer et vendre des éperons.",
+  "source": "wiktionary:éperonnier"
+ },
+ "bahutier": {
+  "mot": "bahutier",
+  "type": "metier",
+  "vraie": "Fabriquer des coffres en bois.",
+  "source": "wiktionary:bahutier"
+ },
+ "epinglier": {
+  "mot": "épinglier",
+  "type": "metier",
+  "vraie": "Fabriquer et vendre des épingles.",
+  "source": "wiktionary:épinglier"
+ },
+ "dominotier": {
+  "mot": "dominotier",
+  "type": "metier",
+  "vraie": "Imprimer du papier marbré ou colorié.",
+  "source": "wiktionary:dominotier"
+ },
+ "vidangeur": {
+  "mot": "vidangeur",
+  "type": "metier",
+  "vraie": "Vider les fosses d'aisances.",
+  "source": "wiktionary:vidangeur"
+ },
+ "e-panneau": {
+  "mot": "tomber dans le panneau",
+  "type": "expression",
+  "vraie": "Le « panneau » était un filet tendu pour attraper le gibier.",
+  "source": "wiktionary:tomber dans le panneau"
+ },
+ "e-roses": {
+  "mot": "découvrir le pot aux roses",
+  "type": "expression",
+  "vraie": "Les dames cachaient des billets doux dans leur boîte à fard rose.",
+  "source": "wiktionary:découvrir le pot aux roses"
+ },
+ "e-rubis": {
+  "mot": "payer rubis sur l'ongle",
+  "type": "expression",
+  "vraie": "Le « rubis » était la dernière goutte de vin, que l'on léchait sur son ongle.",
+  "source": "wiktionary:rubis sur l’ongle"
+ },
+ "e-bourre": {
+  "mot": "être à la bourre",
+  "type": "expression",
+  "vraie": "L'expression vient d'un jeu de cartes, pour celui qui prenait du retard aux points.",
+  "source": "wiktionary:à la bourre"
+ },
+ "e-midi": {
+  "mot": "chercher midi à quatorze heures",
+  "type": "expression",
+  "vraie": "En Italie, on comptait les heures à partir du coucher du soleil.",
+  "source": "wiktionary:chercher midi à quatorze heures"
+ },
+ "e-blanc": {
+  "mot": "de but en blanc",
+  "type": "expression",
+  "vraie": "Les canonniers tiraient en ligne droite de la « butte » vers la cible blanche.",
+  "source": "wiktionary:de but en blanc"
+ },
+ "e-plat": {
+  "mot": "mettre les pieds dans le plat",
+  "type": "expression",
+  "vraie": "Le « plat » était une eau basse, dont on remuait la vase en marchant.",
+  "source": "wiktionary:mettre les pieds dans le plat"
+ },
+ "e-draps": {
+  "mot": "être dans de beaux draps",
+  "type": "expression",
+  "vraie": "Pour expier une faute, on devait se montrer vêtu de blanc.",
+  "source": "wiktionary:être dans de beaux draps"
+ },
+ "e-carreau": {
+  "mot": "se tenir à carreau",
+  "type": "expression",
+  "vraie": "On se mettait à l'abri des « carreaux », les flèches d'arbalète.",
+  "source": "wiktionary:se tenir à carreau"
+ },
+ "e-trentain": {
+  "mot": "se mettre sur son trente-et-un",
+  "type": "expression",
+  "vraie": "Le « trentain » était un drap de luxe, réservé aux beaux habits.",
+  "source": "wiktionary:se mettre sur son trente-et-un"
+ },
+ "e-potron": {
+  "mot": "dès potron-minet",
+  "type": "expression",
+  "vraie": "On disait « dès potron-jacquet », quand paraît le derrière de l'écureuil.",
+  "source": "wiktionary:dès potron-minet"
+ },
+ "i-geisterfahrer": {
+  "mot": "",
+  "type": "intraduisible",
+  "question": "En allemand, « Geisterfahrer » (conducteur fantôme) désigne…",
+  "vraie": "Un automobiliste qui roule à contresens.",
+  "source": "wiktionary-en:Geisterfahrer"
+ },
+ "i-eselsbrucke": {
+  "mot": "",
+  "type": "intraduisible",
+  "question": "En allemand, « Eselsbrücke » (pont aux ânes) désigne…",
+  "vraie": "Une astuce pour retenir quelque chose.",
+  "source": "wiktionary-en:Eselsbrücke"
+ },
+ "i-morgenmuffel": {
+  "mot": "",
+  "type": "intraduisible",
+  "question": "En allemand, « Morgenmuffel » désigne…",
+  "vraie": "Quelqu'un de grognon le matin.",
+  "source": "wiktionary-en:Morgenmuffel"
+ },
+ "i-zechpreller": {
+  "mot": "",
+  "type": "intraduisible",
+  "question": "En allemand, « Zechpreller » désigne…",
+  "vraie": "Un client qui part sans payer.",
+  "source": "wiktionary-en:Zechpreller"
+ },
+ "i-katzenjammer": {
+  "mot": "",
+  "type": "intraduisible",
+  "question": "En allemand, « Katzenjammer » (plainte des chats) désigne…",
+  "vraie": "Une bonne gueule de bois.",
+  "source": "wiktionary-en:Katzenjammer"
+ },
+ "i-kuddelmuddel": {
+  "mot": "",
+  "type": "intraduisible",
+  "question": "En allemand, « Kuddelmuddel » désigne…",
+  "vraie": "Un joyeux désordre.",
+  "source": "wiktionary-en:Kuddelmuddel"
+ },
+ "i-dreikasehoch": {
+  "mot": "",
+  "type": "intraduisible",
+  "question": "En allemand, « Dreikäsehoch » (haut de trois fromages) désigne…",
+  "vraie": "Un petit enfant, un bout de chou.",
+  "source": "wiktionary-en:Dreikäsehoch"
+ },
+ "i-sturmfrei": {
+  "mot": "",
+  "type": "intraduisible",
+  "question": "En allemand, « sturmfrei » (libre de tempête) se dit quand…",
+  "vraie": "On a la maison pour soi, sans les parents.",
+  "source": "wiktionary-en:sturmfrei"
+ },
+ "i-schilderwald": {
+  "mot": "",
+  "type": "intraduisible",
+  "question": "En allemand, « Schilderwald » désigne…",
+  "vraie": "Un endroit envahi de panneaux de signalisation.",
+  "source": "wiktionary-en:Schilderwald"
+ },
+ "i-turnbeutel": {
+  "mot": "",
+  "type": "intraduisible",
+  "question": "En allemand, « Turnbeutelvergesser » désigne…",
+  "vraie": "Un élève qui « oublie » exprès ses affaires de sport.",
+  "source": "wiktionary-en:Turnbeutelvergesser"
+ },
+ "i-uitbuiken": {
+  "mot": "",
+  "type": "intraduisible",
+  "question": "En néerlandais, « uitbuiken » signifie…",
+  "vraie": "Se reposer à table après un gros repas.",
+  "source": "wiktionary-en:uitbuiken"
+ },
+ "i-yakamoz": {
+  "mot": "",
+  "type": "intraduisible",
+  "question": "En turc, « yakamoz » désigne…",
+  "vraie": "La mer qui luit la nuit, grâce au plancton.",
+  "source": "wiktionary-en:yakamoz"
+ },
+ "i-mamihlapinatapai": {
+  "mot": "",
+  "type": "intraduisible",
+  "question": "En yagan, langue de la Terre de Feu, « mamihlapinatapai » désigne…",
+  "vraie": "Le moment où chacun attend que l'autre se lance.",
+  "source": "wiktionary-en:mamihlapinatapai"
+ },
+ "i-pantofolaio": {
+  "mot": "",
+  "type": "intraduisible",
+  "question": "En italien, « pantofolaio » désigne…",
+  "vraie": "Un casanier qui vit en pantoufles.",
+  "source": "wiktionary-en:pantofolaio"
+ },
+ "i-tocayo": {
+  "mot": "",
+  "type": "intraduisible",
+  "question": "En espagnol, « tocayo » désigne…",
+  "vraie": "Quelqu'un qui porte le même prénom que vous.",
+  "source": "wiktionary-en:tocayo"
+ },
+ "i-empalagar": {
+  "mot": "",
+  "type": "intraduisible",
+  "question": "En espagnol, « empalagar » se dit d'un aliment qui…",
+  "vraie": "Écœure à force d'être sucré.",
+  "source": "wiktionary-en:empalagar"
+ },
+ "i-poronkusema": {
+  "mot": "",
+  "type": "intraduisible",
+  "question": "En finnois, « poronkusema » désigne…",
+  "vraie": "La distance qu'un renne parcourt sans uriner.",
+  "source": "wiktionary-en:poronkusema"
+ },
+ "x-kater": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En allemand, « avoir un matou » veut dire…",
+  "vraie": "Avoir la gueule de bois.",
+  "source": "wiktionary-en:Kater"
+ },
+ "x-loffel": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En allemand, « rendre sa cuillère » veut dire…",
+  "vraie": "Passer l'arme à gauche.",
+  "source": "wiktionary-en:den Löffel abgeben"
+ },
+ "x-korb": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En allemand, « donner un panier à quelqu'un » veut dire…",
+  "vraie": "Refuser ses avances.",
+  "source": "wiktionary-en:Korb"
+ },
+ "x-ventana": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En espagnol, « jeter la maison par la fenêtre » veut dire…",
+  "vraie": "Dépenser sans compter.",
+  "source": "wiktionary-en:tirar la casa por la ventana"
+ },
+ "x-bottone": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En italien, « attacher un bouton » veut dire…",
+  "vraie": "Engager la conversation avec quelqu'un.",
+  "source": "wiktionary-en:attaccare bottone"
+ },
+ "x-polli": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En italien, « faire rire les poulets » veut dire…",
+  "vraie": "Être complètement ridicule.",
+  "source": "wiktionary-en:far ridere i polli"
+ },
+ "x-pero": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En italien, « tomber du poirier » veut dire…",
+  "vraie": "Être très surpris.",
+  "source": "wiktionary-en:cadere dal pero"
+ },
+ "x-mani": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En italien, « avoir les mains percées » veut dire…",
+  "vraie": "Gaspiller son argent.",
+  "source": "wiktionary-en:avere le mani bucate"
+ },
+ "x-picos": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En espagnol, « partir en pointes brunes » veut dire…",
+  "vraie": "Aller faire la fête.",
+  "source": "wiktionary-en:irse de picos pardos"
+ },
+ "x-saba": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En japonais, « compter les maquereaux » veut dire…",
+  "vraie": "Tricher sur les chiffres, comme son âge.",
+  "source": "wiktionary-en:鯖を読む"
+ },
+ "x-abura": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En japonais, « vendre de l'huile » veut dire…",
+  "vraie": "Perdre son temps à bavarder.",
+  "source": "wiktionary-en:油を売る"
+ },
+ "x-calamar": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En chinois, « faire sauter un calamar à la poêle » veut dire…",
+  "vraie": "Renvoyer un employé.",
+  "source": "wiktionary-en:炒魷魚"
+ },
+ "x-vinaigre": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En chinois, « manger du vinaigre » veut dire…",
+  "vraie": "Être jaloux en amour.",
+  "source": "wiktionary-en:吃醋"
+ },
+ "x-ecrevisse": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En russe, « quand l'écrevisse sifflera sur la montagne » veut dire…",
+  "vraie": "Aux calendes grecques.",
+  "source": "wiktionary-en:когда рак на горе свистнет"
+ },
+ "x-oursoreille": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En russe, « un ours lui a marché sur l'oreille » se dit de quelqu'un qui…",
+  "vraie": "Chante faux.",
+  "source": "wiktionary-en:медведь на ухо наступил"
+ },
+ "x-mouches": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En polonais, « avoir des mouches dans le nez » veut dire…",
+  "vraie": "Bouder.",
+  "source": "wiktionary-en:mieć muchy w nosie"
+ },
+ "x-poedel": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En allemand, « le noyau du caniche » désigne…",
+  "vraie": "Le fond du problème.",
+  "source": "wiktionary-en:des Pudels Kern"
+ },
+ "x-saucisse": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "Au Brésil, « remplir la saucisse » veut dire…",
+  "vraie": "Meubler pour gagner du temps.",
+  "source": "wiktionary-en:encher linguiça"
+ },
+ "x-skap": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En suédois, « faire dans l'armoire bleue » veut dire…",
+  "vraie": "Commettre une grosse gaffe.",
+  "source": "wiktionary-en:skita i det blåa skåpet"
+ },
+ "x-franse": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En néerlandais, travailler « avec le coup français » veut dire…",
+  "vraie": "Bâcler son travail.",
+  "source": "wiktionary-en:met de Franse slag"
+ },
+ "x-troispattes": {
+  "mot": "",
+  "type": "etrangere",
+  "question": "En espagnol, « chercher trois pattes au chat » veut dire…",
+  "vraie": "Compliquer les choses pour rien.",
+  "source": "wiktionary-en:buscarle tres pies al gato"
+ },
+ "m-crapaud": {
+  "mot": "Crapaud dans le trou",
+  "type": "plat",
+  "vraie": "saucisses cuites au four dans une pâte qui gonfle",
+  "source": "wikipedia:Toad in the hole"
+ },
+ "m-anges": {
+  "mot": "Anges à cheval",
+  "type": "plat",
+  "vraie": "huîtres grillées, roulées dans du lard",
+  "source": "wikipedia:Anges à cheval"
+ },
+ "m-etoiles": {
+  "mot": "Tourte regarde-étoiles",
+  "type": "plat",
+  "vraie": "tourte aux sardines, dont les têtes dépassent de la croûte",
+  "source": "wikipedia:Stargazy pie"
+ },
+ "m-haricot": {
+  "mot": "Haricot de mouton",
+  "type": "plat",
+  "vraie": "ragoût de mouton aux navets et aux oignons",
+  "source": "wikipedia:Haricot de mouton"
+ },
+ "m-oille": {
+  "mot": "Oille",
+  "type": "plat",
+  "vraie": "potée de plusieurs viandes, avec des légumes variés",
+  "source": "wikipedia:Oille"
+ },
+ "m-farcidure": {
+  "mot": "Farcidure",
+  "type": "plat",
+  "vraie": "boule de pommes de terre râpées, cuite à l'eau",
+  "source": "wikipedia:Farcidure"
+ },
+ "m-schnacka": {
+  "mot": "Fleischschnacka",
+  "type": "plat",
+  "vraie": "reste de pot-au-feu roulé dans des nouilles, puis tranché",
+  "source": "wikipedia:Fleischschnacka"
+ },
+ "m-falette": {
+  "mot": "Falette",
+  "type": "plat",
+  "vraie": "poitrine de veau farcie aux blettes et au lard",
+  "source": "wikipedia:Falette"
+ },
+ "m-manouls": {
+  "mot": "Manouls",
+  "type": "plat",
+  "vraie": "tripes de mouton, cuites sept heures au vin blanc",
+  "source": "wikipedia:Manouls"
+ },
+ "m-gribiche": {
+  "mot": "Sauce gribiche",
+  "type": "plat",
+  "vraie": "œufs durs émiettés, moutarde, huile, câpres et cornichons",
+  "source": "wikipedia:Sauce gribiche"
+ },
+ "m-marengo": {
+  "mot": "Poulet Marengo",
+  "type": "plat",
+  "vraie": "poulet sauté aux tomates et à l'ail, avec des écrevisses",
+  "source": "wikipedia:Poulet Marengo"
+ },
+ "m-orloff": {
+  "mot": "Veau Orloff",
+  "type": "plat",
+  "vraie": "rôti de veau tranché, garni d'oignons et de champignons",
+  "source": "wikipedia:Veau Orloff"
+ },
+ "m-aurore": {
+  "mot": "Oreiller de la Belle Aurore",
+  "type": "plat",
+  "vraie": "pâté en croûte carré, garni de gibiers variés",
+  "source": "wikipedia:Oreiller de la Belle Aurore"
+ },
+ "m-sang": {
+  "mot": "Canard au sang",
+  "type": "plat",
+  "vraie": "canard rôti, dont on presse la carcasse pour lier la sauce",
+  "source": "wikipedia:Canard à la presse"
+ },
+ "m-hypocras": {
+  "mot": "Hypocras",
+  "type": "plat",
+  "vraie": "vin sucré au miel, avec cannelle et gingembre",
+  "source": "wikipedia:Hypocras"
+ },
+ "d-morlaix": {
+  "mot": "Morlaix",
+  "type": "devise",
+  "vraie": "S'ils te mordent, mords-les",
+  "source": "wikipedia:Morlaix"
+ },
+ "d-briancon": {
+  "mot": "Briançon",
+  "type": "devise",
+  "vraie": "Petite ville, grand renom",
+  "source": "wikipedia:Briançon"
+ },
+ "d-metz": {
+  "mot": "Metz",
+  "type": "devise",
+  "vraie": "Si nous avons paix dedans, nous avons paix dehors",
+  "source": "wikipedia:Metz"
+ },
+ "d-rennes": {
+  "mot": "Rennes",
+  "type": "devise",
+  "vraie": "Vivre en intelligence",
+  "source": "wikipedia:Rennes"
+ },
+ "d-troyes": {
+  "mot": "Troyes",
+  "type": "devise",
+  "vraie": "Passavant le meillor",
+  "source": "wikipedia:Troyes"
+ },
+ "k-dyngus": {
+  "mot": "",
+  "type": "coutume",
+  "question": "Ici, le lundi de Pâques, les jeunes gens ___.",
+  "lieu": "Cracovie, Pologne",
+  "vraie": "aspergent d'eau les jeunes filles",
+  "source": "wikipedia:Śmigus-dyngus"
+ },
+ "k-berne": {
+  "mot": "",
+  "type": "coutume",
+  "question": "Ici, le quatrième lundi de novembre, on se presse au marché pour acheter ___.",
+  "lieu": "Berne, Suisse",
+  "vraie": "des tresses d'oignons",
+  "source": "wikipedia:Foire aux oignons de Berne"
+ },
+ "k-sumpango": {
+  "mot": "",
+  "type": "coutume",
+  "question": "Ici, à la Toussaint, on fait voler au-dessus du cimetière ___.",
+  "lieu": "Sumpango, Guatemala",
+  "vraie": "des cerfs-volants géants",
+  "source": "wikipedia:Sumpango"
+ },
+ "k-besta": {
+  "mot": "",
+  "type": "coutume",
+  "question": "Ici, chaque été, on rassemble des chevaux sauvages pour ___.",
+  "lieu": "Sabucedo, Espagne",
+  "vraie": "leur couper les crins",
+  "source": "wikipedia:Rapa das bestas"
+ },
+ "k-geneve": {
+  "mot": "",
+  "type": "coutume",
+  "question": "Ici, chaque mois de décembre, le plus jeune et le plus âgé brisent ensemble ___.",
+  "lieu": "Genève, Suisse",
+  "vraie": "une marmite en chocolat",
+  "source": "wikipedia:Escalade (Genève)"
+ },
+ "k-maibaum": {
+  "mot": "",
+  "type": "coutume",
+  "question": "Ici, au printemps, des villages voisins essaient de se voler ___.",
+  "lieu": "Bavière, Allemagne",
+  "vraie": "leur grand mât de mai",
+  "source": "wikipedia:Arbre de mai"
+ },
+ "k-pise": {
+  "mot": "",
+  "type": "coutume",
+  "question": "Ici, chaque mois de juin, deux moitiés de la ville s'affrontent sur un pont pour ___.",
+  "lieu": "Pise, Italie",
+  "vraie": "pousser un lourd chariot",
+  "source": "wikipedia:Gioco del Ponte"
+ },
+ "k-tanabata": {
+  "mot": "",
+  "type": "coutume",
+  "question": "Ici, chaque été, pour la fête des étoiles, on accroche aux bambous ___.",
+  "lieu": "Sendai, Japon",
+  "vraie": "des vœux écrits sur du papier",
+  "source": "wikipedia:Tanabata"
+ },
+ "k-gavle": {
+  "mot": "",
+  "type": "coutume",
+  "question": "Ici, avant chaque Noël, on dresse un bouc de paille géant, qui finit souvent ___.",
+  "lieu": "Gävle, Suède",
+  "vraie": "incendié par des inconnus",
+  "source": "wikipedia:Bouc de Gävle"
+ },
+ "a-crevette": {
+  "mot": "",
+  "type": "anecdote",
+  "question": "La crevette-pistolet assomme ses proies ___.",
+  "vraie": "avec une bulle qui claque",
+  "source": "wikipedia:Crevette-pistolet"
+ },
+ "a-grenouille": {
+  "mot": "",
+  "type": "anecdote",
+  "question": "En hiver, la grenouille des bois d'Amérique ___.",
+  "vraie": "gèle, le cœur arrêté",
+  "source": "wikipedia:Grenouille des bois"
+ },
+ "a-norton": {
+  "mot": "",
+  "type": "anecdote",
+  "question": "En 1859, à San Francisco, Joshua Norton, un homme ruiné, s'est proclamé ___.",
+  "vraie": "empereur des États-Unis",
+  "source": "wikipedia:Joshua Norton"
+ },
+ "a-pigeon": {
+  "mot": "",
+  "type": "anecdote",
+  "question": "Pendant la Seconde Guerre mondiale, un savant américain voulait faire guider les bombes par ___.",
+  "vraie": "des pigeons",
+  "source": "wikipedia:Projet Pigeon"
+ },
+ "a-velcro": {
+  "mot": "",
+  "type": "anecdote",
+  "question": "L'inventeur du Velcro a eu son idée en ___.",
+  "vraie": "retirant des fruits piquants des poils de son chien",
+  "source": "wikipedia:Velcro"
+ },
+ "a-menure": {
+  "mot": "",
+  "type": "anecdote",
+  "question": "L'oiseau-lyre d'Australie est capable d'imiter ___.",
+  "vraie": "le bruit d'une tronçonneuse",
+  "source": "wikipedia:Ménure superbe"
+ },
+ "a-elephant": {
+  "mot": "",
+  "type": "anecdote",
+  "question": "Pour affoler les éléphants de guerre, les Romains lâchaient sur eux ___.",
+  "vraie": "des porcs en feu",
+  "source": "wikipedia:Éléphant de guerre"
+ },
+ "a-hippo": {
+  "mot": "",
+  "type": "anecdote",
+  "question": "Pour se protéger du soleil, l'hippopotame ___.",
+  "vraie": "sécrète une crème solaire rougeâtre",
+  "source": "wikipedia:Hippopotamidae"
+ },
+ "a-karansebes": {
+  "mot": "",
+  "type": "anecdote",
+  "question": "En 1788, à Karánsebes, l'armée autrichienne aurait été battue ___.",
+  "vraie": "par elle-même, dans le noir",
+  "source": "wikipedia:Bataille de Karánsebes"
+ },
+ "a-komodo": {
+  "mot": "",
+  "type": "anecdote",
+  "question": "Sans aucun mâle à proximité, la femelle du dragon de Komodo peut ___.",
+  "vraie": "quand même avoir des petits",
+  "source": "wikipedia:Dragon de Komodo"
+ },
+ "a-holothurie": {
+  "mot": "",
+  "type": "anecdote",
+  "question": "Attaqué, le concombre de mer se défend ___.",
+  "vraie": "en éjectant ses organes",
+  "source": "wikipedia:Holothurie"
+ },
+ "a-sam": {
+  "mot": "",
+  "type": "anecdote",
+  "question": "Le chat Sam, matelot de la Seconde Guerre mondiale, aurait survécu ___.",
+  "vraie": "à trois naufrages",
+  "source": "wikipedia:Sam l'insubmersible"
  }
 }

@@ -461,6 +461,22 @@ def test_la_vraie_ne_se_trahit_pas_par_sa_longueur():
     assert not hors, hors
 
 
+def test_la_plus_longue_ne_gagne_pas_dans_un_theme():
+    """Choisir toujours la réponse la plus longue gagne une fois sur deux environ, dans chaque thème
+    d'au moins 20 questions : 87 % pour les expressions avant le 22/12/2026 (docs/audit-gameplay.md)."""
+    from pathlib import Path
+    racine = Path(__file__).resolve().parent.parent
+    q = json.loads((racine / "data" / "questions.json").read_text())
+    points: dict = {}
+    for f in json.loads((racine / "data" / "faux-de-depart.json").read_text()):
+        vraie, faux = len(q[f["mot"]]["vraie"]), len(f["texte"])
+        points.setdefault(q[f["mot"]].get("type", "definition"), []).append(
+            1 if vraie > faux else 0.5 if vraie == faux else 0)
+    hors = {t: round(sum(p) / len(p), 2) for t, p in points.items()
+            if len(p) >= 60 and not 0.38 <= sum(p) / len(p) <= 0.62}
+    assert not hors, hors
+
+
 def test_duel_juge_par_le_serveur(client):
     """Triche par lecture du réseau (docs/audit.md) : la page ne reçoit ni la vraie réponse ni le
     texte des faux d'autrui d'une question non jouée ; le serveur distribue le duel, garde la donne

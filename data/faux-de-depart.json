@@ -9613,5 +9613,1715 @@
   "id": "t-m-nantua-3",
   "mot": "m-nantua",
   "texte": "un coulis de cresson blanchi, monté au beurre noisette, relevé d'un trait de vinaigre de cidre"
+ },
+ {
+  "id": "t-gougnafier-1",
+  "mot": "gougnafier",
+  "texte": "Mangeur de gaufres."
+ },
+ {
+  "id": "t-gougnafier-2",
+  "mot": "gougnafier",
+  "texte": "Petit gant de cuisine."
+ },
+ {
+  "id": "t-gougnafier-3",
+  "mot": "gougnafier",
+  "texte": "Fabricant de gonds."
+ },
+ {
+  "id": "t-zoile-1",
+  "mot": "zoile",
+  "texte": "Petit singe des forêts d'Afrique."
+ },
+ {
+  "id": "t-zoile-2",
+  "mot": "zoile",
+  "texte": "Voile triangulaire des boutres."
+ },
+ {
+  "id": "t-zoile-3",
+  "mot": "zoile",
+  "texte": "Moitié d'une olive dénoyautée."
+ },
+ {
+  "id": "t-lantiponner-1",
+  "mot": "lantiponner",
+  "texte": "Poncer un meuble avec une peau de requin."
+ },
+ {
+  "id": "t-lantiponner-2",
+  "mot": "lantiponner",
+  "texte": "Avancer à tâtons, une lanterne à la main."
+ },
+ {
+  "id": "t-lantiponner-3",
+  "mot": "lantiponner",
+  "texte": "Traverser un pont sur la pointe des pieds."
+ },
+ {
+  "id": "t-nasarde-1",
+  "mot": "nasarde",
+  "texte": "Sauce aux câpres et au vin."
+ },
+ {
+  "id": "t-nasarde-2",
+  "mot": "nasarde",
+  "texte": "Barque du lac de Côme."
+ },
+ {
+  "id": "t-nasarde-3",
+  "mot": "nasarde",
+  "texte": "Ronflement très sonore."
+ },
+ {
+  "id": "t-hapax-1",
+  "mot": "hapax",
+  "texte": "Bouclier rond des gladiateurs les plus lourds."
+ },
+ {
+  "id": "t-hapax-2",
+  "mot": "hapax",
+  "texte": "Sursaut que l'on a au moment de s'endormir."
+ },
+ {
+  "id": "t-hapax-3",
+  "mot": "hapax",
+  "texte": "Serment d'amitié échangé devant témoins."
+ },
+ {
+  "id": "t-thuriferaire-1",
+  "mot": "thuriferaire",
+  "texte": "Dompteur de taureaux sauvages."
+ },
+ {
+  "id": "t-thuriferaire-2",
+  "mot": "thuriferaire",
+  "texte": "Fabricant de tuiles vernissées."
+ },
+ {
+  "id": "t-thuriferaire-3",
+  "mot": "thuriferaire",
+  "texte": "Notaire chargé des testaments."
+ },
+ {
+  "id": "t-capilotade-1",
+  "mot": "capilotade",
+  "texte": "Coupe de cheveux au bol."
+ },
+ {
+  "id": "t-capilotade-2",
+  "mot": "capilotade",
+  "texte": "Reddition sans combattre."
+ },
+ {
+  "id": "t-capilotade-3",
+  "mot": "capilotade",
+  "texte": "Troupe de vieux capitaines."
+ },
+ {
+  "id": "t-clabauder-1",
+  "mot": "clabauder",
+  "texte": "Claquer des dents, grelotter."
+ },
+ {
+  "id": "t-clabauder-2",
+  "mot": "clabauder",
+  "texte": "Jeter ses sabots dans l'entrée."
+ },
+ {
+  "id": "t-clabauder-3",
+  "mot": "clabauder",
+  "texte": "Clouer le couvercle d'une caisse."
+ },
+ {
+  "id": "t-borborygme-1",
+  "mot": "borborygme",
+  "texte": "Bourdon des abbayes russes."
+ },
+ {
+  "id": "t-borborygme-2",
+  "mot": "borborygme",
+  "texte": "Énigme en vers rimés."
+ },
+ {
+  "id": "t-borborygme-3",
+  "mot": "borborygme",
+  "texte": "Boue noire des marais salants."
+ },
+ {
+  "id": "t-gobe-mouches-1",
+  "mot": "gobe-mouches",
+  "texte": "Élève qui dort la bouche ouverte au fond de la classe."
+ },
+ {
+  "id": "t-gobe-mouches-2",
+  "mot": "gobe-mouches",
+  "texte": "Cloche de verre posée sur les fromages l'été."
+ },
+ {
+  "id": "t-gobe-mouches-3",
+  "mot": "gobe-mouches",
+  "texte": "Chanteur de rue qui n'a presque plus de voix."
+ },
+ {
+  "id": "t-coruscant-1",
+  "mot": "coruscant",
+  "texte": "Qui court en zigzag, affolé."
+ },
+ {
+  "id": "t-coruscant-2",
+  "mot": "coruscant",
+  "texte": "Qui râpe la langue."
+ },
+ {
+  "id": "t-coruscant-3",
+  "mot": "coruscant",
+  "texte": "Qui a la peau tannée par le sel."
+ },
+ {
+  "id": "t-valetudinaire-1",
+  "mot": "valetudinaire",
+  "texte": "Qui sert à table en livrée."
+ },
+ {
+  "id": "t-valetudinaire-2",
+  "mot": "valetudinaire",
+  "texte": "Qui habite au fond d'une vallée."
+ },
+ {
+  "id": "t-valetudinaire-3",
+  "mot": "valetudinaire",
+  "texte": "Qui ment par politesse."
+ },
+ {
+  "id": "t-ensuquer-1",
+  "mot": "ensuquer",
+  "texte": "Enrober de sucre les amandes."
+ },
+ {
+  "id": "t-ensuquer-2",
+  "mot": "ensuquer",
+  "texte": "Tomber amoureux au premier regard."
+ },
+ {
+  "id": "t-ensuquer-3",
+  "mot": "ensuquer",
+  "texte": "Boucher une bouteille à la cire."
+ },
+ {
+  "id": "t-coquefredouille-1",
+  "mot": "coquefredouille",
+  "texte": "Omelette ratée qui colle à la poêle."
+ },
+ {
+  "id": "t-coquefredouille-2",
+  "mot": "coquefredouille",
+  "texte": "Coq battu dès le premier combat."
+ },
+ {
+  "id": "t-coquefredouille-3",
+  "mot": "coquefredouille",
+  "texte": "Chasseur qui rentre les mains vides."
+ },
+ {
+  "id": "t-morigener-1",
+  "mot": "morigener",
+  "texte": "Broyer du noir pendant des jours."
+ },
+ {
+  "id": "t-morigener-2",
+  "mot": "morigener",
+  "texte": "Élever des mûriers pour la soie."
+ },
+ {
+  "id": "t-morigener-3",
+  "mot": "morigener",
+  "texte": "Mourir de rire à un enterrement."
+ },
+ {
+  "id": "t-sigisbee-1",
+  "mot": "sigisbee",
+  "texte": "Petit sac brodé pour ranger l'éventail."
+ },
+ {
+  "id": "t-sigisbee-2",
+  "mot": "sigisbee",
+  "texte": "Vent chaud qui souffle sur Venise en août."
+ },
+ {
+  "id": "t-sigisbee-3",
+  "mot": "sigisbee",
+  "texte": "Gâteau de carnaval fourré à la crème."
+ },
+ {
+  "id": "t-coquetier-1",
+  "mot": "coquetier",
+  "texte": "Peindre des coqs sur les assiettes."
+ },
+ {
+  "id": "t-coquetier-2",
+  "mot": "coquetier",
+  "texte": "Sculpter des boutons dans les coquilles d'huîtres."
+ },
+ {
+  "id": "t-coquetier-3",
+  "mot": "coquetier",
+  "texte": "Fixer les coqs de cuivre sur les clochers."
+ },
+ {
+  "id": "t-layetier-1",
+  "mot": "layetier",
+  "texte": "Coudre la layette des princes."
+ },
+ {
+  "id": "t-layetier-2",
+  "mot": "layetier",
+  "texte": "Traire les ânesses à domicile."
+ },
+ {
+  "id": "t-layetier-3",
+  "mot": "layetier",
+  "texte": "Tracer des sentiers en forêt."
+ },
+ {
+  "id": "t-caudataire-1",
+  "mot": "caudataire",
+  "texte": "Tresser la queue des chevaux."
+ },
+ {
+  "id": "t-caudataire-2",
+  "mot": "caudataire",
+  "texte": "Goûter le vin de la messe."
+ },
+ {
+  "id": "t-caudataire-3",
+  "mot": "caudataire",
+  "texte": "Copier les codes de lois à la plume."
+ },
+ {
+  "id": "t-eperonnier-1",
+  "mot": "eperonnier",
+  "texte": "Dresser les coqs de combat."
+ },
+ {
+  "id": "t-eperonnier-2",
+  "mot": "eperonnier",
+  "texte": "Consolider les falaises qui s'effritent."
+ },
+ {
+  "id": "t-eperonnier-3",
+  "mot": "eperonnier",
+  "texte": "Réveiller les cavaliers à l'aube."
+ },
+ {
+  "id": "t-bahutier-1",
+  "mot": "bahutier",
+  "texte": "Surveiller les dortoirs des collèges."
+ },
+ {
+  "id": "t-bahutier-2",
+  "mot": "bahutier",
+  "texte": "Livrer l'eau à dos de baudet, porte à porte."
+ },
+ {
+  "id": "t-bahutier-3",
+  "mot": "bahutier",
+  "texte": "Conduire les chars à bœufs."
+ },
+ {
+  "id": "t-epinglier-1",
+  "mot": "epinglier",
+  "texte": "Afficher les condamnés sur la place."
+ },
+ {
+  "id": "t-epinglier-2",
+  "mot": "epinglier",
+  "texte": "Arracher les épines des roses."
+ },
+ {
+  "id": "t-epinglier-3",
+  "mot": "epinglier",
+  "texte": "Redresser les clous tordus des chantiers."
+ },
+ {
+  "id": "t-dominotier-1",
+  "mot": "dominotier",
+  "texte": "Sculpter des dominos en os de bœuf."
+ },
+ {
+  "id": "t-dominotier-2",
+  "mot": "dominotier",
+  "texte": "Coudre les capes à capuchon du carnaval."
+ },
+ {
+  "id": "t-dominotier-3",
+  "mot": "dominotier",
+  "texte": "Garder les domaines quand le seigneur voyage."
+ },
+ {
+  "id": "t-vidangeur-1",
+  "mot": "vidangeur",
+  "texte": "Transvaser le vin des tonneaux."
+ },
+ {
+  "id": "t-vidangeur-2",
+  "mot": "vidangeur",
+  "texte": "Assécher les étangs avant la pêche."
+ },
+ {
+  "id": "t-vidangeur-3",
+  "mot": "vidangeur",
+  "texte": "Purger les malades chaque printemps."
+ },
+ {
+  "id": "t-e-panneau-1",
+  "mot": "e-panneau",
+  "texte": "Le « panneau » était un décor de théâtre qui s'écroulait souvent."
+ },
+ {
+  "id": "t-e-panneau-2",
+  "mot": "e-panneau",
+  "texte": "Un « panneau » de bois cachait la trappe des oubliettes."
+ },
+ {
+  "id": "t-e-panneau-3",
+  "mot": "e-panneau",
+  "texte": "Les peintres tombaient de fatigue dans leurs « panneaux » frais."
+ },
+ {
+  "id": "t-e-roses-1",
+  "mot": "e-roses",
+  "texte": "Les moines cachaient leur eau-de-vie dans les vases de l'autel."
+ },
+ {
+  "id": "t-e-roses-2",
+  "mot": "e-roses",
+  "texte": "Un jardinier avait enterré l'or du roi sous un rosier de Versailles."
+ },
+ {
+  "id": "t-e-roses-3",
+  "mot": "e-roses",
+  "texte": "Les fleuristes cachaient sous des roses la viande de contrebande."
+ },
+ {
+  "id": "t-e-rubis-1",
+  "mot": "e-rubis",
+  "texte": "Les joailliers testaient un « rubis » en rayant leur ongle avec la pierre."
+ },
+ {
+  "id": "t-e-rubis-2",
+  "mot": "e-rubis",
+  "texte": "Une dame ruinée se peignait les ongles en rouge pour simuler des bagues."
+ },
+ {
+  "id": "t-e-rubis-3",
+  "mot": "e-rubis",
+  "texte": "Les usuriers marquaient d'une goutte de sang le pouce de leurs clients."
+ },
+ {
+  "id": "t-e-bourre-1",
+  "mot": "e-bourre",
+  "texte": "Un facteur nommé Bourre livrait le courrier avec deux jours de retard."
+ },
+ {
+  "id": "t-e-bourre-2",
+  "mot": "e-bourre",
+  "texte": "Les matelassiers livraient en retard quand la « bourre » de laine était mouillée."
+ },
+ {
+  "id": "t-e-bourre-3",
+  "mot": "e-bourre",
+  "texte": "Les gendarmes, dits « bourres », arrivaient toujours après la bataille."
+ },
+ {
+  "id": "t-e-midi-1",
+  "mot": "e-midi",
+  "texte": "Un horloger distrait avait peint quatorze heures sur son cadran."
+ },
+ {
+  "id": "t-e-midi-2",
+  "mot": "e-midi",
+  "texte": "Les marins ivres lisaient le cadran solaire à la lanterne, la nuit."
+ },
+ {
+  "id": "t-e-midi-3",
+  "mot": "e-midi",
+  "texte": "À la cour, le déjeuner de midi n'était servi qu'à quatorze heures."
+ },
+ {
+  "id": "t-e-blanc-1",
+  "mot": "e-blanc",
+  "texte": "Les notaires pressés faisaient signer des actes laissés en blanc."
+ },
+ {
+  "id": "t-e-blanc-2",
+  "mot": "e-blanc",
+  "texte": "Les joueurs de paume marquaient le but à la craie, sans prévenir l'adversaire."
+ },
+ {
+  "id": "t-e-blanc-3",
+  "mot": "e-blanc",
+  "texte": "Les peintres commençaient une toile blanche sans aucun dessin."
+ },
+ {
+  "id": "t-e-plat-1",
+  "mot": "e-plat",
+  "texte": "Un convive ivre avait dansé sur la table de Louis XV, en plein souper."
+ },
+ {
+  "id": "t-e-plat-2",
+  "mot": "e-plat",
+  "texte": "On foulait la choucroute pieds nus dans un grand « plat » de bois."
+ },
+ {
+  "id": "t-e-plat-3",
+  "mot": "e-plat",
+  "texte": "Les valets chauffaient leurs pieds dans les plats qui revenaient de table."
+ },
+ {
+  "id": "t-e-draps-1",
+  "mot": "e-draps",
+  "texte": "Les invités de marque dormaient dans les draps du dernier mort."
+ },
+ {
+  "id": "t-e-draps-2",
+  "mot": "e-draps",
+  "texte": "Les voleurs de linge étaient roulés dans leur butin."
+ },
+ {
+  "id": "t-e-draps-3",
+  "mot": "e-draps",
+  "texte": "Les débiteurs devaient vendre leurs draps de noces au marché."
+ },
+ {
+  "id": "t-e-carreau-1",
+  "mot": "e-carreau",
+  "texte": "Les écoliers punis restaient debout sur un seul carreau de la classe."
+ },
+ {
+  "id": "t-e-carreau-2",
+  "mot": "e-carreau",
+  "texte": "Les domestiques attendaient les ordres derrière la vitre de la cuisine."
+ },
+ {
+  "id": "t-e-carreau-3",
+  "mot": "e-carreau",
+  "texte": "Les vitriers ambulants marchaient à petits pas, leur verre sur le dos."
+ },
+ {
+  "id": "t-e-trentain-1",
+  "mot": "e-trentain",
+  "texte": "Un tailleur de la rue Royale numérotait ses plus belles robes jusqu'à 31."
+ },
+ {
+  "id": "t-e-trentain-2",
+  "mot": "e-trentain",
+  "texte": "La coiffure des mariées coûtait trente et un sous."
+ },
+ {
+  "id": "t-e-trentain-3",
+  "mot": "e-trentain",
+  "texte": "Le costume complet du dimanche comptait trente et un boutons."
+ },
+ {
+  "id": "t-e-potron-1",
+  "mot": "e-potron",
+  "texte": "« Minet » était le boulanger de Louis XIII, toujours le premier levé."
+ },
+ {
+  "id": "t-e-potron-2",
+  "mot": "e-potron",
+  "texte": "Le « potron » était le bol de lait que le chat réclamait au réveil."
+ },
+ {
+  "id": "t-e-potron-3",
+  "mot": "e-potron",
+  "texte": "Le « potron » était la première cloche du matin, dans les couvents."
+ },
+ {
+  "id": "t-i-geisterfahrer-1",
+  "mot": "i-geisterfahrer",
+  "texte": "Un chauffeur de corbillard en service."
+ },
+ {
+  "id": "t-i-geisterfahrer-2",
+  "mot": "i-geisterfahrer",
+  "texte": "Un cycliste sans lumière, la nuit."
+ },
+ {
+  "id": "t-i-geisterfahrer-3",
+  "mot": "i-geisterfahrer",
+  "texte": "Un passager clandestin dans un train de nuit."
+ },
+ {
+  "id": "t-i-eselsbrucke-1",
+  "mot": "i-eselsbrucke",
+  "texte": "Un raccourci qui fait perdre du temps."
+ },
+ {
+  "id": "t-i-eselsbrucke-2",
+  "mot": "i-eselsbrucke",
+  "texte": "Un village où personne ne s'arrête jamais."
+ },
+ {
+  "id": "t-i-eselsbrucke-3",
+  "mot": "i-eselsbrucke",
+  "texte": "Une excuse d'écolier que personne ne croit."
+ },
+ {
+  "id": "t-i-morgenmuffel-1",
+  "mot": "i-morgenmuffel",
+  "texte": "Une moufle oubliée dans un train."
+ },
+ {
+  "id": "t-i-morgenmuffel-2",
+  "mot": "i-morgenmuffel",
+  "texte": "Un petit pain encore tiède."
+ },
+ {
+  "id": "t-i-morgenmuffel-3",
+  "mot": "i-morgenmuffel",
+  "texte": "La trace de l'oreiller sur la joue, au réveil."
+ },
+ {
+  "id": "t-i-zechpreller-1",
+  "mot": "i-zechpreller",
+  "texte": "Un voisin qui frappe au plafond."
+ },
+ {
+  "id": "t-i-zechpreller-2",
+  "mot": "i-zechpreller",
+  "texte": "Un vendeur de tickets à la sauvette."
+ },
+ {
+  "id": "t-i-zechpreller-3",
+  "mot": "i-zechpreller",
+  "texte": "Un buveur qui raconte toujours la même histoire."
+ },
+ {
+  "id": "t-i-katzenjammer-1",
+  "mot": "i-katzenjammer",
+  "texte": "Un violon mal accordé."
+ },
+ {
+  "id": "t-i-katzenjammer-2",
+  "mot": "i-katzenjammer",
+  "texte": "Une dispute entre deux belles-mères."
+ },
+ {
+  "id": "t-i-katzenjammer-3",
+  "mot": "i-katzenjammer",
+  "texte": "Un rhume qui ne finit pas."
+ },
+ {
+  "id": "t-i-kuddelmuddel-1",
+  "mot": "i-kuddelmuddel",
+  "texte": "Un gros câlin collectif."
+ },
+ {
+  "id": "t-i-kuddelmuddel-2",
+  "mot": "i-kuddelmuddel",
+  "texte": "Une soupe de la veille."
+ },
+ {
+  "id": "t-i-kuddelmuddel-3",
+  "mot": "i-kuddelmuddel",
+  "texte": "Un secret mal gardé."
+ },
+ {
+  "id": "t-i-dreikasehoch-1",
+  "mot": "i-dreikasehoch",
+  "texte": "Un sandwich de randonneur, trop garni."
+ },
+ {
+  "id": "t-i-dreikasehoch-2",
+  "mot": "i-dreikasehoch",
+  "texte": "Un clocher de village très bas."
+ },
+ {
+  "id": "t-i-dreikasehoch-3",
+  "mot": "i-dreikasehoch",
+  "texte": "Un vantard qui se hausse sur la pointe des pieds."
+ },
+ {
+  "id": "t-i-sturmfrei-1",
+  "mot": "i-sturmfrei",
+  "texte": "On rentre du travail avant la pluie."
+ },
+ {
+  "id": "t-i-sturmfrei-2",
+  "mot": "i-sturmfrei",
+  "texte": "On garde son calme pendant une dispute de famille."
+ },
+ {
+  "id": "t-i-sturmfrei-3",
+  "mot": "i-sturmfrei",
+  "texte": "On prend la mer sans une ride sur l'eau."
+ },
+ {
+  "id": "t-i-schilderwald-1",
+  "mot": "i-schilderwald",
+  "texte": "Une forêt où l'on se perd à chaque promenade."
+ },
+ {
+  "id": "t-i-schilderwald-2",
+  "mot": "i-schilderwald",
+  "texte": "Une vitrine couverte de petites annonces."
+ },
+ {
+  "id": "t-i-schilderwald-3",
+  "mot": "i-schilderwald",
+  "texte": "Un salon rempli de portraits d'ancêtres au regard sévère."
+ },
+ {
+  "id": "t-i-turnbeutel-1",
+  "mot": "i-turnbeutel",
+  "texte": "Un père qui rate toujours les matchs de son fils."
+ },
+ {
+  "id": "t-i-turnbeutel-2",
+  "mot": "i-turnbeutel",
+  "texte": "Un sportif du dimanche qui ne vient qu'au vestiaire."
+ },
+ {
+  "id": "t-i-turnbeutel-3",
+  "mot": "i-turnbeutel",
+  "texte": "Un gymnaste qui salue avant d'avoir fini."
+ },
+ {
+  "id": "t-i-uitbuiken-1",
+  "mot": "i-uitbuiken",
+  "texte": "Rentrer le ventre devant un photographe."
+ },
+ {
+  "id": "t-i-uitbuiken-2",
+  "mot": "i-uitbuiken",
+  "texte": "Déboutonner son manteau dès l'entrée du restaurant."
+ },
+ {
+  "id": "t-i-uitbuiken-3",
+  "mot": "i-uitbuiken",
+  "texte": "Sortir les poubelles en pyjama."
+ },
+ {
+  "id": "t-i-yakamoz-1",
+  "mot": "i-yakamoz",
+  "texte": "Le premier thé du matin, bu face au Bosphore."
+ },
+ {
+  "id": "t-i-yakamoz-2",
+  "mot": "i-yakamoz",
+  "texte": "Le cri des vendeurs de pain au sésame."
+ },
+ {
+  "id": "t-i-yakamoz-3",
+  "mot": "i-yakamoz",
+  "texte": "La brume qui cache les minarets à l'aube."
+ },
+ {
+  "id": "t-i-mamihlapinatapai-1",
+  "mot": "i-mamihlapinatapai",
+  "texte": "Le silence qui suit la chute d'un glacier dans la mer."
+ },
+ {
+  "id": "t-i-mamihlapinatapai-2",
+  "mot": "i-mamihlapinatapai",
+  "texte": "La peur de réveiller un phoque endormi."
+ },
+ {
+  "id": "t-i-mamihlapinatapai-3",
+  "mot": "i-mamihlapinatapai",
+  "texte": "La dernière braise, que chacun surveille à tour de rôle."
+ },
+ {
+  "id": "t-i-pantofolaio-1",
+  "mot": "i-pantofolaio",
+  "texte": "Un chanteur qui fausse sous la douche."
+ },
+ {
+  "id": "t-i-pantofolaio-2",
+  "mot": "i-pantofolaio",
+  "texte": "Un serveur qui traîne les pieds."
+ },
+ {
+  "id": "t-i-pantofolaio-3",
+  "mot": "i-pantofolaio",
+  "texte": "Un chien qui dort sur les chaussures de son maître."
+ },
+ {
+  "id": "t-i-tocayo-1",
+  "mot": "i-tocayo",
+  "texte": "Un ami qui parle toujours à votre place."
+ },
+ {
+  "id": "t-i-tocayo-2",
+  "mot": "i-tocayo",
+  "texte": "Un cousin que l'on ne voit qu'aux mariages."
+ },
+ {
+  "id": "t-i-tocayo-3",
+  "mot": "i-tocayo",
+  "texte": "Un voisin de table bavard, dans un banquet."
+ },
+ {
+  "id": "t-i-empalagar-1",
+  "mot": "i-empalagar",
+  "texte": "Colle au fond de la casserole."
+ },
+ {
+  "id": "t-i-empalagar-2",
+  "mot": "i-empalagar",
+  "texte": "Change de goût en refroidissant."
+ },
+ {
+  "id": "t-i-empalagar-3",
+  "mot": "i-empalagar",
+  "texte": "Laisse des miettes dans la barbe."
+ },
+ {
+  "id": "t-i-poronkusema-1",
+  "mot": "i-poronkusema",
+  "texte": "Le bruit de la neige sous des bottes neuves."
+ },
+ {
+  "id": "t-i-poronkusema-2",
+  "mot": "i-poronkusema",
+  "texte": "La nuit la plus longue de l'année, passée au sauna."
+ },
+ {
+  "id": "t-i-poronkusema-3",
+  "mot": "i-poronkusema",
+  "texte": "La part du repas laissée aux lutins de la grange."
+ },
+ {
+  "id": "t-x-kater-1",
+  "mot": "x-kater",
+  "texte": "Avoir un chat dans la gorge."
+ },
+ {
+  "id": "t-x-kater-2",
+  "mot": "x-kater",
+  "texte": "Avoir un amant caché."
+ },
+ {
+  "id": "t-x-kater-3",
+  "mot": "x-kater",
+  "texte": "Avoir peur de rentrer chez soi, la nuit."
+ },
+ {
+  "id": "t-x-loffel-1",
+  "mot": "x-loffel",
+  "texte": "Se marier sur le tard."
+ },
+ {
+  "id": "t-x-loffel-2",
+  "mot": "x-loffel",
+  "texte": "Perdre tout son argent."
+ },
+ {
+  "id": "t-x-loffel-3",
+  "mot": "x-loffel",
+  "texte": "Se mettre à la diète."
+ },
+ {
+  "id": "t-x-korb-1",
+  "mot": "x-korb",
+  "texte": "Lui confier un secret."
+ },
+ {
+  "id": "t-x-korb-2",
+  "mot": "x-korb",
+  "texte": "L'inviter à un pique-nique."
+ },
+ {
+  "id": "t-x-korb-3",
+  "mot": "x-korb",
+  "texte": "Le mettre à la porte."
+ },
+ {
+  "id": "t-x-ventana-1",
+  "mot": "x-ventana",
+  "texte": "Se fâcher avec toute sa famille."
+ },
+ {
+  "id": "t-x-ventana-2",
+  "mot": "x-ventana",
+  "texte": "Faire le grand ménage."
+ },
+ {
+  "id": "t-x-ventana-3",
+  "mot": "x-ventana",
+  "texte": "Partir sans laisser d'adresse."
+ },
+ {
+  "id": "t-x-bottone-1",
+  "mot": "x-bottone",
+  "texte": "Demander la main d'une jeune fille."
+ },
+ {
+  "id": "t-x-bottone-2",
+  "mot": "x-bottone",
+  "texte": "Réparer une erreur au dernier moment."
+ },
+ {
+  "id": "t-x-bottone-3",
+  "mot": "x-bottone",
+  "texte": "Se mettre au travail sans attendre."
+ },
+ {
+  "id": "t-x-polli-1",
+  "mot": "x-polli",
+  "texte": "Chanter dès le lever du jour."
+ },
+ {
+  "id": "t-x-polli-2",
+  "mot": "x-polli",
+  "texte": "Travailler pour des clopinettes."
+ },
+ {
+  "id": "t-x-polli-3",
+  "mot": "x-polli",
+  "texte": "Raconter une blague dans un silence de mort."
+ },
+ {
+  "id": "t-x-pero-1",
+  "mot": "x-pero",
+  "texte": "Rater son mariage."
+ },
+ {
+  "id": "t-x-pero-2",
+  "mot": "x-pero",
+  "texte": "Arriver à maturité."
+ },
+ {
+  "id": "t-x-pero-3",
+  "mot": "x-pero",
+  "texte": "Perdre son accent de la campagne."
+ },
+ {
+  "id": "t-x-mani-1",
+  "mot": "x-mani",
+  "texte": "Faire tomber les assiettes."
+ },
+ {
+  "id": "t-x-mani-2",
+  "mot": "x-mani",
+  "texte": "Se blesser en cousant."
+ },
+ {
+  "id": "t-x-mani-3",
+  "mot": "x-mani",
+  "texte": "Rater toutes ses sauces."
+ },
+ {
+  "id": "t-x-picos-1",
+  "mot": "x-picos",
+  "texte": "Se perdre en montagne."
+ },
+ {
+  "id": "t-x-picos-2",
+  "mot": "x-picos",
+  "texte": "Quitter la table avant le dessert."
+ },
+ {
+  "id": "t-x-picos-3",
+  "mot": "x-picos",
+  "texte": "Bronzer trop vite."
+ },
+ {
+  "id": "t-x-saba-1",
+  "mot": "x-saba",
+  "texte": "S'endormir en plein après-midi."
+ },
+ {
+  "id": "t-x-saba-2",
+  "mot": "x-saba",
+  "texte": "Attendre longtemps au restaurant."
+ },
+ {
+  "id": "t-x-saba-3",
+  "mot": "x-saba",
+  "texte": "Se vanter d'une pêche que l'on n'a pas faite."
+ },
+ {
+  "id": "t-x-abura-1",
+  "mot": "x-abura",
+  "texte": "Flatter son patron."
+ },
+ {
+  "id": "t-x-abura-2",
+  "mot": "x-abura",
+  "texte": "Mettre de l'ambiance dans une dispute."
+ },
+ {
+  "id": "t-x-abura-3",
+  "mot": "x-abura",
+  "texte": "Glisser d'un sujet à l'autre."
+ },
+ {
+  "id": "t-x-calamar-1",
+  "mot": "x-calamar",
+  "texte": "Inviter sa belle-mère."
+ },
+ {
+  "id": "t-x-calamar-2",
+  "mot": "x-calamar",
+  "texte": "Se ridiculiser en public."
+ },
+ {
+  "id": "t-x-calamar-3",
+  "mot": "x-calamar",
+  "texte": "Cuisiner à la va-vite."
+ },
+ {
+  "id": "t-x-vinaigre-1",
+  "mot": "x-vinaigre",
+  "texte": "Avaler une critique."
+ },
+ {
+  "id": "t-x-vinaigre-2",
+  "mot": "x-vinaigre",
+  "texte": "Avoir le vin triste."
+ },
+ {
+  "id": "t-x-vinaigre-3",
+  "mot": "x-vinaigre",
+  "texte": "Se mettre au régime."
+ },
+ {
+  "id": "t-x-ecrevisse-1",
+  "mot": "x-ecrevisse",
+  "texte": "Une fois par siècle."
+ },
+ {
+  "id": "t-x-ecrevisse-2",
+  "mot": "x-ecrevisse",
+  "texte": "Dès que tu seras prêt."
+ },
+ {
+  "id": "t-x-ecrevisse-3",
+  "mot": "x-ecrevisse",
+  "texte": "Au premier jour du printemps."
+ },
+ {
+  "id": "t-x-oursoreille-1",
+  "mot": "x-oursoreille",
+  "texte": "Ronfle fort."
+ },
+ {
+  "id": "t-x-oursoreille-2",
+  "mot": "x-oursoreille",
+  "texte": "N'obéit jamais."
+ },
+ {
+  "id": "t-x-oursoreille-3",
+  "mot": "x-oursoreille",
+  "texte": "Dort trop."
+ },
+ {
+  "id": "t-x-mouches-1",
+  "mot": "x-mouches",
+  "texte": "Mentir."
+ },
+ {
+  "id": "t-x-mouches-2",
+  "mot": "x-mouches",
+  "texte": "Ronfler."
+ },
+ {
+  "id": "t-x-mouches-3",
+  "mot": "x-mouches",
+  "texte": "Loucher un peu."
+ },
+ {
+  "id": "t-x-poedel-1",
+  "mot": "x-poedel",
+  "texte": "Un chien trop gâté."
+ },
+ {
+  "id": "t-x-poedel-2",
+  "mot": "x-poedel",
+  "texte": "Une excuse ridicule."
+ },
+ {
+  "id": "t-x-poedel-3",
+  "mot": "x-poedel",
+  "texte": "Le plus petit de la famille."
+ },
+ {
+  "id": "t-x-saucisse-1",
+  "mot": "x-saucisse",
+  "texte": "Manger deux fois du dessert."
+ },
+ {
+  "id": "t-x-saucisse-2",
+  "mot": "x-saucisse",
+  "texte": "Serrer ses amis dans une voiture."
+ },
+ {
+  "id": "t-x-saucisse-3",
+  "mot": "x-saucisse",
+  "texte": "Mettre de l'argent de côté."
+ },
+ {
+  "id": "t-x-skap-1",
+  "mot": "x-skap",
+  "texte": "Ranger ses affaires n'importe comment."
+ },
+ {
+  "id": "t-x-skap-2",
+  "mot": "x-skap",
+  "texte": "Garder un secret de famille."
+ },
+ {
+  "id": "t-x-skap-3",
+  "mot": "x-skap",
+  "texte": "Dormir chez les voisins."
+ },
+ {
+  "id": "t-x-franse-1",
+  "mot": "x-franse",
+  "texte": "Travailler en chantant."
+ },
+ {
+  "id": "t-x-franse-2",
+  "mot": "x-franse",
+  "texte": "Faire une longue pause à midi."
+ },
+ {
+  "id": "t-x-franse-3",
+  "mot": "x-franse",
+  "texte": "Soigner la présentation."
+ },
+ {
+  "id": "t-x-troispattes-1",
+  "mot": "x-troispattes",
+  "texte": "Marcher sur un pied après une chute."
+ },
+ {
+  "id": "t-x-troispattes-2",
+  "mot": "x-troispattes",
+  "texte": "Croire tous les mensonges."
+ },
+ {
+  "id": "t-x-troispattes-3",
+  "mot": "x-troispattes",
+  "texte": "Demander un service à un ingrat."
+ },
+ {
+  "id": "t-m-crapaud-1",
+  "mot": "m-crapaud",
+  "texte": "cuisses de grenouille cachées dans un pain creusé"
+ },
+ {
+  "id": "t-m-crapaud-2",
+  "mot": "m-crapaud",
+  "texte": "champignon farci au foie, servi dans un nid de purée"
+ },
+ {
+  "id": "t-m-crapaud-3",
+  "mot": "m-crapaud",
+  "texte": "œuf cassé au milieu d'une tranche de jambon"
+ },
+ {
+  "id": "t-m-anges-1",
+  "mot": "m-anges",
+  "texte": "blancs d'œufs en neige sur du bœuf séché"
+ },
+ {
+  "id": "t-m-anges-2",
+  "mot": "m-anges",
+  "texte": "ailes de poulet posées sur un pain au miel"
+ },
+ {
+  "id": "t-m-anges-3",
+  "mot": "m-anges",
+  "texte": "asperges blanches couchées sur du jambon"
+ },
+ {
+  "id": "t-m-etoiles-1",
+  "mot": "m-etoiles",
+  "texte": "tourte aux œufs entiers, percée de trous en forme d'étoiles"
+ },
+ {
+  "id": "t-m-etoiles-2",
+  "mot": "m-etoiles",
+  "texte": "tourte au fromage bleu, mangée dehors la nuit de Noël"
+ },
+ {
+  "id": "t-m-etoiles-3",
+  "mot": "m-etoiles",
+  "texte": "tourte d'anguille, coiffée d'une étoile de mer en pâte"
+ },
+ {
+  "id": "t-m-haricot-1",
+  "mot": "m-haricot",
+  "texte": "épaule de mouton farcie de haricots blancs et cousue avec du fil"
+ },
+ {
+  "id": "t-m-haricot-2",
+  "mot": "m-haricot",
+  "texte": "rognons de mouton taillés en forme de haricot, sauce au vin"
+ },
+ {
+  "id": "t-m-haricot-3",
+  "mot": "m-haricot",
+  "texte": "queues de mouton liées en botte, comme des haricots verts"
+ },
+ {
+  "id": "t-m-oille-1",
+  "mot": "m-oille",
+  "texte": "oie bouillie, puis rôtie dans son propre duvet"
+ },
+ {
+  "id": "t-m-oille-2",
+  "mot": "m-oille",
+  "texte": "fromage blanc à l'huile de noix et au pain rassis"
+ },
+ {
+  "id": "t-m-oille-3",
+  "mot": "m-oille",
+  "texte": "oreilles de porc et ail confit, en gelée"
+ },
+ {
+  "id": "t-m-farcidure-1",
+  "mot": "m-farcidure",
+  "texte": "pain dur farci d'ail et de couenne, frit au saindoux"
+ },
+ {
+  "id": "t-m-farcidure-2",
+  "mot": "m-farcidure",
+  "texte": "chou farci de châtaignes, puis séché au grenier"
+ },
+ {
+  "id": "t-m-farcidure-3",
+  "mot": "m-farcidure",
+  "texte": "galette de sarrasin fourrée aux orties"
+ },
+ {
+  "id": "t-m-schnacka-1",
+  "mot": "m-schnacka",
+  "texte": "escargots au beurre, cachés dans une boulette de viande"
+ },
+ {
+  "id": "t-m-schnacka-2",
+  "mot": "m-schnacka",
+  "texte": "jambon fumé au foin, coupé en très fines spirales"
+ },
+ {
+  "id": "t-m-schnacka-3",
+  "mot": "m-schnacka",
+  "texte": "saucisse au cumin, enroulée autour d'un bâton de sapin"
+ },
+ {
+  "id": "t-m-falette-1",
+  "mot": "m-falette",
+  "texte": "fromage frais battu à l'ail, étalé sur une ardoise chaude"
+ },
+ {
+  "id": "t-m-falette-2",
+  "mot": "m-falette",
+  "texte": "galette de farine de châtaigne, au lard et au miel"
+ },
+ {
+  "id": "t-m-falette-3",
+  "mot": "m-falette",
+  "texte": "foie d'agneau haché, cuit sous la cendre dans une feuille de chou"
+ },
+ {
+  "id": "t-m-manouls-1",
+  "mot": "m-manouls",
+  "texte": "moules de rivière au beurre, servies dans un sabot"
+ },
+ {
+  "id": "t-m-manouls-2",
+  "mot": "m-manouls",
+  "texte": "mains de porc grillées à la moutarde et aux noix"
+ },
+ {
+  "id": "t-m-manouls-3",
+  "mot": "m-manouls",
+  "texte": "merles rôtis en brochette, sur du pain trempé"
+ },
+ {
+  "id": "t-m-gribiche-1",
+  "mot": "m-gribiche",
+  "texte": "vin blanc réduit, échalotes, crème et foie de lotte"
+ },
+ {
+  "id": "t-m-gribiche-2",
+  "mot": "m-gribiche",
+  "texte": "gras de rôti, vinaigre, pain grillé et anchois pilés"
+ },
+ {
+  "id": "t-m-gribiche-3",
+  "mot": "m-gribiche",
+  "texte": "oseille fondue, moelle de bœuf, ail et noix râpée"
+ },
+ {
+  "id": "t-m-marengo-1",
+  "mot": "m-marengo",
+  "texte": "poulet bouilli dans du café turc, avec des dattes"
+ },
+ {
+  "id": "t-m-marengo-2",
+  "mot": "m-marengo",
+  "texte": "poulet cuit dans un casque, avec du lard et des lentilles"
+ },
+ {
+  "id": "t-m-marengo-3",
+  "mot": "m-marengo",
+  "texte": "poulet farci de marrons et arrosé de vin de Marsala"
+ },
+ {
+  "id": "t-m-orloff-1",
+  "mot": "m-orloff",
+  "texte": "tête de veau au raifort, couverte de caviar et de crème aigre"
+ },
+ {
+  "id": "t-m-orloff-2",
+  "mot": "m-orloff",
+  "texte": "épaule de veau cuite à la vodka, sous une croûte de seigle"
+ },
+ {
+  "id": "t-m-orloff-3",
+  "mot": "m-orloff",
+  "texte": "foie de veau haché, roulé dans du chou rouge et des airelles"
+ },
+ {
+  "id": "t-m-aurore-1",
+  "mot": "m-aurore",
+  "texte": "matelas de crêpes aux abricots, sous un drap de meringue"
+ },
+ {
+  "id": "t-m-aurore-2",
+  "mot": "m-aurore",
+  "texte": "brioche moelleuse fourrée de crème rose, servie au lit"
+ },
+ {
+  "id": "t-m-aurore-3",
+  "mot": "m-aurore",
+  "texte": "omelette soufflée à la fleur d'oranger, pliée en quatre"
+ },
+ {
+  "id": "t-m-sang-1",
+  "mot": "m-sang",
+  "texte": "canard teint en rouge au jus de betterave"
+ },
+ {
+  "id": "t-m-sang-2",
+  "mot": "m-sang",
+  "texte": "canard cuit dans un boudin noir, puis flambé au cassis"
+ },
+ {
+  "id": "t-m-sang-3",
+  "mot": "m-sang",
+  "texte": "canard cru, saisi à table sur une pierre brûlante"
+ },
+ {
+  "id": "t-m-hypocras-1",
+  "mot": "m-hypocras",
+  "texte": "bouillon de vipère aux herbes, servi aux malades"
+ },
+ {
+  "id": "t-m-hypocras-2",
+  "mot": "m-hypocras",
+  "texte": "foie d'oie écrasé dans du lait d'amande et du sel"
+ },
+ {
+  "id": "t-m-hypocras-3",
+  "mot": "m-hypocras",
+  "texte": "lait caillé aux œufs battus et à la moutarde"
+ },
+ {
+  "id": "t-d-morlaix-1",
+  "mot": "d-morlaix",
+  "texte": "Qui trop crie ne mord"
+ },
+ {
+  "id": "t-d-morlaix-2",
+  "mot": "d-morlaix",
+  "texte": "Bretons d'abord, marins toujours"
+ },
+ {
+  "id": "t-d-morlaix-3",
+  "mot": "d-morlaix",
+  "texte": "Mieux vaut l'Anglais dehors"
+ },
+ {
+  "id": "t-d-briancon-1",
+  "mot": "d-briancon",
+  "texte": "Haut perchée, jamais prise"
+ },
+ {
+  "id": "t-d-briancon-2",
+  "mot": "d-briancon",
+  "texte": "Froid dehors, cœur dedans"
+ },
+ {
+  "id": "t-d-briancon-3",
+  "mot": "d-briancon",
+  "texte": "Plus près du ciel que du roi"
+ },
+ {
+  "id": "t-d-metz-1",
+  "mot": "d-metz",
+  "texte": "Qui frappe à ma porte y laisse son épée"
+ },
+ {
+  "id": "t-d-metz-2",
+  "mot": "d-metz",
+  "texte": "Ni au roi, ni à l'empereur, mais à nous seuls"
+ },
+ {
+  "id": "t-d-metz-3",
+  "mot": "d-metz",
+  "texte": "Trois murs, sept portes et pas une clef pour l'ennemi"
+ },
+ {
+  "id": "t-d-rennes-1",
+  "mot": "d-rennes",
+  "texte": "Droit devant, sans plier"
+ },
+ {
+  "id": "t-d-rennes-2",
+  "mot": "d-rennes",
+  "texte": "Brûlée, jamais vaincue"
+ },
+ {
+  "id": "t-d-rennes-3",
+  "mot": "d-rennes",
+  "texte": "Deux fleuves, un seul cœur"
+ },
+ {
+  "id": "t-d-troyes-1",
+  "mot": "d-troyes",
+  "texte": "Foire faite, foi tenue"
+ },
+ {
+  "id": "t-d-troyes-2",
+  "mot": "d-troyes",
+  "texte": "Drap franc et juste poids"
+ },
+ {
+  "id": "t-d-troyes-3",
+  "mot": "d-troyes",
+  "texte": "Champagne d'abord"
+ },
+ {
+  "id": "t-k-dyngus-1",
+  "mot": "k-dyngus",
+  "texte": "échangent leurs chaussures à la messe"
+ },
+ {
+  "id": "t-k-dyngus-2",
+  "mot": "k-dyngus",
+  "texte": "volent les œufs du curé en plein sermon"
+ },
+ {
+  "id": "t-k-dyngus-3",
+  "mot": "k-dyngus",
+  "texte": "enterrent un hareng devant l'église"
+ },
+ {
+  "id": "t-k-berne-1",
+  "mot": "k-berne",
+  "texte": "des cloches en chocolat"
+ },
+ {
+  "id": "t-k-berne-2",
+  "mot": "k-berne",
+  "texte": "du fromage de l'été passé"
+ },
+ {
+  "id": "t-k-berne-3",
+  "mot": "k-berne",
+  "texte": "des bonnets pour les vaches"
+ },
+ {
+  "id": "t-k-sumpango-1",
+  "mot": "k-sumpango",
+  "texte": "des colombes teintes en bleu"
+ },
+ {
+  "id": "t-k-sumpango-2",
+  "mot": "k-sumpango",
+  "texte": "les lettres écrites aux morts"
+ },
+ {
+  "id": "t-k-sumpango-3",
+  "mot": "k-sumpango",
+  "texte": "des ballons remplis de café"
+ },
+ {
+  "id": "t-k-besta-1",
+  "mot": "k-besta",
+  "texte": "les bénir un par un"
+ },
+ {
+  "id": "t-k-besta-2",
+  "mot": "k-besta",
+  "texte": "leur faire goûter le vin nouveau"
+ },
+ {
+  "id": "t-k-besta-3",
+  "mot": "k-besta",
+  "texte": "les marier sur la plage"
+ },
+ {
+  "id": "t-k-geneve-1",
+  "mot": "k-geneve",
+  "texte": "un vieux miroir de famille"
+ },
+ {
+  "id": "t-k-geneve-2",
+  "mot": "k-geneve",
+  "texte": "la glace du lac Léman"
+ },
+ {
+  "id": "t-k-geneve-3",
+  "mot": "k-geneve",
+  "texte": "un sabre en pain d'épices"
+ },
+ {
+  "id": "t-k-maibaum-1",
+  "mot": "k-maibaum",
+  "texte": "la cloche de l'église"
+ },
+ {
+  "id": "t-k-maibaum-2",
+  "mot": "k-maibaum",
+  "texte": "le chapeau du bourgmestre"
+ },
+ {
+  "id": "t-k-maibaum-3",
+  "mot": "k-maibaum",
+  "texte": "la plus belle vache du pré"
+ },
+ {
+  "id": "t-k-pise-1",
+  "mot": "k-pise",
+  "texte": "jeter un cochon à l'eau"
+ },
+ {
+  "id": "t-k-pise-2",
+  "mot": "k-pise",
+  "texte": "redresser une tour en bois"
+ },
+ {
+  "id": "t-k-pise-3",
+  "mot": "k-pise",
+  "texte": "décrocher un jambon"
+ },
+ {
+  "id": "t-k-tanabata-1",
+  "mot": "k-tanabata",
+  "texte": "les chaussures des enfants"
+ },
+ {
+  "id": "t-k-tanabata-2",
+  "mot": "k-tanabata",
+  "texte": "des lucioles dans des bocaux de verre"
+ },
+ {
+  "id": "t-k-tanabata-3",
+  "mot": "k-tanabata",
+  "texte": "une mèche de ses cheveux"
+ },
+ {
+  "id": "t-k-gavle-1",
+  "mot": "k-gavle",
+  "texte": "mangé par les rennes"
+ },
+ {
+  "id": "t-k-gavle-2",
+  "mot": "k-gavle",
+  "texte": "en litière pour les vaches"
+ },
+ {
+  "id": "t-k-gavle-3",
+  "mot": "k-gavle",
+  "texte": "à la mer, avec les vieux sapins"
+ },
+ {
+  "id": "t-a-crevette-1",
+  "mot": "a-crevette",
+  "texte": "avec un jet d'encre brûlante"
+ },
+ {
+  "id": "t-a-crevette-2",
+  "mot": "a-crevette",
+  "texte": "en leur jetant des cailloux"
+ },
+ {
+  "id": "t-a-crevette-3",
+  "mot": "a-crevette",
+  "texte": "d'un coup de tête"
+ },
+ {
+  "id": "t-a-grenouille-1",
+  "mot": "a-grenouille",
+  "texte": "dort dans un nid d'écureuil"
+ },
+ {
+  "id": "t-a-grenouille-2",
+  "mot": "a-grenouille",
+  "texte": "change de sexe"
+ },
+ {
+  "id": "t-a-grenouille-3",
+  "mot": "a-grenouille",
+  "texte": "se nourrit de sa vieille peau"
+ },
+ {
+  "id": "t-a-norton-1",
+  "mot": "a-norton",
+  "texte": "pape de Californie"
+ },
+ {
+  "id": "t-a-norton-2",
+  "mot": "a-norton",
+  "texte": "roi des chercheurs d'or"
+ },
+ {
+  "id": "t-a-norton-3",
+  "mot": "a-norton",
+  "texte": "inventeur du chewing-gum"
+ },
+ {
+  "id": "t-a-pigeon-1",
+  "mot": "a-pigeon",
+  "texte": "des dauphins"
+ },
+ {
+  "id": "t-a-pigeon-2",
+  "mot": "a-pigeon",
+  "texte": "des aveugles"
+ },
+ {
+  "id": "t-a-pigeon-3",
+  "mot": "a-pigeon",
+  "texte": "des abeilles"
+ },
+ {
+  "id": "t-a-velcro-1",
+  "mot": "a-velcro",
+  "texte": "cherchant à refermer la soutane de son frère curé"
+ },
+ {
+  "id": "t-a-velcro-2",
+  "mot": "a-velcro",
+  "texte": "voyant une chauve-souris suspendue à son manteau de laine"
+ },
+ {
+  "id": "t-a-velcro-3",
+  "mot": "a-velcro",
+  "texte": "se prenant la barbe dans une fermeture éclair"
+ },
+ {
+  "id": "t-a-menure-1",
+  "mot": "a-menure",
+  "texte": "le rire d'un bébé kangourou"
+ },
+ {
+  "id": "t-a-menure-2",
+  "mot": "a-menure",
+  "texte": "le tic-tac d'une horloge comtoise"
+ },
+ {
+  "id": "t-a-menure-3",
+  "mot": "a-menure",
+  "texte": "un orchestre qui s'accorde"
+ },
+ {
+  "id": "t-a-elephant-1",
+  "mot": "a-elephant",
+  "texte": "des souris blanches"
+ },
+ {
+  "id": "t-a-elephant-2",
+  "mot": "a-elephant",
+  "texte": "des essaims d'abeilles"
+ },
+ {
+  "id": "t-a-elephant-3",
+  "mot": "a-elephant",
+  "texte": "des nains au tambour"
+ },
+ {
+  "id": "t-a-hippo-1",
+  "mot": "a-hippo",
+  "texte": "se couvre d'une croûte de sel marin"
+ },
+ {
+  "id": "t-a-hippo-2",
+  "mot": "a-hippo",
+  "texte": "dort à l'ombre des girafes"
+ },
+ {
+  "id": "t-a-hippo-3",
+  "mot": "a-hippo",
+  "texte": "change de couleur vers midi, comme un caméléon"
+ },
+ {
+  "id": "t-a-karansebes-1",
+  "mot": "a-karansebes",
+  "texte": "par un troupeau de buffles"
+ },
+ {
+  "id": "t-a-karansebes-2",
+  "mot": "a-karansebes",
+  "texte": "par des villageoises armées de fourches"
+ },
+ {
+  "id": "t-a-karansebes-3",
+  "mot": "a-karansebes",
+  "texte": "par une indigestion de prunes"
+ },
+ {
+  "id": "t-a-komodo-1",
+  "mot": "a-komodo",
+  "texte": "devenir muette pendant des années"
+ },
+ {
+  "id": "t-a-komodo-2",
+  "mot": "a-komodo",
+  "texte": "couver des œufs de tortue"
+ },
+ {
+  "id": "t-a-komodo-3",
+  "mot": "a-komodo",
+  "texte": "se laisser pousser une crête rouge"
+ },
+ {
+  "id": "t-a-holothurie-1",
+  "mot": "a-holothurie",
+  "texte": "en chantant très fort"
+ },
+ {
+  "id": "t-a-holothurie-2",
+  "mot": "a-holothurie",
+  "texte": "en se roulant en boule de sable"
+ },
+ {
+  "id": "t-a-holothurie-3",
+  "mot": "a-holothurie",
+  "texte": "en se faisant passer pour une algue"
+ },
+ {
+  "id": "t-a-sam-1",
+  "mot": "a-sam",
+  "texte": "à une chute du grand mât"
+ },
+ {
+  "id": "t-a-sam-2",
+  "mot": "a-sam",
+  "texte": "à la faim, trois mois"
+ },
+ {
+  "id": "t-a-sam-3",
+  "mot": "a-sam",
+  "texte": "à vingt typhons"
  }
 ]
