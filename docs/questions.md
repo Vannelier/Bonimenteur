@@ -56,12 +56,19 @@ prix Ig Nobel).
 | `loi` | Loi | une loi ou un arrêté insolite, phrase à trou `___` | 37 (22/12/2026) |
 | `superstition` | Superstition | une croyance d'un pays, phrase à trou `___` | 47 (22/12/2026) |
 | `film` | Film | le titre québécois d'un film (`mot` = le titre en France) | 42 (22/12/2026) |
+| `invention` | Invention | une invention brevetée, phrase à trou `___` | 47 (23/12/2026) |
+| `proverbe` | Proverbe | la fin d'un proverbe, avec son pays, phrase à trou `___` | 52 (23/12/2026) |
 
 Trois thèmes du 22/12/2026 : la source est une adresse (`https://…`), relue à la main ;
 `tools/lot.py` ne contrôle que les pages de Wikimedia. Lois : pas de loi citée sans date ni
 référence (les listes du web recopient des légendes : la fausse moustache à l'église en Alabama).
 Superstitions : le pays est toujours dans la question. Films : pas de titre traduit mot à mot,
 il se devine ; l'arbitre du sens ne les juge pas (`docs/arbitre.md`).
+
+Inventions : partir d'un office de brevets (OMPI, INPI, Google Patents). list25.com est écarté :
+ses numéros renvoient à d'autres brevets (3 sur 3 vérifiés le 23/12/2026). Proverbes : pas de
+proverbe connu en français. Devises en français : Henri Tausin, *Les devises des villes de
+France* ; `cadre` porte le nom de la ville, sans quoi l'arbitre refuse un faux qui la nomme.
 
 Familles faibles : celles dont la réponse se sait souvent (expressions
 françaises, anecdotes connues).

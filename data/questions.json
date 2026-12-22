@@ -4576,7 +4576,10 @@
   "email": "gueules",
   "meuble": "croix",
   "vraie": "Per Tolosa totjorn mai",
-  "source": "wikipedia:Toulouse"
+  "source": "wikipedia:Toulouse",
+  "cadre": [
+   "toulouse"
+  ]
  },
  "m-financiere": {
   "mot": "Poularde à la financière",
@@ -5202,31 +5205,46 @@
   "mot": "Morlaix",
   "type": "devise",
   "vraie": "S'ils te mordent, mords-les",
-  "source": "wikipedia:Morlaix"
+  "source": "wikipedia:Morlaix",
+  "cadre": [
+   "morlaix"
+  ]
  },
  "d-briancon": {
   "mot": "Briançon",
   "type": "devise",
   "vraie": "Petite ville, grand renom",
-  "source": "wikipedia:Briançon"
+  "source": "wikipedia:Briançon",
+  "cadre": [
+   "briançon"
+  ]
  },
  "d-metz": {
   "mot": "Metz",
   "type": "devise",
   "vraie": "Si nous avons paix dedans, nous avons paix dehors",
-  "source": "wikipedia:Metz"
+  "source": "wikipedia:Metz",
+  "cadre": [
+   "metz"
+  ]
  },
  "d-rennes": {
   "mot": "Rennes",
   "type": "devise",
   "vraie": "Vivre en intelligence",
-  "source": "wikipedia:Rennes"
+  "source": "wikipedia:Rennes",
+  "cadre": [
+   "rennes"
+  ]
  },
  "d-troyes": {
   "mot": "Troyes",
   "type": "devise",
   "vraie": "Passavant le meillor",
-  "source": "wikipedia:Troyes"
+  "source": "wikipedia:Troyes",
+  "cadre": [
+   "troyes"
+  ]
  },
  "k-dyngus": {
   "mot": "",
@@ -6307,5 +6325,818 @@
   "type": "plat",
   "vraie": "fromage de brebis où vivent des asticots",
   "source": "wikipedia:Casu martzu"
+ },
+ "i-moustache": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1876, V. A. Gates dépose le brevet d'un objet en caoutchouc durci. Il protège ___.",
+  "vraie": "la moustache pendant le repas",
+  "source": "https://www.wipo.int/patents/fr/2018_patent_picks.html"
+ },
+ "i-reveil": {
+  "mot": "",
+  "type": "invention",
+  "question": "Le réveil breveté par Samuel Applegate en 1882 réveille le dormeur en ___.",
+  "vraie": "lui lâchant des blocs de liège sur le visage",
+  "source": "https://www.wipo.int/patents/fr/2018_patent_picks.html"
+ },
+ "i-oreilles": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1980, James Williams fait breveter des tubes pour chien. Ils empêchent ___.",
+  "vraie": "ses oreilles de tremper dans sa gamelle",
+  "source": "https://www.wipo.int/patents/fr/2018_patent_picks.html"
+ },
+ "i-serre": {
+  "mot": "",
+  "type": "invention",
+  "question": "Le casque breveté par Waldemar Anguita en 1986 permet de respirer grâce à ___.",
+  "vraie": "des plantes vertes installées dedans",
+  "source": "https://www.wipo.int/patents/fr/2018_patent_picks.html"
+ },
+ "i-gourmand": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1982, Lucy Barmby fait breveter un masque fermé par un cadenas, pour s'empêcher de ___.",
+  "vraie": "manger",
+  "source": "https://www.wipo.int/patents/fr/2018_patent_picks.html"
+ },
+ "i-pantalon": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1996, Brent Farley fait breveter un pantalon qui sert aussi de ___.",
+  "vraie": "luge",
+  "source": "https://www.wipo.int/patents/fr/2018_patent_picks.html"
+ },
+ "i-casquette": {
+  "mot": "",
+  "type": "invention",
+  "question": "La casquette brevetée par Alva Dawson en 1920 a une particularité : quand on l'enlève, elle ___.",
+  "vraie": "recoiffe son porteur",
+  "source": "https://www.wipo.int/patents/fr/2019_patent_picks.html"
+ },
+ "i-lune": {
+  "mot": "",
+  "type": "invention",
+  "question": "La combinaison lunaire brevetée par Otto Schueller en 1964 comprend un siège, des skis et ___.",
+  "vraie": "un parapluie",
+  "source": "https://www.wipo.int/patents/fr/2019_patent_picks.html"
+ },
+ "i-chaussure": {
+  "mot": "",
+  "type": "invention",
+  "question": "Les chaussures brevetées par Israel Siegel en 1994 contiennent ___, actionné par la marche.",
+  "vraie": "un climatiseur",
+  "source": "https://www.wipo.int/patents/fr/2019_patent_picks.html"
+ },
+ "i-lit": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1999, Tabor Browder fait breveter un lit capable de ___.",
+  "vraie": "se faire tout seul",
+  "source": "https://www.wipo.int/patents/fr/2019_patent_picks.html"
+ },
+ "i-liege": {
+  "mot": "",
+  "type": "invention",
+  "question": "Le maillot de bain breveté par Paschal Plant en 1882 est garni de ___.",
+  "vraie": "morceaux de liège",
+  "source": "https://www.wipo.int/patents/fr/historical_patents.html"
+ },
+ "i-roue": {
+  "mot": "",
+  "type": "invention",
+  "question": "Dans le véhicule breveté par John Otto Lose en 1885, le passager est assis ___.",
+  "vraie": "à l'intérieur de la roue, sous un parapluie",
+  "source": "https://www.wipo.int/patents/fr/historical_patents.html"
+ },
+ "i-chapeau": {
+  "mot": "",
+  "type": "invention",
+  "question": "Le chapeau à mécanisme breveté par James Boyle en 1896 sait ___.",
+  "vraie": "saluer tout seul",
+  "source": "https://www.wipo.int/patents/fr/historical_patents.html"
+ },
+ "i-baignoire": {
+  "mot": "",
+  "type": "invention",
+  "question": "La baignoire brevetée par Otto Hensel en 1900 a une particularité : elle ___.",
+  "vraie": "se balance, pour faire des vagues",
+  "source": "https://www.wipo.int/patents/fr/historical_patents.html"
+ },
+ "i-poules": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1903, Andrew Jackson Jr. fait breveter des lunettes pour ___.",
+  "vraie": "les poules",
+  "source": "https://www.wipo.int/patents/fr/historical_patents.html"
+ },
+ "i-glace": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1999, Richard Hartman fait breveter un cornet de glace à piles. Son moteur sert à ___.",
+  "vraie": "faire tourner la glace contre la langue",
+  "source": "https://greatpatent.com/tag/weird-patents"
+ },
+ "i-androptere": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1893, Jules Costa fait breveter un appareil pour voler sans nacelle. Son nom, « androptère », veut dire ___.",
+  "vraie": "homme ailé",
+  "source": "https://en-archives.inpi.fr/exhibitions/les-fous-du-volant-wacky-races"
+ },
+ "i-chiens": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1892, le cycliste français peut faire fuir les chiens grâce à une invention brevetée : ___.",
+  "vraie": "une petite fusée de feu d'artifice",
+  "source": "https://en-archives.inpi.fr/exhibitions/les-fous-du-volant-wacky-races"
+ },
+ "i-poissons": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1869, François Luneau dépose en France le brevet d'un engin nautique tiré par ___.",
+  "vraie": "des poissons",
+  "source": "https://en-archives.inpi.fr/exhibitions/les-fous-du-volant-wacky-races"
+ },
+ "i-autruche": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1895, Prosper Leroy fait breveter un automate qui tire les voitures. Il a la forme d'un cheval ou ___.",
+  "vraie": "d'une autruche",
+  "source": "https://en-archives.inpi.fr/exhibitions/les-fous-du-volant-wacky-races"
+ },
+ "i-baleine": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1818, un Français nommé Verger dépose le brevet d'un ballon dirigeable en forme de ___.",
+  "vraie": "baleine",
+  "source": "https://en-archives.inpi.fr/exhibitions/les-fous-du-volant-wacky-races"
+ },
+ "i-cerfs-volants": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1826, l'Anglais George Pocock invente une voiture sans chevaux, tirée par ___.",
+  "vraie": "des cerfs-volants",
+  "source": "https://en-archives.inpi.fr/exhibitions/les-fous-du-volant-wacky-races"
+ },
+ "i-papillon": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1854, Jean-Baptiste Bréant dépose le brevet d'une combinaison à ailes pour faire des bonds de ___.",
+  "vraie": "cinq ou six mètres",
+  "source": "https://en-archives.inpi.fr/exhibitions/les-fous-du-volant-wacky-races"
+ },
+ "i-ver": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1854, Alpheus Myers fait breveter un petit piège à ressort, à avaler au bout d'un fil. Il attrape ___.",
+  "vraie": "le ver solitaire",
+  "source": "https://greatpatent.com/tag/weird-patents"
+ },
+ "i-fenetre": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1923, Emma Read fait breveter une cage à suspendre dehors, sous la fenêtre. On y met ___.",
+  "vraie": "son bébé",
+  "source": "https://greatpatent.com/tag/weird-patents"
+ },
+ "i-maison": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1984, Frances Gabe fait breveter une maison qui ___.",
+  "vraie": "se lave toute seule",
+  "source": "https://greatpatent.com/tag/weird-patents"
+ },
+ "i-parachute": {
+  "mot": "",
+  "type": "invention",
+  "question": "Contre l'incendie, Benjamin Oppenheimer fait breveter en 1879 des semelles épaisses et ___.",
+  "vraie": "un parachute sur la tête",
+  "source": "https://greatpatent.com/tag/weird-patents"
+ },
+ "i-fossettes": {
+  "mot": "",
+  "type": "invention",
+  "question": "L'appareil à ressorts breveté par Isabella Gilbert en 1927 appuie sur les joues pour ___.",
+  "vraie": "créer des fossettes",
+  "source": "https://greatpatent.com/tag/weird-patents"
+ },
+ "i-tombe": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1878, Philip Clover fait breveter un cercueil équipé ___.",
+  "vraie": "d'un fusil contre les voleurs",
+  "source": "https://greatpatent.com/tag/weird-patents"
+ },
+ "i-pere-noel": {
+  "mot": "",
+  "type": "invention",
+  "question": "La chaussette de Noël brevetée en 1996 s'allume quand ___.",
+  "vraie": "le père Noël arrive",
+  "source": "https://greatpatent.com/tag/weird-patents"
+ },
+ "i-bottes": {
+  "mot": "",
+  "type": "invention",
+  "question": "La machine brevetée par Joe Armstrong en 2001 sert à ___.",
+  "vraie": "se donner des coups de pied aux fesses",
+  "source": "https://patents.google.com/patent/US6293874B1/en"
+ },
+ "i-tape": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1986, un brevet américain protège une main mécanique fixée sur l'épaule. Elle sert à ___.",
+  "vraie": "se féliciter d'une tape dans le dos",
+  "source": "https://greatpatent.com/tag/weird-patents"
+ },
+ "i-chat": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1995, Kevin Amiss et Martin Abbott obtiennent un brevet pour faire courir un chat après ___.",
+  "vraie": "un point de lumière",
+  "source": "https://patents.google.com/patent/US5443036A/en"
+ },
+ "i-balancoire": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 2002, un Américain de cinq ans obtient un brevet pour une nouvelle façon de ___.",
+  "vraie": "faire de la balançoire",
+  "source": "https://patents.google.com/patent/US6368227B1/en"
+ },
+ "i-toilettes": {
+  "mot": "",
+  "type": "invention",
+  "question": "En cas d'incendie, le tuyau breveté par William Holmes en 1982 permet de respirer l'air ___.",
+  "vraie": "des toilettes",
+  "source": "https://patents.google.com/patent/US4320756A/en"
+ },
+ "i-serpent": {
+  "mot": "",
+  "type": "invention",
+  "question": "Un brevet américain de Donald Boys protège une laisse pour promener ___.",
+  "vraie": "un serpent apprivoisé",
+  "source": "https://patents.google.com/patent/US6490999B1/en"
+ },
+ "i-collant": {
+  "mot": "",
+  "type": "invention",
+  "question": "Le collant breveté par Annette Pappas et Nita Vaccaro a ___, au cas où l'une se déchire.",
+  "vraie": "trois jambes",
+  "source": "https://patents.google.com/patent/US5713081A/en"
+ },
+ "i-montre": {
+  "mot": "",
+  "type": "invention",
+  "question": "La montre brevetée par David Kendrick tient compte du tabac et de l'alcool. Elle affiche ___.",
+  "vraie": "le temps qu'il reste à vivre",
+  "source": "https://patents.google.com/patent/US5031161A/en"
+ },
+ "i-banque": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1921, Stanley Valinski fait breveter un char de surveillance pour les banques. Il attrape les voleurs avec ___.",
+  "vraie": "des bras mécaniques",
+  "source": "https://patents.google.com/patent/US1392095A/en"
+ },
+ "i-cornichon": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1882, R. W. Turner fait breveter une fourchette munie d'une griffe à ressort. Elle attrape ___.",
+  "vraie": "les cornichons au fond du bocal",
+  "source": "https://patents.google.com/patent/US268153A/en"
+ },
+ "i-cercueil": {
+  "mot": "",
+  "type": "invention",
+  "question": "Le cercueil breveté par J. G. Krichbaum en 1882 permet au mort de signaler ___.",
+  "vraie": "qu'il est toujours vivant",
+  "source": "https://patents.google.com/patent/US268693A/en"
+ },
+ "i-bisou": {
+  "mot": "",
+  "type": "invention",
+  "question": "L'écran en forme de cœur breveté en 1998 se place entre deux personnes pour ___.",
+  "vraie": "s'embrasser sans se toucher",
+  "source": "https://greatpatent.com/tag/weird-patents"
+ },
+ "i-biere": {
+  "mot": "",
+  "type": "invention",
+  "question": "Le « Beerbrella », breveté aux États-Unis, est un petit parasol pour ___.",
+  "vraie": "bouteille de bière",
+  "source": "https://patents.google.com/patent/US6637447B2/en"
+ },
+ "i-poupee": {
+  "mot": "",
+  "type": "invention",
+  "question": "La poupée « Nana », brevetée en France en 1879, cache sous son visage de jeune fille ___.",
+  "vraie": "un visage de vieille femme",
+  "source": "https://en-archives.inpi.fr/exhibitions/the-patented-toy-box"
+ },
+ "i-pistolet": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1872, un pistolet pour enfants est breveté en France. Au lieu d'un bouchon, il tire ___.",
+  "vraie": "un petit lapin ou un petit oiseau",
+  "source": "https://en-archives.inpi.fr/exhibitions/the-patented-toy-box"
+ },
+ "i-houdini": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1921, le magicien Harry Houdini fait breveter ___.",
+  "vraie": "un scaphandre dont on s'échappe",
+  "source": "https://greatpatent.com/tag/weird-patents"
+ },
+ "i-twain": {
+  "mot": "",
+  "type": "invention",
+  "question": "En 1871, l'écrivain Mark Twain fait breveter une bande élastique pour remplacer ___.",
+  "vraie": "les bretelles",
+  "source": "https://greatpatent.com/tag/weird-patents"
+ },
+ "p-rat": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "Au Niger, on dit : « Quand un rat cherche refuge dans le feu, c'est que ___ »",
+  "vraie": "ce qui le poursuit est plus chaud encore",
+  "source": "https://www.afrik.com/proverbes/amp"
+ },
+ "p-singe": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Afrique du Sud, on dit : « Si ton lit bouge et fait une bosse, c'est qu'il y a ___ »",
+  "vraie": "un singe dedans",
+  "source": "https://www.afrik.com/proverbes/amp"
+ },
+ "p-ane": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "Au Mali, on dit : « Un seul âne a mangé de la farine et ___ »",
+  "vraie": "tous en ont le museau blanchi",
+  "source": "https://www.afrik.com/proverbes/amp"
+ },
+ "p-souris": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "Au Nigeria, on dit : « Quand la souris nargue le chat, c'est que ___ »",
+  "vraie": "son trou n'est pas loin",
+  "source": "https://www.afrik.com/proverbes/amp"
+ },
+ "p-chameau": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Tunisie, on dit : « Le chameau ne voit pas ___ »",
+  "vraie": "sa bosse",
+  "source": "https://www.afrik.com/proverbes/amp"
+ },
+ "p-chat": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "Au Sénégal, on dit : « Quand le chat n'a pas faim, il dit que ___ »",
+  "vraie": "le derrière de la souris pue",
+  "source": "https://www.afrik.com/proverbes/amp",
+  "cadre": [
+   "souris"
+  ]
+ },
+ "p-taureau": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Côte d'Ivoire, on dit : « Qui veut tuer un grand taureau ___ »",
+  "vraie": "le caresse d'abord",
+  "source": "https://www.afrik.com/proverbes/amp"
+ },
+ "p-vin": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Éthiopie, on dit : « L'âne porte le vin et ___ »",
+  "vraie": "boit de l'eau",
+  "source": "https://www.afrik.com/proverbes/amp"
+ },
+ "p-puces": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "Au Gabon, on dit : « Si tu aimes le chien, tu aimes aussi ___ »",
+  "vraie": "ses puces",
+  "source": "https://www.afrik.com/proverbes/amp"
+ },
+ "p-fer": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Tanzanie, on dit : « Le fer ne conseille pas ___ »",
+  "vraie": "le marteau",
+  "source": "https://www.afrik.com/proverbes/amp"
+ },
+ "p-ours": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Turquie, on dit : « Un ours affamé ___ »",
+  "vraie": "ne danse pas",
+  "source": "https://lepetitjournal.com/istanbul/10-proverbes-turcs-connaitre-2-277473"
+ },
+ "p-hammam": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Turquie, on dit : « Celui qui entre au hammam ___ »",
+  "vraie": "transpire",
+  "source": "https://lepetitjournal.com/istanbul/10-proverbes-turcs-connaitre-1-215019"
+ },
+ "p-couverture": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Turquie, on dit : « Étends tes pieds selon ___ »",
+  "vraie": "ta couverture",
+  "source": "https://lepetitjournal.com/istanbul/10-proverbes-turcs-connaitre-1-215019"
+ },
+ "p-pantalon": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Turquie, on dit : « Ne retrousse pas ton pantalon avant ___ »",
+  "vraie": "d'avoir vu le ruisseau",
+  "source": "https://lepetitjournal.com/istanbul/10-proverbes-turcs-connaitre-1-215019"
+ },
+ "p-chien": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Turquie, on dit : « Parle du chien, ___ »",
+  "vraie": "prépare le bâton",
+  "source": "https://lepetitjournal.com/istanbul/10-proverbes-turcs-connaitre-1-215019"
+ },
+ "p-aveugle": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Turquie, on dit : « Celui qui dort avec un aveugle ___ »",
+  "vraie": "se réveille strabique",
+  "source": "https://lepetitjournal.com/istanbul/10-proverbes-connaitre-en-turc-3-278534"
+ },
+ "p-raisin": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Turquie, on dit : « Le raisin noircit à force de ___ »",
+  "vraie": "regarder un autre raisin",
+  "source": "https://lepetitjournal.com/istanbul/10-proverbes-connaitre-en-turc-3-278534"
+ },
+ "p-mouton": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Turquie, on dit : « Là où le mouton fait défaut, ___ »",
+  "vraie": "la chèvre est appelée Majesté",
+  "source": "https://www.reussir.fr/chevre/la-sagesse-du-monde-travers-les-proverbes-caprins"
+ },
+ "p-jardinier": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Hongrie, on dit : « Ne fais pas d'une chèvre ___ »",
+  "vraie": "ton jardinier",
+  "source": "https://www.reussir.fr/chevre/la-sagesse-du-monde-travers-les-proverbes-caprins"
+ },
+ "p-mortier": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "Au Sénégal, on dit : « Une chèvre ne croit jamais ___ »",
+  "vraie": "qu'un mortier est vide",
+  "source": "https://www.reussir.fr/chevre/la-sagesse-du-monde-travers-les-proverbes-caprins"
+ },
+ "p-grenouille": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Hongrie, on dit d'un homme : « Il a autant d'argent qu'une grenouille a ___ »",
+  "vraie": "de poils",
+  "source": "https://www.hungarianpod101.com/blog/?p=3363"
+ },
+ "p-boiteux": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Hongrie, on dit : « On rattrape le menteur plus vite que ___ »",
+  "vraie": "le chien boiteux",
+  "source": "https://www.hungarianpod101.com/blog/?p=3363"
+ },
+ "p-corbeaux": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Pologne, on dit : « Quand tu es parmi les corbeaux, ___ »",
+  "vraie": "il faut croasser comme eux",
+  "source": "https://www.polishpod101.com/blog/?p=3596"
+ },
+ "p-cuisiniers": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Pologne, on dit : « Quand il y a six cuisiniers, ___ »",
+  "vraie": "il n'y a rien à manger",
+  "source": "https://www.polishpod101.com/blog/?p=3596"
+ },
+ "p-paris": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Pologne, on dit : « Même à Paris, on ne sait pas ___ »",
+  "vraie": "faire du riz avec de l'avoine",
+  "source": "https://www.polishpod101.com/blog/?p=3596"
+ },
+ "p-moineaux": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Suède, on dit : « Il ne te tombera pas dans la bouche ___ »",
+  "vraie": "des moineaux rôtis",
+  "source": "https://en.wikiquote.org/wiki/Swedish_proverbs"
+ },
+ "p-corneilles": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Suède, on dit : « Ne gaspille pas ta poudre sur ___ »",
+  "vraie": "des corneilles mortes",
+  "source": "https://en.wikiquote.org/wiki/Swedish_proverbs"
+ },
+ "p-diable": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Suède, on dit : « Quand le diable devient vieux, il ___ »",
+  "vraie": "devient religieux",
+  "source": "https://en.wikiquote.org/wiki/Swedish_proverbs"
+ },
+ "p-plume": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Suède, on dit : « Ne fais pas une poule avec ___ »",
+  "vraie": "une plume",
+  "source": "https://en.wikiquote.org/wiki/Swedish_proverbs"
+ },
+ "p-singe2": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Suède, on dit : « Tout le monde connaît le singe, mais ___ »",
+  "vraie": "le singe ne connaît personne",
+  "source": "https://en.wikiquote.org/wiki/Swedish_proverbs"
+ },
+ "p-farine": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Suède, on dit : « Quand la souris est rassasiée, ___ »",
+  "vraie": "la farine a un goût amer",
+  "source": "https://en.wikiquote.org/wiki/Swedish_proverbs"
+ },
+ "p-anguille": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "Au Danemark, on dit : « Il n'est pas bon de tenir une anguille ___ »",
+  "vraie": "par la queue",
+  "source": "https://en.wikiquote.org/wiki/Danish_proverbs"
+ },
+ "p-cuillere": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "Au Danemark, on dit : « Pour manger au même plat que le diable, il faut ___ »",
+  "vraie": "une longue cuillère",
+  "source": "https://en.wikiquote.org/wiki/Danish_proverbs"
+ },
+ "p-herbe": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "Au Danemark, on dit : « À quoi sert l'herbe verte si ___ »",
+  "vraie": "la vache est morte",
+  "source": "https://en.wikiquote.org/wiki/Danish_proverbs"
+ },
+ "p-assiette": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "Au Japon, on dit : « Quand on a pris du poison, autant ___ »",
+  "vraie": "avaler l'assiette",
+  "source": "https://en.wikiquote.org/wiki/Japanese_proverbs"
+ },
+ "p-tigre": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "Au Japon, on dit : « Sans entrer dans la grotte du tigre, on ne prend pas ___ »",
+  "vraie": "un bébé tigre",
+  "source": "https://en.wikiquote.org/wiki/Japanese_proverbs"
+ },
+ "p-chauvesouris": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "Au Japon, on dit d'un prétentieux : « C'est ___ dans un village sans oiseaux »",
+  "vraie": "une chauve-souris",
+  "source": "https://en.wikiquote.org/wiki/Japanese_proverbs"
+ },
+ "p-cornes": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "Au Japon, on dit de qui veut trop bien faire : « Il tue le bœuf en lui ___ »",
+  "vraie": "redressant les cornes",
+  "source": "https://en.wikiquote.org/wiki/Japanese_proverbs"
+ },
+ "p-chemise": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "À Trinidad, on dit : « La grenouille n'a pas de chemise, et ___ »",
+  "vraie": "tu veux qu'elle mette un caleçon",
+  "source": "https://gutenberg.org/files/44866/old/44866-h/44866-h.htm"
+ },
+ "p-crabe": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "À Trinidad, on dit : « Le crabe qui ne marche pas reste maigre ; celui qui marche trop ___ »",
+  "vraie": "finit dans la marmite",
+  "source": "https://gutenberg.org/files/44866/old/44866-h/44866-h.htm"
+ },
+ "p-mule": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Louisiane, on dit : « Couper les oreilles d'une mule n'en fait pas ___ »",
+  "vraie": "un cheval",
+  "source": "https://gutenberg.org/files/44866/old/44866-h/44866-h.htm"
+ },
+ "p-ciel": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "À l'île Maurice, on dit : « Quand le ciel tombera, ___ »",
+  "vraie": "toutes les mouches seront prises",
+  "source": "https://gutenberg.org/files/44866/old/44866-h/44866-h.htm"
+ },
+ "p-moustique": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Louisiane, on dit : « Le moustique perd son temps quand il veut piquer ___ »",
+  "vraie": "l'alligator",
+  "source": "https://gutenberg.org/files/44866/old/44866-h/44866-h.htm"
+ },
+ "p-boue": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "À l'île Maurice, on dit : « La boue se moque ___ »",
+  "vraie": "de la flaque",
+  "source": "https://gutenberg.org/files/44866/old/44866-h/44866-h.htm"
+ },
+ "p-escargot": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "À l'île Maurice, on dit : « Le singe rit quand ___ »",
+  "vraie": "l'escargot danse",
+  "source": "https://gutenberg.org/files/44866/old/44866-h/44866-h.htm"
+ },
+ "p-lapin": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Martinique, on dit : « Lapin dit : bois tout, mange tout, mais ___ »",
+  "vraie": "ne dis pas tout",
+  "source": "https://gutenberg.org/files/44866/old/44866-h/44866-h.htm"
+ },
+ "p-nez": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En yiddish, on dit d'un malchanceux : « Il tombe sur le dos et ___ »",
+  "vraie": "se fait mal au nez",
+  "source": "https://www.commentary.org/articles/reader-letters/cedars-of-lebanon-some-yiddish-proverbs/"
+ },
+ "p-poulet": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En yiddish, on dit : « Quand un pauvre mange un poulet, ___ »",
+  "vraie": "l'un des deux est malade",
+  "source": "https://www.commentary.org/articles/reader-letters/cedars-of-lebanon-some-yiddish-proverbs/"
+ },
+ "p-orchestre": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En yiddish, on dit : « La fille qui ne sait pas danser dit que ___ »",
+  "vraie": "l'orchestre joue mal",
+  "source": "https://www.commentary.org/articles/reader-letters/cedars-of-lebanon-some-yiddish-proverbs/"
+ },
+ "p-boeuf": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En yiddish, on dit : « Avec de la chance, même ton bœuf ___ »",
+  "vraie": "aura un veau",
+  "source": "https://www.commentary.org/articles/reader-letters/cedars-of-lebanon-some-yiddish-proverbs/"
+ },
+ "p-caiman": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "À Madagascar, on dit : « Ne saluez pas un caïman : ce ne serait pas de l'amitié, mais ___ »",
+  "vraie": "de la servilité",
+  "source": "https://www.linternaute.fr/proverbe/1255/ne-saluez-pas-un-caiman-ce-ne-serait-pas/"
+ },
+ "p-belier": {
+  "mot": "",
+  "type": "proverbe",
+  "question": "En Estonie, on dit : « Moque-toi de l'homme, mais pas ___ »",
+  "vraie": "de son chapeau",
+  "source": "https://estonianworld.com/life/estonian-wisdom-25-proverbs-sayings/"
+ },
+ "d-beaujeu": {
+  "mot": "Beaujeu",
+  "type": "devise",
+  "vraie": "À tout venant beau jeu",
+  "source": "https://dn790000.ca.archive.org/0/items/lesdevisesdesvil00taus/lesdevisesdesvil00taus.pdf",
+  "cadre": [
+   "beaujeu"
+  ]
+ },
+ "d-chauvigny": {
+  "mot": "Chauvigny",
+  "type": "devise",
+  "vraie": "Chauvigny, chevaliers pleuvent",
+  "source": "https://dn790000.ca.archive.org/0/items/lesdevisesdesvil00taus/lesdevisesdesvil00taus.pdf",
+  "cadre": [
+   "chauvigny"
+  ]
+ },
+ "d-castres": {
+  "mot": "Castres",
+  "type": "devise",
+  "vraie": "Debout",
+  "source": "https://dn790000.ca.archive.org/0/items/lesdevisesdesvil00taus/lesdevisesdesvil00taus.pdf",
+  "cadre": [
+   "castres"
+  ]
+ },
+ "d-dreux": {
+  "mot": "Dreux",
+  "type": "devise",
+  "vraie": "Au guy l'an neuf",
+  "source": "https://dn790000.ca.archive.org/0/items/lesdevisesdesvil00taus/lesdevisesdesvil00taus.pdf",
+  "cadre": [
+   "dreux"
+  ]
+ },
+ "d-nogent": {
+  "mot": "Nogent-sur-Marne",
+  "type": "devise",
+  "vraie": "Beauté, plaisance",
+  "source": "https://dn790000.ca.archive.org/0/items/lesdevisesdesvil00taus/lesdevisesdesvil00taus.pdf",
+  "cadre": [
+   "nogent-sur-marne"
+  ]
+ },
+ "d-saujon": {
+  "mot": "Saujon",
+  "type": "devise",
+  "vraie": "Campé en riche lieu",
+  "source": "https://dn790000.ca.archive.org/0/items/lesdevisesdesvil00taus/lesdevisesdesvil00taus.pdf",
+  "cadre": [
+   "saujon"
+  ]
+ },
+ "d-arbois": {
+  "mot": "Arbois",
+  "type": "devise",
+  "vraie": "Ainsi Dieu aide Arbois",
+  "source": "https://dn790000.ca.archive.org/0/items/lesdevisesdesvil00taus/lesdevisesdesvil00taus.pdf",
+  "cadre": [
+   "arbois"
+  ]
+ },
+ "d-ardres": {
+  "mot": "Ardres",
+  "type": "devise",
+  "vraie": "Brave et fidèle",
+  "source": "https://dn790000.ca.archive.org/0/items/lesdevisesdesvil00taus/lesdevisesdesvil00taus.pdf",
+  "cadre": [
+   "ardres"
+  ]
+ },
+ "d-reims": {
+  "mot": "Reims",
+  "type": "devise",
+  "vraie": "Dieu en soit garde",
+  "source": "https://dn790000.ca.archive.org/0/items/lesdevisesdesvil00taus/lesdevisesdesvil00taus.pdf",
+  "cadre": [
+   "reims"
+  ]
+ },
+ "d-saintes": {
+  "mot": "Saintes",
+  "type": "devise",
+  "vraie": "Autre ne veut",
+  "source": "https://dn790000.ca.archive.org/0/items/lesdevisesdesvil00taus/lesdevisesdesvil00taus.pdf",
+  "cadre": [
+   "saintes"
+  ]
+ },
+ "d-montfaucon": {
+  "mot": "Montfaucon-en-Velay",
+  "type": "devise",
+  "vraie": "Abrite faucon",
+  "source": "https://dn790000.ca.archive.org/0/items/lesdevisesdesvil00taus/lesdevisesdesvil00taus.pdf",
+  "cadre": [
+   "montfaucon-en-velay"
+  ]
+ },
+ "d-poligny": {
+  "mot": "Poligny",
+  "type": "devise",
+  "vraie": "À Dieu plaise",
+  "source": "https://dn790000.ca.archive.org/0/items/lesdevisesdesvil00taus/lesdevisesdesvil00taus.pdf",
+  "cadre": [
+   "poligny"
+  ]
+ },
+ "d-rochefort": {
+  "mot": "Rochefort",
+  "type": "devise",
+  "vraie": "Bien fondé, Rochefort",
+  "source": "https://dn790000.ca.archive.org/0/items/lesdevisesdesvil00taus/lesdevisesdesvil00taus.pdf",
+  "cadre": [
+   "rochefort"
+  ]
  }
 }

@@ -114,8 +114,11 @@ expression 25, mot étranger 35, expression étrangère 38, définition 51.
 
 **Suite, même jour** : 140 questions de plus (lot 19), dont trois thèmes neufs (loi, superstition, film au
 Québec). Jour où le thème est épuisé, après : devise 5, plat 27, loi 32, photo 34, film 36, expression 37,
-superstition 38, mot étranger 45, définition 60. Les devises restent à 6 : Wikipédia n'en donne presque
-aucune en français.
+superstition 38, mot étranger 45, définition 60.
+
+**Suite, 23/12/2026** : 112 questions de plus (lot 20), dont deux thèmes neufs (invention, proverbe) et 13 devises en
+français. Jour où le thème est épuisé, après : devise 21, plat 32, loi 38, photo 40, film 42, expression 44,
+superstition 45, invention 46, proverbe 49, définition 68.
 
 ## Ensuite
 

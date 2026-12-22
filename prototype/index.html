@@ -954,6 +954,9 @@ const IC = {
   loi: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7l5-4 5 6-5 4z"/><path d="M11.5 10L4 16.5"/><path d="M10 20.5h11"/></svg>',
   superstition: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="6.5" r="3.2"/><circle cx="7.3" cy="11.5" r="3.2"/><circle cx="16.7" cy="11.5" r="3.2"/><path d="M12 10.5c0 4.5 1 7.5 3.5 10"/></svg>',
   film: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M7.5 5v14M16.5 5v14M3 9.7h4.5M3 14.3h4.5M16.5 9.7H21M16.5 14.3H21"/></svg>',
+  // Inventions brevetées : l'ampoule. Proverbes : le rouleau.
+  invention: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 15.5a6.5 6.5 0 1 1 7 0V18h-7z"/><path d="M10 21h4"/></svg>',
+  proverbe: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6.5V18a2.5 2.5 0 0 0 2.5 2.5H20V18H11"/><path d="M6 6.5A2.5 2.5 0 1 0 3.5 9H6"/><path d="M3.5 4H16v14"/><path d="M9.5 8.5h3M9.5 12.5h3"/></svg>',
   plat: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18"/><path d="M4.5 18a7.5 7.5 0 0 1 15 0"/><path d="M12 7V5"/></svg>',
   anecdote: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M8 9.5h8M8 12.5h5" stroke-linecap="round"/></svg>',
   expression: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 17.5c0-4.2 1.6-7.5 5-9.5l1 1.6c-1.9 1.4-2.8 3-2.9 4.9H10v3H5zm9 0c0-4.2 1.6-7.5 5-9.5l1 1.6c-1.9 1.4-2.8 3-2.9 4.9H19v3h-5z"/></svg>',
@@ -1193,18 +1196,23 @@ const FAMILLES = {
   // mots est jugée (`tropProche`), un titre de même sens reste un faux titre.
   loi:        { label: "Loi", consigne: "", piege: "Invente une loi crédible, mais fausse.", champ: "Ta fausse loi", max: 110, seuil: 0.65 },
   superstition: { label: "Superstition", consigne: "", piege: "Invente une superstition crédible, mais fausse.", champ: "Ta fausse superstition", max: 110, seuil: 0.65 },
+  // Inventions brevetées et proverbes du monde (23/12/2026) : phrases à trou, même seuil.
+  invention:  { label: "Invention", consigne: "", piege: "Invente une fausse invention crédible.", champ: "Ta fausse invention", max: 110, seuil: 0.65 },
+  proverbe:   { label: "Proverbe", consigne: "", piege: "Invente une fausse fin de proverbe.", champ: "Ta fausse fin", max: 90, seuil: 0.65 },
   film:       { label: "Film", consigne: "", piege: "Invente un faux titre québécois.", champ: "Ton faux titre", max: 60, seuil: 2 },
 };
 /* Le faux s'affiche tel que le faussaire l'a écrit : majuscules et ponctuation sont à lui, comme le soin
    qu'il met à imiter la vraie (demande de l'auteur, 24/11/2026). Seuls les espaces en trop sont retirés.
    Les vraies réponses sont écrites dans leur forme d'affichage (docs/questions.md, « Forme des réponses »). */
 const formater = brut => String(brut).replace(/\s+/g, " ").trim();
-const ORDRE = ["definition", "anecdote", "coutume", "expression", "commune", "photo", "metier", "intraduisible", "etrangere", "devise", "plat", "loi", "superstition", "film"];
+const ORDRE = ["definition", "anecdote", "coutume", "expression", "commune", "photo", "metier", "intraduisible", "etrangere", "devise", "plat", "loi", "superstition", "film", "invention", "proverbe"];
+/* Thèmes en phrase à trou : la question est la phrase entière, avec le pays ou la date. */
+const A_TROU = new Set(["anecdote", "coutume", "loi", "superstition", "invention", "proverbe"]);
 const famille = m => FAMILLES[m.type] ? m.type : "definition";
 function titre(m) {
   const f = famille(m);
   if (f === "expression") return `« ${m.mot} »`;
-  if (f === "anecdote" || f === "coutume" || f === "loi" || f === "superstition") return questionClaire(m);
+  if (A_TROU.has(f)) return questionClaire(m);
   if (f === "commune" || f === "photo" || f === "intraduisible" || f === "etrangere") return m.question;
   return m.mot;
 }
@@ -1461,6 +1469,7 @@ const QUESTIONS = {
   devise: m => `Quelle est la devise de ${m.mot} ?`,
   plat: m => `Quelle est la recette de ce plat ancien : « ${m.mot} » ?`,
   loi: m => trou(m.question), superstition: m => trou(m.question),
+  invention: m => trou(m.question), proverbe: m => trou(m.question),
   film: m => `Quel est le titre de « ${m.mot} » au Québec ?`,
   intraduisible: m => sansFin(m.question), etrangere: m => sansFin(m.question),
   commune: m => m.question, photo: m => m.question,

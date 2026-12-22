@@ -38,7 +38,7 @@ AGENT = "bonimenteur-outils/1.0 (jeu de mots ; import de questions)"
 # Seuils de l'arbitre par thème (FAMILLES de prototype/index.html, docs/arbitre.md).
 SEUILS = {"definition": 0.5, "anecdote": 0.65, "coutume": 0.65, "expression": 0.65, "photo": 0.65,
           "intraduisible": 0.55, "etrangere": 0.55, "metier": 0.5, "devise": 0.6, "plat": 0.6,
-          "loi": 0.65, "superstition": 0.65}
+          "loi": 0.65, "superstition": 0.65, "invention": 0.65, "proverbe": 0.65}
 CATEGORIES = {"n. m.", "n. f.", "n.", "adj.", "v.", "adv."}
 
 # « Quel nom de commune de la Mayenne… » : article de chaque département (code INSEE).
@@ -185,9 +185,9 @@ def controler(lot: dict, questions: dict, faux: list):
             erreurs.append(f"{qid} : vraie réponse déjà en jeu")
         if len(fx) != 3 or len({plat(f) for f in fx} | {plat(q["vraie"])}) != 4:
             erreurs.append(f"{qid} : il faut trois faux distincts, et distincts de la vraie")
-        # Anecdote, coutume, photo, plat, loi, superstition : un bout de phrase, sans majuscule (sauf sigle) ; seule
+        # Phrases à trou (anecdote, coutume, loi…), photo, plat : un bout de phrase, sans majuscule (sauf sigle) ; seule
         # la photo garde son point final (test_donnees_coherentes).
-        if fam in ("anecdote", "coutume", "photo", "plat", "loi", "superstition"):
+        if fam in ("anecdote", "coutume", "photo", "plat", "loi", "superstition", "invention", "proverbe"):
             for x in [q["vraie"], *fx]:
                 if x[:1].isupper() and not x[1:2].isupper():
                     erreurs.append(f"{qid} : « {x} » : pas de majuscule au début")
@@ -207,7 +207,7 @@ def controler(lot: dict, questions: dict, faux: list):
                     erreurs.append(f"{qid} : « {x} » : majuscule au début, pas de point final")
             if not q.get("mot"):
                 erreurs.append(f"{qid} : pas de titre français (`mot`)")
-        if fam in ("anecdote", "coutume", "loi", "superstition") and q.get("question", "").count("___") != 1:
+        if fam in ("anecdote", "coutume", "loi", "superstition", "invention", "proverbe") and q.get("question", "").count("___") != 1:
             erreurs.append(f"{qid} : il faut un seul « ___ » dans la question")
         if len(q.get("question", "")) > 125:
             erreurs.append(f"{qid} : question de {len(q['question'])} signes (125 au plus)")

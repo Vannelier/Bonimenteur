@@ -13423,5 +13423,1685 @@
   "id": "t-m-casu-3",
   "mot": "m-casu",
   "texte": "jambon enterré un an"
+ },
+ {
+  "id": "t-i-moustache-1",
+  "mot": "i-moustache",
+  "texte": "le nez des buveurs de thé brûlant"
+ },
+ {
+  "id": "t-i-moustache-2",
+  "mot": "i-moustache",
+  "texte": "les orteils des danseurs"
+ },
+ {
+  "id": "t-i-moustache-3",
+  "mot": "i-moustache",
+  "texte": "la barbe des forgerons au travail"
+ },
+ {
+  "id": "t-i-reveil-1",
+  "mot": "i-reveil",
+  "texte": "lui versant du café froid dans l'oreille"
+ },
+ {
+  "id": "t-i-reveil-2",
+  "mot": "i-reveil",
+  "texte": "imitant la voix de sa belle-mère en colère"
+ },
+ {
+  "id": "t-i-reveil-3",
+  "mot": "i-reveil",
+  "texte": "retirant sa couverture avec un crochet"
+ },
+ {
+  "id": "t-i-oreilles-1",
+  "mot": "i-oreilles",
+  "texte": "ses moustaches de geler pendant la promenade"
+ },
+ {
+  "id": "t-i-oreilles-2",
+  "mot": "i-oreilles",
+  "texte": "sa queue de renverser les verres"
+ },
+ {
+  "id": "t-i-oreilles-3",
+  "mot": "i-oreilles",
+  "texte": "ses aboiements de réveiller le voisin"
+ },
+ {
+  "id": "t-i-serre-1",
+  "mot": "i-serre",
+  "texte": "un poisson rouge et son bocal"
+ },
+ {
+  "id": "t-i-serre-2",
+  "mot": "i-serre",
+  "texte": "une paille longue de six mètres"
+ },
+ {
+  "id": "t-i-serre-3",
+  "mot": "i-serre",
+  "texte": "un petit moulin à vent"
+ },
+ {
+  "id": "t-i-gourmand-1",
+  "mot": "i-gourmand",
+  "texte": "bavarder"
+ },
+ {
+  "id": "t-i-gourmand-2",
+  "mot": "i-gourmand",
+  "texte": "bâiller"
+ },
+ {
+  "id": "t-i-gourmand-3",
+  "mot": "i-gourmand",
+  "texte": "dormir"
+ },
+ {
+  "id": "t-i-pantalon-1",
+  "mot": "i-pantalon",
+  "texte": "nappe"
+ },
+ {
+  "id": "t-i-pantalon-2",
+  "mot": "i-pantalon",
+  "texte": "cape"
+ },
+ {
+  "id": "t-i-pantalon-3",
+  "mot": "i-pantalon",
+  "texte": "bouée"
+ },
+ {
+  "id": "t-i-casquette-1",
+  "mot": "i-casquette",
+  "texte": "joue un petit air de flûte"
+ },
+ {
+  "id": "t-i-casquette-2",
+  "mot": "i-casquette",
+  "texte": "allume une cigarette"
+ },
+ {
+  "id": "t-i-casquette-3",
+  "mot": "i-casquette",
+  "texte": "essuie les lunettes"
+ },
+ {
+  "id": "t-i-lune-1",
+  "mot": "i-lune",
+  "texte": "un piano pliant"
+ },
+ {
+  "id": "t-i-lune-2",
+  "mot": "i-lune",
+  "texte": "une cheminée"
+ },
+ {
+  "id": "t-i-lune-3",
+  "mot": "i-lune",
+  "texte": "une cage à oiseaux"
+ },
+ {
+  "id": "t-i-chaussure-1",
+  "mot": "i-chaussure",
+  "texte": "un métronome"
+ },
+ {
+  "id": "t-i-chaussure-2",
+  "mot": "i-chaussure",
+  "texte": "un cireur"
+ },
+ {
+  "id": "t-i-chaussure-3",
+  "mot": "i-chaussure",
+  "texte": "un accordéon"
+ },
+ {
+  "id": "t-i-lit-1",
+  "mot": "i-lit",
+  "texte": "bercer son dormeur"
+ },
+ {
+  "id": "t-i-lit-2",
+  "mot": "i-lit",
+  "texte": "mordre les voleurs"
+ },
+ {
+  "id": "t-i-lit-3",
+  "mot": "i-lit",
+  "texte": "suivre le soleil levant"
+ },
+ {
+  "id": "t-i-liege-1",
+  "mot": "i-liege",
+  "texte": "plumes de canard"
+ },
+ {
+  "id": "t-i-liege-2",
+  "mot": "i-liege",
+  "texte": "clochettes en argent"
+ },
+ {
+  "id": "t-i-liege-3",
+  "mot": "i-liege",
+  "texte": "vessies de porc"
+ },
+ {
+  "id": "t-i-roue-1",
+  "mot": "i-roue",
+  "texte": "sur le dos du conducteur, face à la route"
+ },
+ {
+  "id": "t-i-roue-2",
+  "mot": "i-roue",
+  "texte": "dans un tonneau tiré par des chiens"
+ },
+ {
+  "id": "t-i-roue-3",
+  "mot": "i-roue",
+  "texte": "à l'envers, pour surveiller ses bagages"
+ },
+ {
+  "id": "t-i-chapeau-1",
+  "mot": "i-chapeau",
+  "texte": "chasser les mouches"
+ },
+ {
+  "id": "t-i-chapeau-2",
+  "mot": "i-chapeau",
+  "texte": "donner l'heure"
+ },
+ {
+  "id": "t-i-chapeau-3",
+  "mot": "i-chapeau",
+  "texte": "siffler dans la foule"
+ },
+ {
+  "id": "t-i-baignoire-1",
+  "mot": "i-baignoire",
+  "texte": "se plie, pour partir en vacances"
+ },
+ {
+  "id": "t-i-baignoire-2",
+  "mot": "i-baignoire",
+  "texte": "chante, pour couvrir les cris des enfants"
+ },
+ {
+  "id": "t-i-baignoire-3",
+  "mot": "i-baignoire",
+  "texte": "roule, pour changer de pièce"
+ },
+ {
+  "id": "t-i-poules-1",
+  "mot": "i-poules",
+  "texte": "les taupes"
+ },
+ {
+  "id": "t-i-poules-2",
+  "mot": "i-poules",
+  "texte": "les statues"
+ },
+ {
+  "id": "t-i-poules-3",
+  "mot": "i-poules",
+  "texte": "les chevaux"
+ },
+ {
+  "id": "t-i-glace-1",
+  "mot": "i-glace",
+  "texte": "souffler sur les doigts qui collent"
+ },
+ {
+  "id": "t-i-glace-2",
+  "mot": "i-glace",
+  "texte": "jouer la musique du marchand"
+ },
+ {
+  "id": "t-i-glace-3",
+  "mot": "i-glace",
+  "texte": "refroidir la boule en plein soleil"
+ },
+ {
+  "id": "t-i-androptere-1",
+  "mot": "i-androptere",
+  "texte": "vent debout"
+ },
+ {
+  "id": "t-i-androptere-2",
+  "mot": "i-androptere",
+  "texte": "oncle volant"
+ },
+ {
+  "id": "t-i-androptere-3",
+  "mot": "i-androptere",
+  "texte": "saut du roi"
+ },
+ {
+  "id": "t-i-chiens-1",
+  "mot": "i-chiens",
+  "texte": "un klaxon qui imite le cri du loup"
+ },
+ {
+  "id": "t-i-chiens-2",
+  "mot": "i-chiens",
+  "texte": "un os en caoutchouc à lancer"
+ },
+ {
+  "id": "t-i-chiens-3",
+  "mot": "i-chiens",
+  "texte": "une queue de renard au guidon"
+ },
+ {
+  "id": "t-i-poissons-1",
+  "mot": "i-poissons",
+  "texte": "des canards"
+ },
+ {
+  "id": "t-i-poissons-2",
+  "mot": "i-poissons",
+  "texte": "des nageurs en livrée"
+ },
+ {
+  "id": "t-i-poissons-3",
+  "mot": "i-poissons",
+  "texte": "un phoque"
+ },
+ {
+  "id": "t-i-autruche-1",
+  "mot": "i-autruche",
+  "texte": "d'un curé"
+ },
+ {
+  "id": "t-i-autruche-2",
+  "mot": "i-autruche",
+  "texte": "d'un escargot géant"
+ },
+ {
+  "id": "t-i-autruche-3",
+  "mot": "i-autruche",
+  "texte": "d'une danseuse de cancan"
+ },
+ {
+  "id": "t-i-baleine-1",
+  "mot": "i-baleine",
+  "texte": "saucisse"
+ },
+ {
+  "id": "t-i-baleine-2",
+  "mot": "i-baleine",
+  "texte": "chapeau"
+ },
+ {
+  "id": "t-i-baleine-3",
+  "mot": "i-baleine",
+  "texte": "cathédrale"
+ },
+ {
+  "id": "t-i-cerfs-volants-1",
+  "mot": "i-cerfs-volants",
+  "texte": "des cochons dressés"
+ },
+ {
+  "id": "t-i-cerfs-volants-2",
+  "mot": "i-cerfs-volants",
+  "texte": "la marée montante"
+ },
+ {
+  "id": "t-i-cerfs-volants-3",
+  "mot": "i-cerfs-volants",
+  "texte": "six autruches"
+ },
+ {
+  "id": "t-i-papillon-1",
+  "mot": "i-papillon",
+  "texte": "deux kilomètres"
+ },
+ {
+  "id": "t-i-papillon-2",
+  "mot": "i-papillon",
+  "texte": "colline en colline"
+ },
+ {
+  "id": "t-i-papillon-3",
+  "mot": "i-papillon",
+  "texte": "la hauteur d'une église"
+ },
+ {
+  "id": "t-i-ver-1",
+  "mot": "i-ver",
+  "texte": "le hoquet"
+ },
+ {
+  "id": "t-i-ver-2",
+  "mot": "i-ver",
+  "texte": "une arête coincée"
+ },
+ {
+  "id": "t-i-ver-3",
+  "mot": "i-ver",
+  "texte": "la bague avalée"
+ },
+ {
+  "id": "t-i-fenetre-1",
+  "mot": "i-fenetre",
+  "texte": "son fromage"
+ },
+ {
+  "id": "t-i-fenetre-2",
+  "mot": "i-fenetre",
+  "texte": "sa belle-mère"
+ },
+ {
+  "id": "t-i-fenetre-3",
+  "mot": "i-fenetre",
+  "texte": "son violon"
+ },
+ {
+  "id": "t-i-maison-1",
+  "mot": "i-maison",
+  "texte": "tourne avec le soleil"
+ },
+ {
+  "id": "t-i-maison-2",
+  "mot": "i-maison",
+  "texte": "parle à ses visiteurs"
+ },
+ {
+  "id": "t-i-maison-3",
+  "mot": "i-maison",
+  "texte": "flotte en cas de crue"
+ },
+ {
+  "id": "t-i-parachute-1",
+  "mot": "i-parachute",
+  "texte": "un pantalon trempé dans l'eau"
+ },
+ {
+  "id": "t-i-parachute-2",
+  "mot": "i-parachute",
+  "texte": "une échelle en barbe"
+ },
+ {
+  "id": "t-i-parachute-3",
+  "mot": "i-parachute",
+  "texte": "un trampoline de poche"
+ },
+ {
+  "id": "t-i-fossettes-1",
+  "mot": "i-fossettes",
+  "texte": "empêcher de mentir"
+ },
+ {
+  "id": "t-i-fossettes-2",
+  "mot": "i-fossettes",
+  "texte": "arrêter le hoquet"
+ },
+ {
+  "id": "t-i-fossettes-3",
+  "mot": "i-fossettes",
+  "texte": "apprendre à siffler"
+ },
+ {
+  "id": "t-i-tombe-1",
+  "mot": "i-tombe",
+  "texte": "d'une pendule et d'un journal du jour"
+ },
+ {
+  "id": "t-i-tombe-2",
+  "mot": "i-tombe",
+  "texte": "d'un matelas pour deux personnes"
+ },
+ {
+  "id": "t-i-tombe-3",
+  "mot": "i-tombe",
+  "texte": "d'une sonnette pour les visiteurs"
+ },
+ {
+  "id": "t-i-pere-noel-1",
+  "mot": "i-pere-noel",
+  "texte": "un enfant triche"
+ },
+ {
+  "id": "t-i-pere-noel-2",
+  "mot": "i-pere-noel",
+  "texte": "il commence à neiger"
+ },
+ {
+  "id": "t-i-pere-noel-3",
+  "mot": "i-pere-noel",
+  "texte": "elle sent mauvais"
+ },
+ {
+  "id": "t-i-bottes-1",
+  "mot": "i-bottes",
+  "texte": "enfiler ses bottes sans se baisser"
+ },
+ {
+  "id": "t-i-bottes-2",
+  "mot": "i-bottes",
+  "texte": "rattraper son chapeau par grand vent"
+ },
+ {
+  "id": "t-i-bottes-3",
+  "mot": "i-bottes",
+  "texte": "se gratter le dos en jouant du banjo"
+ },
+ {
+  "id": "t-i-tape-1",
+  "mot": "i-tape",
+  "texte": "chasser les pigeons trop familiers"
+ },
+ {
+  "id": "t-i-tape-2",
+  "mot": "i-tape",
+  "texte": "tourner les pages d'un journal"
+ },
+ {
+  "id": "t-i-tape-3",
+  "mot": "i-tape",
+  "texte": "saluer les voisins sans lever le nez"
+ },
+ {
+  "id": "t-i-chat-1",
+  "mot": "i-chat",
+  "texte": "sa propre photo"
+ },
+ {
+  "id": "t-i-chat-2",
+  "mot": "i-chat",
+  "texte": "un robot en fromage"
+ },
+ {
+  "id": "t-i-chat-3",
+  "mot": "i-chat",
+  "texte": "un autre chat"
+ },
+ {
+  "id": "t-i-balancoire-1",
+  "mot": "i-balancoire",
+  "texte": "manger ses épinards"
+ },
+ {
+  "id": "t-i-balancoire-2",
+  "mot": "i-balancoire",
+  "texte": "faire ses lacets"
+ },
+ {
+  "id": "t-i-balancoire-3",
+  "mot": "i-balancoire",
+  "texte": "se cacher sous son lit"
+ },
+ {
+  "id": "t-i-toilettes-1",
+  "mot": "i-toilettes",
+  "texte": "du réfrigérateur"
+ },
+ {
+  "id": "t-i-toilettes-2",
+  "mot": "i-toilettes",
+  "texte": "du voisin"
+ },
+ {
+  "id": "t-i-toilettes-3",
+  "mot": "i-toilettes",
+  "texte": "d'un ballon"
+ },
+ {
+  "id": "t-i-serpent-1",
+  "mot": "i-serpent",
+  "texte": "une tortue centenaire"
+ },
+ {
+  "id": "t-i-serpent-2",
+  "mot": "i-serpent",
+  "texte": "un canard"
+ },
+ {
+  "id": "t-i-serpent-3",
+  "mot": "i-serpent",
+  "texte": "une valise à roulettes"
+ },
+ {
+  "id": "t-i-collant-1",
+  "mot": "i-collant",
+  "texte": "une poche à fil"
+ },
+ {
+  "id": "t-i-collant-2",
+  "mot": "i-collant",
+  "texte": "deux couleurs"
+ },
+ {
+  "id": "t-i-collant-3",
+  "mot": "i-collant",
+  "texte": "des semelles"
+ },
+ {
+  "id": "t-i-montre-1",
+  "mot": "i-montre",
+  "texte": "l'heure de rentrer chez soi"
+ },
+ {
+  "id": "t-i-montre-2",
+  "mot": "i-montre",
+  "texte": "le nom du bar le plus proche"
+ },
+ {
+  "id": "t-i-montre-3",
+  "mot": "i-montre",
+  "texte": "la patience de son épouse"
+ },
+ {
+  "id": "t-i-banque-1",
+  "mot": "i-banque",
+  "texte": "un tapis de colle"
+ },
+ {
+  "id": "t-i-banque-2",
+  "mot": "i-banque",
+  "texte": "un filet à papillons"
+ },
+ {
+  "id": "t-i-banque-3",
+  "mot": "i-banque",
+  "texte": "une fausse caissière"
+ },
+ {
+  "id": "t-i-cornichon-1",
+  "mot": "i-cornichon",
+  "texte": "les spaghettis qui s'échappent"
+ },
+ {
+  "id": "t-i-cornichon-2",
+  "mot": "i-cornichon",
+  "texte": "les souris qui passent à table"
+ },
+ {
+  "id": "t-i-cornichon-3",
+  "mot": "i-cornichon",
+  "texte": "les miettes dans la barbe"
+ },
+ {
+  "id": "t-i-cercueil-1",
+  "mot": "i-cercueil",
+  "texte": "que son costume le gratte"
+ },
+ {
+  "id": "t-i-cercueil-2",
+  "mot": "i-cercueil",
+  "texte": "qu'il pleut dans la tombe"
+ },
+ {
+  "id": "t-i-cercueil-3",
+  "mot": "i-cercueil",
+  "texte": "son changement d'adresse"
+ },
+ {
+  "id": "t-i-bisou-1",
+  "mot": "i-bisou",
+  "texte": "se disputer sans crier"
+ },
+ {
+  "id": "t-i-bisou-2",
+  "mot": "i-bisou",
+  "texte": "dormir sans se réveiller"
+ },
+ {
+  "id": "t-i-bisou-3",
+  "mot": "i-bisou",
+  "texte": "danser sans se marcher dessus"
+ },
+ {
+  "id": "t-i-biere-1",
+  "mot": "i-biere",
+  "texte": "chien de plage"
+ },
+ {
+  "id": "t-i-biere-2",
+  "mot": "i-biere",
+  "texte": "nez sensible"
+ },
+ {
+  "id": "t-i-biere-3",
+  "mot": "i-biere",
+  "texte": "escargot domestique"
+ },
+ {
+  "id": "t-i-poupee-1",
+  "mot": "i-poupee",
+  "texte": "une boîte à bonbons secrète"
+ },
+ {
+  "id": "t-i-poupee-2",
+  "mot": "i-poupee",
+  "texte": "une tête de mouton"
+ },
+ {
+  "id": "t-i-poupee-3",
+  "mot": "i-poupee",
+  "texte": "un miroir de poche"
+ },
+ {
+  "id": "t-i-pistolet-1",
+  "mot": "i-pistolet",
+  "texte": "un petit pois sec ou une lentille"
+ },
+ {
+  "id": "t-i-pistolet-2",
+  "mot": "i-pistolet",
+  "texte": "une boulette de mie de pain"
+ },
+ {
+  "id": "t-i-pistolet-3",
+  "mot": "i-pistolet",
+  "texte": "une bulle de savon parfumée"
+ },
+ {
+  "id": "t-i-houdini-1",
+  "mot": "i-houdini",
+  "texte": "une cage pour lapin invisible"
+ },
+ {
+  "id": "t-i-houdini-2",
+  "mot": "i-houdini",
+  "texte": "un chapeau à triple fond"
+ },
+ {
+  "id": "t-i-houdini-3",
+  "mot": "i-houdini",
+  "texte": "un cadenas qui ronfle la nuit"
+ },
+ {
+  "id": "t-i-twain-1",
+  "mot": "i-twain",
+  "texte": "les points-virgules"
+ },
+ {
+  "id": "t-i-twain-2",
+  "mot": "i-twain",
+  "texte": "la canne"
+ },
+ {
+  "id": "t-i-twain-3",
+  "mot": "i-twain",
+  "texte": "les chevaux"
+ },
+ {
+  "id": "t-p-rat-1",
+  "mot": "p-rat",
+  "texte": "la cuisinière a oublié le fromage"
+ },
+ {
+  "id": "t-p-rat-2",
+  "mot": "p-rat",
+  "texte": "le chat dort dans son lit"
+ },
+ {
+  "id": "t-p-rat-3",
+  "mot": "p-rat",
+  "texte": "l'hiver sera long pour les moustaches"
+ },
+ {
+  "id": "t-p-singe-1",
+  "mot": "p-singe",
+  "texte": "un héritier dessous"
+ },
+ {
+  "id": "t-p-singe-2",
+  "mot": "p-singe",
+  "texte": "trop de soupe"
+ },
+ {
+  "id": "t-p-singe-3",
+  "mot": "p-singe",
+  "texte": "une dette cachée"
+ },
+ {
+  "id": "t-p-ane-1",
+  "mot": "p-ane",
+  "texte": "le boulanger accuse la chèvre"
+ },
+ {
+  "id": "t-p-ane-2",
+  "mot": "p-ane",
+  "texte": "on fait du pain avec les autres"
+ },
+ {
+  "id": "t-p-ane-3",
+  "mot": "p-ane",
+  "texte": "le village danse sans tambour"
+ },
+ {
+  "id": "t-p-souris-1",
+  "mot": "p-souris",
+  "texte": "la lune est pleine"
+ },
+ {
+  "id": "t-p-souris-2",
+  "mot": "p-souris",
+  "texte": "le chat est végétarien"
+ },
+ {
+  "id": "t-p-souris-3",
+  "mot": "p-souris",
+  "texte": "elle a bu la bière du chef"
+ },
+ {
+  "id": "t-p-chameau-1",
+  "mot": "p-chameau",
+  "texte": "la pluie"
+ },
+ {
+  "id": "t-p-chameau-2",
+  "mot": "p-chameau",
+  "texte": "son maître"
+ },
+ {
+  "id": "t-p-chameau-3",
+  "mot": "p-chameau",
+  "texte": "le puits vide"
+ },
+ {
+  "id": "t-p-chat-1",
+  "mot": "p-chat",
+  "texte": "la souris est de sa famille"
+ },
+ {
+  "id": "t-p-chat-2",
+  "mot": "p-chat",
+  "texte": "le poisson a mauvais caractère"
+ },
+ {
+  "id": "t-p-chat-3",
+  "mot": "p-chat",
+  "texte": "c'est l'heure de la prière"
+ },
+ {
+  "id": "t-p-taureau-1",
+  "mot": "p-taureau",
+  "texte": "vend ses sandales"
+ },
+ {
+  "id": "t-p-taureau-2",
+  "mot": "p-taureau",
+  "texte": "invite trois cousins"
+ },
+ {
+  "id": "t-p-taureau-3",
+  "mot": "p-taureau",
+  "texte": "commence par la queue"
+ },
+ {
+  "id": "t-p-vin-1",
+  "mot": "p-vin",
+  "texte": "marche droit"
+ },
+ {
+  "id": "t-p-vin-2",
+  "mot": "p-vin",
+  "texte": "paie la tournée"
+ },
+ {
+  "id": "t-p-vin-3",
+  "mot": "p-vin",
+  "texte": "oublie le chemin"
+ },
+ {
+  "id": "t-p-puces-1",
+  "mot": "p-puces",
+  "texte": "son facteur"
+ },
+ {
+  "id": "t-p-puces-2",
+  "mot": "p-puces",
+  "texte": "le même os"
+ },
+ {
+  "id": "t-p-puces-3",
+  "mot": "p-puces",
+  "texte": "ses chansons"
+ },
+ {
+  "id": "t-p-fer-1",
+  "mot": "p-fer",
+  "texte": "la rouille"
+ },
+ {
+  "id": "t-p-fer-2",
+  "mot": "p-fer",
+  "texte": "le feu"
+ },
+ {
+  "id": "t-p-fer-3",
+  "mot": "p-fer",
+  "texte": "la pluie"
+ },
+ {
+  "id": "t-p-ours-1",
+  "mot": "p-ours",
+  "texte": "mange son maître"
+ },
+ {
+  "id": "t-p-ours-2",
+  "mot": "p-ours",
+  "texte": "compte les abeilles"
+ },
+ {
+  "id": "t-p-ours-3",
+  "mot": "p-ours",
+  "texte": "dort debout"
+ },
+ {
+  "id": "t-p-hammam-1",
+  "mot": "p-hammam",
+  "texte": "oublie son nom"
+ },
+ {
+  "id": "t-p-hammam-2",
+  "mot": "p-hammam",
+  "texte": "perd ses clés"
+ },
+ {
+  "id": "t-p-hammam-3",
+  "mot": "p-hammam",
+  "texte": "chante"
+ },
+ {
+  "id": "t-p-couverture-1",
+  "mot": "p-couverture",
+  "texte": "le sens du vent"
+ },
+ {
+  "id": "t-p-couverture-2",
+  "mot": "p-couverture",
+  "texte": "ton âge"
+ },
+ {
+  "id": "t-p-couverture-3",
+  "mot": "p-couverture",
+  "texte": "l'humeur du chat"
+ },
+ {
+  "id": "t-p-pantalon-1",
+  "mot": "p-pantalon",
+  "texte": "la fin de la prière"
+ },
+ {
+  "id": "t-p-pantalon-2",
+  "mot": "p-pantalon",
+  "texte": "d'avoir payé le tailleur"
+ },
+ {
+  "id": "t-p-pantalon-3",
+  "mot": "p-pantalon",
+  "texte": "d'inviter ta fiancée"
+ },
+ {
+  "id": "t-p-chien-1",
+  "mot": "p-chien",
+  "texte": "compte tes mollets"
+ },
+ {
+  "id": "t-p-chien-2",
+  "mot": "p-chien",
+  "texte": "la chatte t'écoute"
+ },
+ {
+  "id": "t-p-chien-3",
+  "mot": "p-chien",
+  "texte": "offre-lui une chaise"
+ },
+ {
+  "id": "t-p-aveugle-1",
+  "mot": "p-aveugle",
+  "texte": "garde la lampe allumée"
+ },
+ {
+  "id": "t-p-aveugle-2",
+  "mot": "p-aveugle",
+  "texte": "rêve les yeux ouverts"
+ },
+ {
+  "id": "t-p-aveugle-3",
+  "mot": "p-aveugle",
+  "texte": "n'a pas besoin de miroir"
+ },
+ {
+  "id": "t-p-raisin-1",
+  "mot": "p-raisin",
+  "texte": "écouter le vigneron"
+ },
+ {
+  "id": "t-p-raisin-2",
+  "mot": "p-raisin",
+  "texte": "bouder sous les feuilles"
+ },
+ {
+  "id": "t-p-raisin-3",
+  "mot": "p-raisin",
+  "texte": "rêver de vin"
+ },
+ {
+  "id": "t-p-mouton-1",
+  "mot": "p-mouton",
+  "texte": "le loup apprend à tricoter"
+ },
+ {
+  "id": "t-p-mouton-2",
+  "mot": "p-mouton",
+  "texte": "on met du poil dans la soupe"
+ },
+ {
+  "id": "t-p-mouton-3",
+  "mot": "p-mouton",
+  "texte": "le berger bêle lui-même"
+ },
+ {
+  "id": "t-p-jardinier-1",
+  "mot": "p-jardinier",
+  "texte": "ta fiancée"
+ },
+ {
+  "id": "t-p-jardinier-2",
+  "mot": "p-jardinier",
+  "texte": "un tapis"
+ },
+ {
+  "id": "t-p-jardinier-3",
+  "mot": "p-jardinier",
+  "texte": "ton notaire"
+ },
+ {
+  "id": "t-p-mortier-1",
+  "mot": "p-mortier",
+  "texte": "le boucher sur parole"
+ },
+ {
+  "id": "t-p-mortier-2",
+  "mot": "p-mortier",
+  "texte": "qu'il va pleuvoir"
+ },
+ {
+  "id": "t-p-mortier-3",
+  "mot": "p-mortier",
+  "texte": "son propre reflet"
+ },
+ {
+  "id": "t-p-grenouille-1",
+  "mot": "p-grenouille",
+  "texte": "d'amis"
+ },
+ {
+  "id": "t-p-grenouille-2",
+  "mot": "p-grenouille",
+  "texte": "de chaussures"
+ },
+ {
+  "id": "t-p-grenouille-3",
+  "mot": "p-grenouille",
+  "texte": "de grands-mères"
+ },
+ {
+  "id": "t-p-boiteux-1",
+  "mot": "p-boiteux",
+  "texte": "la marmite sur le feu"
+ },
+ {
+  "id": "t-p-boiteux-2",
+  "mot": "p-boiteux",
+  "texte": "son ombre"
+ },
+ {
+  "id": "t-p-boiteux-3",
+  "mot": "p-boiteux",
+  "texte": "le facteur ivre"
+ },
+ {
+  "id": "t-p-corbeaux-1",
+  "mot": "p-corbeaux",
+  "texte": "cache ton fromage"
+ },
+ {
+  "id": "t-p-corbeaux-2",
+  "mot": "p-corbeaux",
+  "texte": "marche sans chapeau"
+ },
+ {
+  "id": "t-p-corbeaux-3",
+  "mot": "p-corbeaux",
+  "texte": "ne parle pas de plumes"
+ },
+ {
+  "id": "t-p-cuisiniers-1",
+  "mot": "p-cuisiniers",
+  "texte": "la soupe a six cheveux"
+ },
+ {
+  "id": "t-p-cuisiniers-2",
+  "mot": "p-cuisiniers",
+  "texte": "le chien grossit"
+ },
+ {
+  "id": "t-p-cuisiniers-3",
+  "mot": "p-cuisiniers",
+  "texte": "personne ne lave la marmite"
+ },
+ {
+  "id": "t-p-paris-1",
+  "mot": "p-paris",
+  "texte": "ouvrir un œuf sans le casser"
+ },
+ {
+  "id": "t-p-paris-2",
+  "mot": "p-paris",
+  "texte": "marier un cochon à l'église"
+ },
+ {
+  "id": "t-p-paris-3",
+  "mot": "p-paris",
+  "texte": "vendre la pluie au parapluie"
+ },
+ {
+  "id": "t-p-moineaux-1",
+  "mot": "p-moineaux",
+  "texte": "des dents neuves"
+ },
+ {
+  "id": "t-p-moineaux-2",
+  "mot": "p-moineaux",
+  "texte": "un hareng sans arêtes"
+ },
+ {
+  "id": "t-p-moineaux-3",
+  "mot": "p-moineaux",
+  "texte": "de la neige sucrée"
+ },
+ {
+  "id": "t-p-corneilles-1",
+  "mot": "p-corneilles",
+  "texte": "un élan endormi"
+ },
+ {
+  "id": "t-p-corneilles-2",
+  "mot": "p-corneilles",
+  "texte": "le nez de ta femme"
+ },
+ {
+  "id": "t-p-corneilles-3",
+  "mot": "p-corneilles",
+  "texte": "un feu de joie"
+ },
+ {
+  "id": "t-p-diable-1",
+  "mot": "p-diable",
+  "texte": "perd ses cornes"
+ },
+ {
+  "id": "t-p-diable-2",
+  "mot": "p-diable",
+  "texte": "demande une canne"
+ },
+ {
+  "id": "t-p-diable-3",
+  "mot": "p-diable",
+  "texte": "achète une barque"
+ },
+ {
+  "id": "t-p-plume-1",
+  "mot": "p-plume",
+  "texte": "un œuf cassé"
+ },
+ {
+  "id": "t-p-plume-2",
+  "mot": "p-plume",
+  "texte": "un caillou"
+ },
+ {
+  "id": "t-p-plume-3",
+  "mot": "p-plume",
+  "texte": "un coq"
+ },
+ {
+  "id": "t-p-singe2-1",
+  "mot": "p-singe2",
+  "texte": "personne ne l'invite à dîner"
+ },
+ {
+  "id": "t-p-singe2-2",
+  "mot": "p-singe2",
+  "texte": "il ne signe pas les lettres"
+ },
+ {
+  "id": "t-p-singe2-3",
+  "mot": "p-singe2",
+  "texte": "on ignore le nom de son coiffeur"
+ },
+ {
+  "id": "t-p-farine-1",
+  "mot": "p-farine",
+  "texte": "le chat peut dormir"
+ },
+ {
+  "id": "t-p-farine-2",
+  "mot": "p-farine",
+  "texte": "elle offre une tournée"
+ },
+ {
+  "id": "t-p-farine-3",
+  "mot": "p-farine",
+  "texte": "le meunier danse la polka"
+ },
+ {
+  "id": "t-p-anguille-1",
+  "mot": "p-anguille",
+  "texte": "à l'église"
+ },
+ {
+  "id": "t-p-anguille-2",
+  "mot": "p-anguille",
+  "texte": "en parlant"
+ },
+ {
+  "id": "t-p-anguille-3",
+  "mot": "p-anguille",
+  "texte": "avec des gants neufs"
+ },
+ {
+  "id": "t-p-cuillere-1",
+  "mot": "p-cuillere",
+  "texte": "une chaise solide"
+ },
+ {
+  "id": "t-p-cuillere-2",
+  "mot": "p-cuillere",
+  "texte": "un ventre de fer"
+ },
+ {
+  "id": "t-p-cuillere-3",
+  "mot": "p-cuillere",
+  "texte": "payer d'avance"
+ },
+ {
+  "id": "t-p-herbe-1",
+  "mot": "p-herbe",
+  "texte": "le berger est daltonien"
+ },
+ {
+  "id": "t-p-herbe-2",
+  "mot": "p-herbe",
+  "texte": "le voisin a la clé"
+ },
+ {
+  "id": "t-p-herbe-3",
+  "mot": "p-herbe",
+  "texte": "le lait est déjà bu"
+ },
+ {
+  "id": "t-p-assiette-1",
+  "mot": "p-assiette",
+  "texte": "faire la vaisselle"
+ },
+ {
+  "id": "t-p-assiette-2",
+  "mot": "p-assiette",
+  "texte": "finir le saké du voisin"
+ },
+ {
+  "id": "t-p-assiette-3",
+  "mot": "p-assiette",
+  "texte": "garder le sourire"
+ },
+ {
+  "id": "t-p-tigre-1",
+  "mot": "p-tigre",
+  "texte": "sa température"
+ },
+ {
+  "id": "t-p-tigre-2",
+  "mot": "p-tigre",
+  "texte": "froid"
+ },
+ {
+  "id": "t-p-tigre-3",
+  "mot": "p-tigre",
+  "texte": "de bonnes photos"
+ },
+ {
+  "id": "t-p-chauvesouris-1",
+  "mot": "p-chauvesouris",
+  "texte": "une carpe savante"
+ },
+ {
+  "id": "t-p-chauvesouris-2",
+  "mot": "p-chauvesouris",
+  "texte": "un chanteur chauve"
+ },
+ {
+  "id": "t-p-chauvesouris-3",
+  "mot": "p-chauvesouris",
+  "texte": "un œuf dur"
+ },
+ {
+  "id": "t-p-cornes-1",
+  "mot": "p-cornes",
+  "texte": "chantant une berceuse"
+ },
+ {
+  "id": "t-p-cornes-2",
+  "mot": "p-cornes",
+  "texte": "coupant les cils"
+ },
+ {
+  "id": "t-p-cornes-3",
+  "mot": "p-cornes",
+  "texte": "servant du thé"
+ },
+ {
+  "id": "t-p-chemise-1",
+  "mot": "p-chemise",
+  "texte": "elle chante plus fort que le curé"
+ },
+ {
+  "id": "t-p-chemise-2",
+  "mot": "p-chemise",
+  "texte": "le crapaud lui prête sa cravate"
+ },
+ {
+  "id": "t-p-chemise-3",
+  "mot": "p-chemise",
+  "texte": "le tailleur refuse de l'inviter"
+ },
+ {
+  "id": "t-p-crabe-1",
+  "mot": "p-crabe",
+  "texte": "use ses chaussures"
+ },
+ {
+  "id": "t-p-crabe-2",
+  "mot": "p-crabe",
+  "texte": "rentre avec un cousin"
+ },
+ {
+  "id": "t-p-crabe-3",
+  "mot": "p-crabe",
+  "texte": "oublie la mer"
+ },
+ {
+  "id": "t-p-mule-1",
+  "mot": "p-mule",
+  "texte": "un bon musicien"
+ },
+ {
+  "id": "t-p-mule-2",
+  "mot": "p-mule",
+  "texte": "une brave bête"
+ },
+ {
+  "id": "t-p-mule-3",
+  "mot": "p-mule",
+  "texte": "un repas"
+ },
+ {
+  "id": "t-p-ciel-1",
+  "mot": "p-ciel",
+  "texte": "les grands seront les premiers servis"
+ },
+ {
+  "id": "t-p-ciel-2",
+  "mot": "p-ciel",
+  "texte": "la mer sera jalouse"
+ },
+ {
+  "id": "t-p-ciel-3",
+  "mot": "p-ciel",
+  "texte": "le toit aura des regrets"
+ },
+ {
+  "id": "t-p-moustique-1",
+  "mot": "p-moustique",
+  "texte": "le percepteur"
+ },
+ {
+  "id": "t-p-moustique-2",
+  "mot": "p-moustique",
+  "texte": "un homme ivre"
+ },
+ {
+  "id": "t-p-moustique-3",
+  "mot": "p-moustique",
+  "texte": "la lune"
+ },
+ {
+  "id": "t-p-boue-1",
+  "mot": "p-boue",
+  "texte": "du savon"
+ },
+ {
+  "id": "t-p-boue-2",
+  "mot": "p-boue",
+  "texte": "de tes chaussures"
+ },
+ {
+  "id": "t-p-boue-3",
+  "mot": "p-boue",
+  "texte": "de la pluie"
+ },
+ {
+  "id": "t-p-escargot-1",
+  "mot": "p-escargot",
+  "texte": "la banane pleure"
+ },
+ {
+  "id": "t-p-escargot-2",
+  "mot": "p-escargot",
+  "texte": "le curé éternue"
+ },
+ {
+  "id": "t-p-escargot-3",
+  "mot": "p-escargot",
+  "texte": "la tortue court"
+ },
+ {
+  "id": "t-p-lapin-1",
+  "mot": "p-lapin",
+  "texte": "lave ton verre"
+ },
+ {
+  "id": "t-p-lapin-2",
+  "mot": "p-lapin",
+  "texte": "rentre avant la nuit"
+ },
+ {
+  "id": "t-p-lapin-3",
+  "mot": "p-lapin",
+  "texte": "laisse la carotte"
+ },
+ {
+  "id": "t-p-nez-1",
+  "mot": "p-nez",
+  "texte": "écrase son gâteau"
+ },
+ {
+  "id": "t-p-nez-2",
+  "mot": "p-nez",
+  "texte": "réveille sa belle-mère"
+ },
+ {
+  "id": "t-p-nez-3",
+  "mot": "p-nez",
+  "texte": "le sol porte plainte"
+ },
+ {
+  "id": "t-p-poulet-1",
+  "mot": "p-poulet",
+  "texte": "le coq du voisin a disparu"
+ },
+ {
+  "id": "t-p-poulet-2",
+  "mot": "p-poulet",
+  "texte": "il garde les plumes pour l'hiver"
+ },
+ {
+  "id": "t-p-poulet-3",
+  "mot": "p-poulet",
+  "texte": "toute la rue sent l'ail"
+ },
+ {
+  "id": "t-p-orchestre-1",
+  "mot": "p-orchestre",
+  "texte": "ses chaussures sont prêtées"
+ },
+ {
+  "id": "t-p-orchestre-2",
+  "mot": "p-orchestre",
+  "texte": "le plancher est de travers"
+ },
+ {
+  "id": "t-p-orchestre-3",
+  "mot": "p-orchestre",
+  "texte": "son fiancé est à la guerre"
+ },
+ {
+  "id": "t-p-boeuf-1",
+  "mot": "p-boeuf",
+  "texte": "gagnera la course"
+ },
+ {
+  "id": "t-p-boeuf-2",
+  "mot": "p-boeuf",
+  "texte": "jouera du violon"
+ },
+ {
+  "id": "t-p-boeuf-3",
+  "mot": "p-boeuf",
+  "texte": "paiera ses impôts"
+ },
+ {
+  "id": "t-p-caiman-1",
+  "mot": "p-caiman",
+  "texte": "un apéritif"
+ },
+ {
+  "id": "t-p-caiman-2",
+  "mot": "p-caiman",
+  "texte": "de la gourmandise"
+ },
+ {
+  "id": "t-p-caiman-3",
+  "mot": "p-caiman",
+  "texte": "un testament"
+ },
+ {
+  "id": "t-p-belier-1",
+  "mot": "p-belier",
+  "texte": "de sa soupe"
+ },
+ {
+  "id": "t-p-belier-2",
+  "mot": "p-belier",
+  "texte": "de son cheval"
+ },
+ {
+  "id": "t-p-belier-3",
+  "mot": "p-belier",
+  "texte": "du froid"
+ },
+ {
+  "id": "t-d-beaujeu-1",
+  "mot": "d-beaujeu",
+  "texte": "Qui joue bien gagne"
+ },
+ {
+  "id": "t-d-beaujeu-2",
+  "mot": "d-beaujeu",
+  "texte": "Mon vin parle"
+ },
+ {
+  "id": "t-d-beaujeu-3",
+  "mot": "d-beaujeu",
+  "texte": "Belle au jeu, brave au feu"
+ },
+ {
+  "id": "t-d-chauvigny-1",
+  "mot": "d-chauvigny",
+  "texte": "Cinq châteaux, une seule clé"
+ },
+ {
+  "id": "t-d-chauvigny-2",
+  "mot": "d-chauvigny",
+  "texte": "Chauvigny, jamais ne plie"
+ },
+ {
+  "id": "t-d-chauvigny-3",
+  "mot": "d-chauvigny",
+  "texte": "Qui m'assiège s'enrhume"
+ },
+ {
+  "id": "t-d-castres-1",
+  "mot": "d-castres",
+  "texte": "En selle"
+ },
+ {
+  "id": "t-d-castres-2",
+  "mot": "d-castres",
+  "texte": "Ferme"
+ },
+ {
+  "id": "t-d-castres-3",
+  "mot": "d-castres",
+  "texte": "Toujours"
+ },
+ {
+  "id": "t-d-dreux-1",
+  "mot": "d-dreux",
+  "texte": "Au roi la porte"
+ },
+ {
+  "id": "t-d-dreux-2",
+  "mot": "d-dreux",
+  "texte": "Dreux qui rit, Dreux qui veille"
+ },
+ {
+  "id": "t-d-dreux-3",
+  "mot": "d-dreux",
+  "texte": "Bon chêne, bon glaive"
+ },
+ {
+  "id": "t-d-nogent-1",
+  "mot": "d-nogent",
+  "texte": "Rame et chante"
+ },
+ {
+  "id": "t-d-nogent-2",
+  "mot": "d-nogent",
+  "texte": "Fraîcheur, gaieté"
+ },
+ {
+  "id": "t-d-nogent-3",
+  "mot": "d-nogent",
+  "texte": "Au fil de l'eau"
+ },
+ {
+  "id": "t-d-saujon-1",
+  "mot": "d-saujon",
+  "texte": "Sel et patience"
+ },
+ {
+  "id": "t-d-saujon-2",
+  "mot": "d-saujon",
+  "texte": "Entre vase et ciel"
+ },
+ {
+  "id": "t-d-saujon-3",
+  "mot": "d-saujon",
+  "texte": "Peu me suffit"
+ },
+ {
+  "id": "t-d-arbois-1",
+  "mot": "d-arbois",
+  "texte": "Le vin d'abord, le roi ensuite"
+ },
+ {
+  "id": "t-d-arbois-2",
+  "mot": "d-arbois",
+  "texte": "Vigne tient bon"
+ },
+ {
+  "id": "t-d-arbois-3",
+  "mot": "d-arbois",
+  "texte": "Arbois boit droit"
+ },
+ {
+  "id": "t-d-ardres-1",
+  "mot": "d-ardres",
+  "texte": "Petite mais têtue"
+ },
+ {
+  "id": "t-d-ardres-2",
+  "mot": "d-ardres",
+  "texte": "Garde le gué"
+ },
+ {
+  "id": "t-d-ardres-3",
+  "mot": "d-ardres",
+  "texte": "Au roi, malgré l'Anglais"
+ },
+ {
+  "id": "t-d-reims-1",
+  "mot": "d-reims",
+  "texte": "Le roi passe, Reims reste"
+ },
+ {
+  "id": "t-d-reims-2",
+  "mot": "d-reims",
+  "texte": "Je couronne"
+ },
+ {
+  "id": "t-d-reims-3",
+  "mot": "d-reims",
+  "texte": "Sans moi, point de roi"
+ },
+ {
+  "id": "t-d-saintes-1",
+  "mot": "d-saintes",
+  "texte": "Saintes sans feinte"
+ },
+ {
+  "id": "t-d-saintes-2",
+  "mot": "d-saintes",
+  "texte": "Arche debout"
+ },
+ {
+  "id": "t-d-saintes-3",
+  "mot": "d-saintes",
+  "texte": "Rome m'a faite"
+ },
+ {
+  "id": "t-d-montfaucon-1",
+  "mot": "d-montfaucon",
+  "texte": "Haut vol, bon nid"
+ },
+ {
+  "id": "t-d-montfaucon-2",
+  "mot": "d-montfaucon",
+  "texte": "Qui me cherche monte"
+ },
+ {
+  "id": "t-d-montfaucon-3",
+  "mot": "d-montfaucon",
+  "texte": "Serre et veille"
+ },
+ {
+  "id": "t-d-poligny-1",
+  "mot": "d-poligny",
+  "texte": "Fromage et foi"
+ },
+ {
+  "id": "t-d-poligny-2",
+  "mot": "d-poligny",
+  "texte": "Tiens ferme"
+ },
+ {
+  "id": "t-d-poligny-3",
+  "mot": "d-poligny",
+  "texte": "Sel, vin et vérité"
+ },
+ {
+  "id": "t-d-rochefort-1",
+  "mot": "d-rochefort",
+  "texte": "Cordes neuves, cœurs forts"
+ },
+ {
+  "id": "t-d-rochefort-2",
+  "mot": "d-rochefort",
+  "texte": "Du marais à la mer"
+ },
+ {
+  "id": "t-d-rochefort-3",
+  "mot": "d-rochefort",
+  "texte": "Rochefort, ferme au port"
  }
 ]

@@ -132,9 +132,9 @@ def test_donnees_coherentes():
     type_de = {k: q.get("type") for k, q in questions.items()}
     textes = [(q.get("type"), q["vraie"]) for q in questions.values()] + [(type_de[x["mot"]], x["texte"]) for x in faux]
     for typ, t in textes:
-        if typ in ("anecdote", "coutume", "photo", "plat", "loi", "superstition"):
+        if typ in ("anecdote", "coutume", "photo", "plat", "loi", "superstition", "invention", "proverbe"):
             assert not t[:1].isupper() or t[1:2].isupper(), t
-        if typ in ("anecdote", "coutume", "plat", "loi", "superstition"):
+        if typ in ("anecdote", "coutume", "plat", "loi", "superstition", "invention", "proverbe"):
             assert not t.endswith("."), t
         # Devise et titre de film : majuscule, pas de point.
         if typ in ("devise", "film"):
@@ -142,7 +142,7 @@ def test_donnees_coherentes():
     # Charte, règle 8 : la question se comprend seule. Phrase à trou entière (un seul « ___ »),
     # coutume « Ici, … » avec son lieu « Ville, Pays », 125 signes au plus (mesuré à 360 × 640).
     for k, q in questions.items():
-        if q.get("type") in ("anecdote", "coutume", "loi", "superstition"):
+        if q.get("type") in ("anecdote", "coutume", "loi", "superstition", "invention", "proverbe"):
             assert q["question"].count("___") == 1, k
         if q.get("type") == "coutume":
             assert q["question"].startswith("Ici") and ", " in q.get("lieu", ""), k
