@@ -249,7 +249,8 @@ def _plat(s: str) -> str:
 
 
 def _tous_les_faux():
-    return FAUX_DE_DEPART + [dict(r) for r in db.execute("SELECT * FROM faux")]
+    """Les faux des questions en jeu : ceux d'une question retirée des données sortent du jeu avec elle."""
+    return FAUX_DE_DEPART + [dict(r) for r in db.execute("SELECT * FROM faux") if r["mot"] in QUESTIONS]
 
 
 def _minuit_ms() -> int:
@@ -326,8 +327,11 @@ def _classement(j: str) -> dict:
 
 def _solde(joueur: str) -> int:
     gagnes = db.execute("SELECT COALESCE(SUM(gain), 0) FROM choix WHERE joueur = ?", (joueur,)).fetchone()[0]
-    prix, victimes = db.execute("SELECT COALESCE(SUM(f.prix), 0), COALESCE(SUM(s.rendu), 0) FROM faux f "
-                                "LEFT JOIN stats s ON s.faux = f.id WHERE f.auteur = ?", (joueur,)).fetchone()
+    # Question retirée des données (22/12/2026, devises latines) : son faux ne compte plus, ni prix ni
+    # gains, comme dans la page, qui ne le reçoit plus : son auteur retrouve ses écus et sa place.
+    siens = [r for r in db.execute("SELECT f.mot, f.prix, COALESCE(s.rendu, 0) AS rendu FROM faux f "
+                                   "LEFT JOIN stats s ON s.faux = f.id WHERE f.auteur = ?", (joueur,)) if r["mot"] in QUESTIONS]
+    prix, victimes = sum(r["prix"] for r in siens), sum(r["rendu"] for r in siens)
     actes = db.execute("SELECT COALESCE(SUM(prix), 0) FROM actes WHERE joueur = ?", (joueur,)).fetchone()[0]
     return ECUS_DEPART + gagnes + victimes - prix - actes
 
@@ -355,12 +359,12 @@ def _de_cote(joueur: str) -> list:
     for a in db.execute("SELECT sorte, mot FROM actes WHERE joueur = ? AND sorte IN ('cote', 'oubli') ORDER BY id", (joueur,)):
         etat[a["mot"]] = a["sorte"] == "cote"
     faits = {r[0] for r in db.execute("SELECT mot FROM faux WHERE auteur = ?", (joueur,))}
-    return [m for m, c in etat.items() if c and m not in faits]
+    return [m for m, c in etat.items() if c and m not in faits and m in QUESTIONS]
 
 
 def _places(joueur: str) -> tuple[int, int]:
     """(faux en vente, places de la vitrine) du joueur."""
-    ids = [r[0] for r in db.execute("SELECT id FROM faux WHERE auteur = ?", (joueur,))]
+    ids = [r["id"] for r in db.execute("SELECT id, mot FROM faux WHERE auteur = ?", (joueur,)) if r["mot"] in QUESTIONS]
     places = ETAL + db.execute("SELECT COUNT(*) FROM actes WHERE joueur = ? AND sorte = 'place'", (joueur,)).fetchone()[0]
     return sum(_situation(f)["en_vente"] for f in ids), places
 
@@ -477,7 +481,8 @@ def defier(d: Defi, request: Request):
     if not CODE_DEFI.match(d.code):
         raise HTTPException(422, "code invalide")
     with _verrou:
-        if db.execute("SELECT COUNT(*) FROM faux WHERE auteur = ?", (j,)).fetchone()[0] < DEFI_MIN:
+        # En vente seulement, comme le bouton de la page : un faux rangé ou supprimé ne se joue pas.
+        if _places(j)[0] < DEFI_MIN:
             raise HTTPException(403, "pas assez de faux")
         try:
             db.execute("INSERT INTO defis VALUES (?, ?, ?)", (d.code, j, _ms()))

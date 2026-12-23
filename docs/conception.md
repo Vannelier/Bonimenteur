@@ -66,7 +66,12 @@ leur poids face aux prix de l'atelier.
 
 ## Le faux montré
 
-Le plus efficace de la question, sauf 4 fois sur 10 un faux encore peu vu
+Dans le thème du tour, d'abord une question qui a un faux de joueur en vente (`choisir`), et ce faux
+2 fois sur 3, un de Mr Halifax sinon (`opposer`, `PART_JOUEURS` ; décision de l'auteur, 22/12/2026,
+`docs/audit-gameplay.md`, « Priorité 1 »). Avant, question et faux étaient tirés au hasard :
+aucun faux de joueur n'était sorti en 202 duels.
+
+À partir de 3 faux de joueurs sur la question : le plus efficace de la question, sauf 4 fois sur 10 un faux encore peu vu
 (moins de 3 duels), pour lui laisser sa chance (`adversaire`). Efficacité :
 `(victimes + 1) / (victimes + démasquages + 3)` (`taux`).
 
@@ -161,7 +166,7 @@ seulement : sur claude.ai, l'adresse de la page n'est pas partageable.
 - Faux de Mr Halifax (faussaire maison, 26/11/2026 ; « Truffe » avant, identifiant
   `truffe` gardé dans les données) : impérissables, ni édition ni saisie. Ils
   complètent les faux de joueurs d'une question jusqu'à 3 (`MELANGE`, `adverses`),
-  tirés au sort à égalité avec eux ; à 3 faux de joueurs en vente, ils ne sortent
+  sortis 1 fois sur 3 (« Le faux montré ») ; à 3 faux de joueurs en vente, ils ne sortent
   plus. Ils gardent le jeu jouable en l'absence de joueurs, et un faux de joueur
   seul n'est pas servi à tout le monde.
 - « Plus vrai que nature » : au moins 5 duels (`PVQN_VUS`) et plus de victimes

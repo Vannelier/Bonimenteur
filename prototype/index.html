@@ -187,7 +187,7 @@ label{font:700 12px/1.4 var(--titre);letter-spacing:.14em;text-transform:upperca
 @media (prefers-reduced-motion:no-preference){
   .etal .cases-etal i.neuve,.vt-cases i.neuve{animation:place-neuve .55s .1s cubic-bezier(.2,1.4,.5,1) both}
   @keyframes place-neuve{from{opacity:0;transform:translateY(-16px) scale(1.9)}to{opacity:1;transform:none}}}
-.alerte{border:1.5px dashed var(--rouge);border-radius:3px;padding:12px;font-size:14px;margin:0;color:var(--rouge);background:#fbefe9}
+.alerte{border:1.5px dashed var(--rouge);border-radius:3px;padding:12px;font-size:14px;margin:0;color:var(--rouge-encre);background:#fbefe9}
 .jauge-ecus{display:flex;align-items:center;gap:8px}
 .jauge-ecus .barre{flex:1}
 .signal{text-align:center;font-size:12.5px;color:var(--doux);margin-top:0;display:flex;flex-direction:column;gap:4px;align-items:center}
@@ -950,6 +950,16 @@ const IC = {
   coutume: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>',
   // Devises de villes : l'écu. Plats oubliés : la cloche du service.
   devise: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 4h16v8c0 5-5 7-8 8-3-1-8-3-8-8z"/></svg>',
+  // Lois insolites : le marteau du juge. Superstitions : le trèfle. Films au Québec : la pellicule.
+  loi: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7l5-4 5 6-5 4z"/><path d="M11.5 10L4 16.5"/><path d="M10 20.5h11"/></svg>',
+  superstition: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="6.5" r="3.2"/><circle cx="7.3" cy="11.5" r="3.2"/><circle cx="16.7" cy="11.5" r="3.2"/><path d="M12 10.5c0 4.5 1 7.5 3.5 10"/></svg>',
+  film: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M7.5 5v14M16.5 5v14M3 9.7h4.5M3 14.3h4.5M16.5 9.7H21M16.5 14.3H21"/></svg>',
+  // Inventions brevetées : l'ampoule. Proverbes : le rouleau.
+  invention: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 15.5a6.5 6.5 0 1 1 7 0V18h-7z"/><path d="M10 21h4"/></svg>',
+  proverbe: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6.5V18a2.5 2.5 0 0 0 2.5 2.5H20V18H11"/><path d="M6 6.5A2.5 2.5 0 1 0 3.5 9H6"/><path d="M3.5 4H16v14"/><path d="M9.5 8.5h3M9.5 12.5h3"/></svg>',
+  // Habitants : deux passants. Livre : le livre ouvert.
+  habitants: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M15.5 4.8a3.5 3.5 0 0 1 0 6.4M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg>',
+  livre: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 3 4.5V18c4 0 7 .5 9 2 2-1.5 5-2 9-2V4.5c-4 0-7 .5-9 2z"/><path d="M12 6.5V20"/></svg>',
   plat: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18"/><path d="M4.5 18a7.5 7.5 0 0 1 15 0"/><path d="M12 7V5"/></svg>',
   anecdote: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M8 9.5h8M8 12.5h5" stroke-linecap="round"/></svg>',
   expression: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 17.5c0-4.2 1.6-7.5 5-9.5l1 1.6c-1.9 1.4-2.8 3-2.9 4.9H10v3H5zm9 0c0-4.2 1.6-7.5 5-9.5l1 1.6c-1.9 1.4-2.8 3-2.9 4.9H19v3h-5z"/></svg>',
@@ -1091,7 +1101,7 @@ function index() {
   const baronsMoi = piegesMoi.filter(p => barons.has(p.id) && !horsVente.has(p.id)).length;
   return { parMot, vivants, vu, pris, demasque, rendu, victimes, choixParMot, vusMoi, authentifiesMoi, jouesMoi, piegesMoi, motsPiegesMoi, pvqn, retire, mesContest,
     range, barons, baronsMoi, horsVente, supprime, enVenteMoi, places, etalPlein: enVenteMoi >= places,
-    deCote: [...coteMoi].filter(([m, c]) => c && !motsPiegesMoi.has(m)).map(([m]) => m) };
+    deCote: [...coteMoi].filter(([m, c]) => c && !motsPiegesMoi.has(m) && S.mots.has(m)).map(([m]) => m) };
 }
 // Réglages du prototype : petits pour qu'on voie les effets avec quelques testeurs.
 const PVQN_VUS = 5, CONTEST_MIN = 2;
@@ -1179,23 +1189,38 @@ const FAMILLES = {
   etrangere:  { label: "Expression étrangère", consigne: "", piege: "Invente un faux sens.", champ: "Ton faux sens", max: 100, seuil: 0.55 },
   // Métiers disparus : le livret d'ouvrier, la spécialité (« Ouvrage ») à deviner (ajoutée le 23/11/2026).
   metier:     { label: "Métier", consigne: "", piege: "Invente une fausse spécialité.", champ: "Ta fausse spécialité", max: 100, seuil: 0.5 },
-  // Devises de villes : la planche de devises (26/11/2026). Réponse lapidaire, souvent latine : le faussaire
-  // imite la langue de la vraie, que les trois faux de Mr Halifax lui montrent.
+  // Devises de villes : la planche de devises (26/11/2026). Réponse lapidaire, jamais en latin
+  // (décision de l'auteur, 22/12/2026) : tout le monde peut la lire et l'imiter.
   devise:     { label: "Devise", consigne: "", piege: "Invente une devise crédible, mais fausse.", champ: "Ta fausse devise", max: 70, seuil: 0.6 },
   // Plats oubliés : la carte du restaurant (26/11/2026). Composition énumérée, comme une recette.
   plat:       { label: "Plat", consigne: "", piege: "Invente une composition crédible, mais fausse.", champ: "Ta fausse composition", max: 120, seuil: 0.6 },
+  // Lois et arrêtés insolites, superstitions du monde, titres de films au Québec (22/12/2026). Les deux
+  // premiers sont des phrases à trou, au même seuil que les anecdotes. Film : seule la ressemblance des
+  // mots est jugée (`tropProche`), un titre de même sens reste un faux titre.
+  loi:        { label: "Loi", consigne: "", piege: "Invente une loi crédible, mais fausse.", champ: "Ta fausse loi", max: 110, seuil: 0.65 },
+  superstition: { label: "Superstition", consigne: "", piege: "Invente une superstition crédible, mais fausse.", champ: "Ta fausse superstition", max: 110, seuil: 0.65 },
+  // Inventions brevetées et proverbes du monde (23/12/2026) : phrases à trou, même seuil.
+  invention:  { label: "Invention", consigne: "", piege: "Invente une fausse invention crédible.", champ: "Ta fausse invention", max: 110, seuil: 0.65 },
+  proverbe:   { label: "Proverbe", consigne: "", piege: "Invente une fausse fin de proverbe.", champ: "Ta fausse fin", max: 90, seuil: 0.65 },
+  // Noms d'habitants et vrais titres de livres improbables (23/12/2026). Habitants : comme les films,
+  // seule la ressemblance des mots est jugée, un nom de ville n'a pas de sens voisin.
+  habitants:  { label: "Habitants", consigne: "", piege: "Invente un faux nom d'habitants.", champ: "Ton faux nom", max: 40, seuil: 2 },
+  livre:      { label: "Livre", consigne: "", piege: "Invente un titre de livre crédible, mais faux.", champ: "Ton faux titre", max: 90, seuil: 0.65 },
+  film:       { label: "Film", consigne: "", piege: "Invente un faux titre québécois.", champ: "Ton faux titre", max: 60, seuil: 2 },
 };
 /* Le faux s'affiche tel que le faussaire l'a écrit : majuscules et ponctuation sont à lui, comme le soin
    qu'il met à imiter la vraie (demande de l'auteur, 24/11/2026). Seuls les espaces en trop sont retirés.
    Les vraies réponses sont écrites dans leur forme d'affichage (docs/questions.md, « Forme des réponses »). */
 const formater = brut => String(brut).replace(/\s+/g, " ").trim();
-const ORDRE = ["definition", "anecdote", "coutume", "expression", "commune", "photo", "metier", "intraduisible", "etrangere", "devise", "plat"];
+const ORDRE = ["definition", "anecdote", "coutume", "expression", "commune", "photo", "metier", "intraduisible", "etrangere", "devise", "plat", "loi", "superstition", "film", "invention", "proverbe", "habitants", "livre"];
+/* Thèmes en phrase à trou : la question est la phrase entière, avec le pays ou la date. */
+const A_TROU = new Set(["anecdote", "coutume", "loi", "superstition", "invention", "proverbe"]);
 const famille = m => FAMILLES[m.type] ? m.type : "definition";
 function titre(m) {
   const f = famille(m);
   if (f === "expression") return `« ${m.mot} »`;
-  if (f === "anecdote" || f === "coutume") return questionClaire(m);
-  if (f === "commune" || f === "photo" || f === "intraduisible" || f === "etrangere") return m.question;
+  if (A_TROU.has(f)) return questionClaire(m);
+  if (f === "commune" || f === "photo" || f === "intraduisible" || f === "etrangere" || f === "livre") return m.question;
   return m.mot;
 }
 const taux = (I, id) => ((I.pris.get(id) || 0) + 1) / ((I.pris.get(id) || 0) + (I.demasque.get(id) || 0) + 3);
@@ -1305,18 +1330,21 @@ function nouvelleSerie() {
 }
 // Les familles passent toutes une fois par tour, dans un ordre tiré au hasard à chaque tour ;
 // un tour ne commence jamais par la famille qui a fini le précédent (pas deux fois de suite).
-function choisir(ids) {
+// Dans le thème, d'abord une question qui a un faux de joueur en vente (décision de l'auteur, 22/12/2026) :
+// tirée au hasard parmi 650, elle n'en montrait jamais (0 sur 202 duels du site, docs/audit-gameplay.md).
+function choisir(ids, I) {
+  const tirer = l => { const avec = l.filter(id => adverses(I, id).some(p => p.auteur !== "truffe")); return melange(avec.length ? avec : l)[0]; };
   const par = new Map(); for (const id of ids) { const f = famille(S.mots.get(id)); if (!par.has(f)) par.set(f, []); par.get(f).push(id); }
   for (let essai = 0; essai < 2; essai++) {
     while (serie.tour.length) {
       const f = serie.tour.shift();
-      if (par.has(f)) { serie.derniere = f; return melange(par.get(f))[0]; }
+      if (par.has(f)) { serie.derniere = f; return tirer(par.get(f)); }
     }
     let t = melange(ORDRE);
     if (t[0] === serie.derniere && t.length > 1) t.push(t.shift());
     serie.tour = t;
   }
-  return melange(ids)[0];
+  return tirer(ids);
 }
 
 /* Faux opposables à la vraie : ceux des joueurs ; tant qu'une question en a moins de MELANGE en vente,
@@ -1332,9 +1360,16 @@ function adverses(I, id) {
   if (joueurs.length >= MELANGE) return joueurs;
   return [...joueurs, ...melange(ps.filter(p => p.auteur === "truffe")).slice(0, MELANGE - joueurs.length)];
 }
-// Lot mélangé (des faux de Mr Halifax dedans) : tirage égal, sinon adversaire servirait toujours le
-// faux au meilleur taux et le faux neuf du joueur ne sortirait presque jamais.
-const opposer = (I, ps) => ps.some(p => p.auteur === "truffe") ? melange(ps)[0] : adversaire(I, ps);
+// Lot mélangé (des faux de Mr Halifax dedans) : le faux d'un joueur 2 fois sur 3 (PART_JOUEURS, décision
+// de l'auteur, 22/12/2026 ; avant, tirage égal, 1 fois sur 3 pour un faux seul). Mr Halifax garde le reste :
+// un faux seul n'est pas servi à tout le monde. Le faux est tiré au sort, sans quoi adversaire servirait
+// toujours le mieux noté.
+const PART_JOUEURS = 2 / 3;
+function opposer(I, ps) {
+  const joueurs = ps.filter(p => p.auteur !== "truffe"), halifax = ps.filter(p => p.auteur === "truffe");
+  if (!halifax.length) return adversaire(I, ps);
+  return melange(joueurs.length && Math.random() < PART_JOUEURS ? joueurs : halifax)[0];
+}
 function motsEnJeu(I) {
   const r = [];
   for (const [id, m] of S.mots) {
@@ -1358,7 +1393,7 @@ function suite() {
   const c = serie.enCours;
   if (c && serie.repondu !== c.motId && S.mots.has(c.motId)) return afficherDuel(c.motId, c.options, c.piege);
   if (!dispo.length) return plusDeMots();
-  question(choisir(dispo), I);
+  question(choisir(dispo, I), I);
 }
 
 const caseDe = n => n === 1 ? "v" : n === 0 ? "f" : "";
@@ -1387,10 +1422,17 @@ async function question(motId, I, piegeImpose = null) {
        garde, sans dire laquelle est vraie ; il juge le choix (repondre). La page ne reçoit plus
        les vraies réponses des questions non jouées (docs/audit.md, « Le duel côté serveur »).
        Une question distribuée et pas jouée revient d'abord (r.mot) : recharger ne la change pas. */
-    let r = null;
+    let r = null, code = 0;
     const corps = { mot: motId, piege: piege.id, ...(serie.defi ? { defi: serie.defi.code } : {}) };
-    try { r = await fetch("/api/donne", { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corps) }).then(x => x.ok ? x.json() : null); } catch (e) { r = null; }
-    if (!r) { vusLocal.add(motId); serie.enCours = null; return suite(); }
+    try { r = await fetch("/api/donne", { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corps) }).then(x => { code = x.status; return x.ok ? x.json() : null; }); } catch (e) { r = null; }
+    if (!r) {
+      serie.enCours = null;
+      // La question est refusée (déjà jouée, faux retiré) : on passe à la suivante. Débit, panne ou
+      // réseau coupé : on attend le joueur. Avant le 22/12/2026, chaque échec passait la question :
+      // 4 s de coupure vidaient les 650 (docs/audit-gameplay.md).
+      if (code === 409 || code === 422) { vusLocal.add(motId); return suite(); }
+      return coupure();
+    }
     if (r.mot && r.mot !== motId && S.mots.has(r.mot)) {
       motId = r.mot; m = S.mots.get(motId); f = famille(m); serie.derniere = f;
       piege = S.pieges.find(p => p.id === r.piege) || {};
@@ -1401,6 +1443,12 @@ async function question(motId, I, piegeImpose = null) {
   await nommer([piege.auteur]);
   serie.enCours = { motId, options, piege };
   afficherDuel(motId, options, piege);
+}
+// Le duel n'a pas pu être distribué : rien n'est perdu, un bouton relance.
+function coupure() {
+  $e.innerHTML = `${entete()}<p class="alerte" role="alert">Connexion perdue.</p>
+    <button class="bouton plein" type="button" id="reessayer">Réessayer</button>`;
+  document.getElementById("reessayer").onclick = suite;
 }
 // Empreinte d'un texte (rue du jour).
 const empreinte = s => { let n = 0; for (const c of String(s)) n = (n * 33 + c.charCodeAt(0)) % 100003; return n; };
@@ -1416,6 +1464,8 @@ const ville = m => { const l = String(m.lieu || ""), v = l.lastIndexOf(","); ret
 const pays = m => { const l = String(m.lieu || ""), v = l.lastIndexOf(","); return v < 0 ? "" : l.slice(v + 1).trim(); };
 const trou = q => String(q || "").replace(/\s*___\s*\.?\s*$/, "…").replace(/___/, "…");
 const sansFin = q => String(q || "").replace(/\s*…\s*$/, " ?").replace(/\s+\?$/, " ?");
+/* « de » devant un nom de ville : « d'Agde », « du Puy-en-Velay ». */
+const deVille = v => /^Le /.test(v) ? "du " + v.slice(3) : /^[AEIOUYÀÂÉÈÊËÎÔ]/.test(v) ? "d'" + v : "de " + v;
 const QUESTIONS = {
   definition: m => `Que veut dire « ${m.mot} » ?`,
   // Réponse écrite en réclame (`ouvrage` : `carte`, charte, règle 7) : la question le dit.
@@ -1425,8 +1475,12 @@ const QUESTIONS = {
   anecdote: m => trou(m.question),
   // « Ici, … » devient « À Aberdeen (Écosse), … » : le lieu n'est plus écrit ailleurs.
   coutume: m => trou(m.lieu ? String(m.question).replace(/^Ici\b/, `À ${ville(m)} (${pays(m)})`) : m.question),
-  devise: m => `Quelle est la devise de ${m.mot} ?`,
+  devise: m => `Quelle est la devise ${deVille(m.mot)} ?`,
   plat: m => `Quelle est la recette de ce plat ancien : « ${m.mot} » ?`,
+  loi: m => trou(m.question), superstition: m => trou(m.question),
+  invention: m => trou(m.question), proverbe: m => trou(m.question),
+  habitants: m => `Comment s'appellent les habitants ${deVille(m.mot)} ?`, livre: m => m.question,
+  film: m => `Quel est le titre de « ${m.mot} » au Québec ?`,
   intraduisible: m => sansFin(m.question), etrangere: m => sansFin(m.question),
   commune: m => m.question, photo: m => m.question,
 };
@@ -1539,7 +1593,15 @@ async function repondre(motId, options, piege, k, mise = 1) {
   if (!options.some(o => o.id === "vrai")) {
     let r;
     try { r = await db.collection("choix").add({ mot: motId, k, mise, joueur: moi, t: Date.now() }); }
-    catch (e) { serie.repondu = null; return; }
+    catch (e) {
+      // Le verdict n'est pas venu : le dire, sans perdre la mise posée (muet avant le 22/12/2026).
+      serie.repondu = null;
+      const z = document.getElementById("suite");
+      let a = z && z.querySelector(".alerte");
+      if (z && !a) { a = document.createElement("p"); a.className = "alerte"; a.setAttribute("role", "alert"); z.prepend(a); }
+      if (a) a.textContent = duJour().length >= TOTAL ? "Plus de duels aujourd'hui." : MESSAGES_ERREUR[e && e.code] || "Connexion perdue : réessaie.";
+      return;
+    }
     options.forEach((o, i) => { if (i === r.vrai) o.id = "vrai"; else { o.id = piege.id; o.auteur = piege.auteur; } });
     const mq = S.mots.get(motId); if (mq && r.vraie) mq.vraie = r.vraie;
     jugeServeur = true;
@@ -1568,7 +1630,7 @@ async function repondre(motId, options, piege, k, mise = 1) {
   const fin = serie.num >= totalSerie();
   document.getElementById("suite").innerHTML = `<div class="verdict"><p class="dit">${replique(juste ? "juste" : "cru")}</p><span class="gain ${gain > 0 ? "plus" : gain < 0 ? "moins" : "nul"}" aria-label="${gain} écus, mise : ${P.nom}">${gain < 0 ? "−" + -gain : "+" + gain}${IC.ecu}</span></div>
     <div class="ligne direct">${db && juste ? boutonsCreer(index(), motId) : ""}<button class="bouton plein" type="button" id="suivant">${fin ? "Bilan" : "Suivante"}</button></div>
-    ${db ? `<div class="signal"><button class="lien" type="button" id="signaler">Signaler le lot</button><div id="raisons" hidden></div></div>` : ""}`;
+    ${db ? `<div class="signal"><button class="lien" type="button" id="signaler">Signaler</button><div id="raisons" hidden></div></div>` : ""}`;
   const pr = $e.querySelector(".progres"); if (pr) pr.remove();
   $e.querySelector(".entete").outerHTML = entete(serie.num);
   ramasse(juste, P);
@@ -1579,7 +1641,7 @@ async function repondre(motId, options, piege, k, mise = 1) {
   const bs = document.getElementById("signaler");
   if (bs) bs.onclick = () => {
     const r = document.getElementById("raisons"); r.hidden = !r.hidden; if (r.hidden) return;
-    const raisons = [["piege-vrai", "Le faux dit vrai"], ["verite-fausse", "La pièce d'époque est fausse"], ["choquant", "Contenu choquant"]];
+    const raisons = [["piege-vrai", "Le faux dit vrai"], ["verite-fausse", "La vraie réponse est fausse"], ["choquant", "Contenu choquant"]];
     r.innerHTML = raisons.map(([kk, t]) => `<button class="lien" type="button" data-raison="${kk}">${t}</button>`).join(" · ");
     r.querySelectorAll("[data-raison]").forEach(b => b.onclick = async () => {
       const raison = b.dataset.raison;
@@ -1736,7 +1798,7 @@ async function bilan() {
   const dupes = duJourMoi.length, rendus = duJourMoi.reduce((t, v) => t + palier(v.mise).faussaire, 0);
   const cases = serie.traces.map(n => n ? "✓" : "✗").join("");
   const trouvees = serie.traces.filter(Boolean).length, possibles = I.deCote.length;
-  const partage = `Bonimenteur, vacation${RATION_ACTIVE ? ` du ${j.split("-").reverse().slice(0, 2).join("/")}` : ""} : ${signe(serie.points)} écus\n${cases}${dupes ? `\nMes faux ont dupé ${dupes} joueur${dupes > 1 ? "s" : ""}` : ""}`;
+  const partage = `Bonimenteur, partie${RATION_ACTIVE ? ` du ${j.split("-").reverse().slice(0, 2).join("/")}` : ""} : ${signe(serie.points)} écus\n${cases}${dupes ? `\nMes faux ont dupé ${dupes} joueur${dupes > 1 ? "s" : ""}` : ""}`;
   $e.innerHTML = `${RATION_ACTIVE ? "" : `<h2>Fin de vacation</h2><div class="gros" style="color:${serie.points < 0 ? "var(--faux)" : "var(--ecu)"}">${signe(serie.points)}${IC.ecu}</div>`}${RATION_ACTIVE ? aDemain() : ""}
     <div class="cases" aria-hidden="true">${serie.traces.map(n => `<i class="${n ? "v" : ""}"></i>`).join("")}</div>
     <ul class="bilan-lignes">
@@ -1770,7 +1832,7 @@ async function bilan() {
 }
 
 function plusDeMots() {
-  $e.innerHTML = `${serie ? entete() : ""}<div class="grosse-ic">${IC.definition}</div><p class="centre">Plus aucun lot à expertiser.</p>
+  $e.innerHTML = `${serie ? entete() : ""}<div class="grosse-ic">${IC.definition}</div><p class="centre">Plus aucune question à jouer.</p>
     <div class="ligne"><button class="bouton" type="button" id="versAtelier">${IC.vitrine} Mes faux</button>${serie && serie.num ? `<button class="bouton" type="button" id="bilanBtn">Bilan</button>` : ""}</div>`;
   document.getElementById("versAtelier").onclick = () => montrer("atelier");
   const b = document.getElementById("bilanBtn"); if (b) b.onclick = bilan;
@@ -1786,23 +1848,28 @@ async function accueilDefi() {
   const d = S.defis.get(CODE_DEFI);
   if (!d || d.auteur === moi) return false;
   await nommer([d.auteur]);
-  const I = index(), lots = lotsDefi(I, d.auteur);
+  // Les duels du défi comptent dans la ration du jour : on n'en propose pas plus qu'il n'en reste.
+  // Ration vide : le compte à rebours, et le lien reste valable demain.
+  const I = index(), tous = lotsDefi(I, d.auteur);
+  const lots = RATION_ACTIVE ? tous.slice(0, Math.max(TOTAL - duJour().length, 0)) : tous;
+  const demain = tous.length > 0 && !lots.length;
   afficher("jeu");
   $e.innerHTML = `<div class="defi-intro">
       <span class="defi-sceau" aria-hidden="true">${sceau(true)}</span>
       <span class="signe-faux defi-nom">${esc(nom(d.auteur))}</span>
       <span class="defi-mot">te met au défi</span>
-      <div class="gros" aria-label="${lots.length} pièces à expertiser">${lots.length}<span class="defi-unite">${IC.piege}</span></div>
+      <div class="gros" aria-label="${tous.length} faux à démasquer">${tous.length}<span class="defi-unite">${IC.piege}</span></div>
     </div>
+    ${demain ? aDemain() : ""}
     ${lots.length ? `<button class="bouton plein" type="button" id="releverDefi">Relever le défi</button>` : ""}
-    <button class="bouton" type="button" id="sansDefi">${lots.length ? "Plus tard" : "Jouer"}</button>`;
+    <button class="bouton" type="button" id="sansDefi">${demain ? "Bilan" : lots.length ? "Plus tard" : "Jouer"}</button>`;
   const go = document.getElementById("releverDefi");
   if (go) go.onclick = () => {
     serie = { jour: aujourdhui(), num: 0, points: 0, serie: 0, meilleure: 0, traces: [], pieges: 0, piegeur: new Map(), derniere: null, tour: [],
       defi: { code: CODE_DEFI, auteur: d.auteur, lots } };
     suite();
   };
-  document.getElementById("sansDefi").onclick = () => { oublierDefi(); montrer("jouer"); };
+  document.getElementById("sansDefi").onclick = () => { if (!demain) oublierDefi(); montrer("jouer"); };
   return true;
 }
 function suiteDefi(I) {
@@ -1938,7 +2005,7 @@ function confirmerSuppression(p) {
   document.getElementById("ouiSuppr").onclick = () => { fermer(); acte({ sorte: "suppression", faux: p.id, prix: 0 }); };
   document.getElementById("nonSuppr").focus();
 }
-const MESSAGES_ERREUR = { solde: "Pas assez d'écus.", etal: "Vitrine pleine, ou limite atteinte.", doublon: "Tu as déjà un faux ici.", non_authentifie: "Pièce non authentifiée.",
+const MESSAGES_ERREUR = { solde: "Pas assez d'écus.", etal: "Vitrine pleine, ou limite atteinte.", doublon: "Tu as déjà un faux ici.", non_authentifie: "Trouve d'abord la vraie.",
   refuse: "Refusé.", debit: "Trop vite : réessaie dans un instant.", quota_exceeded: "Plus de place." };
 /* Acte du faussaire (place, retrait, remise, baron, retouche, suppression ; cote et oubli d'une
    question) : compté dès l'envoi. */
@@ -2074,7 +2141,7 @@ function communaute() {
 }
 const nomClasse = id => id === moi ? (monPseudo() || "Toi") : (S.pseudos.get(id) || noms.get(id) || "Anonyme");
 // Score d'un classé : pièces authentifiées (sceau vert) ou joueurs dupés (rouge).
-const CATS = { experts: { titre: "Experts", seul: "Expert", ic: () => IC.ok, dit: n => `${n} pièce${n > 1 ? "s" : ""} authentifiée${n > 1 ? "s" : ""}` },
+const CATS = { experts: { titre: "Experts", seul: "Expert", ic: () => IC.ok, dit: n => `${n} vraie${n > 1 ? "s" : ""} trouvée${n > 1 ? "s" : ""}` },
   faussaires: { titre: "Faussaires", seul: "Faussaire", ic: () => IC.joueur, dit: n => `${n} joueur${n > 1 ? "s" : ""} dupé${n > 1 ? "s" : ""}` } };
 const score = (cat, n, cls) => `<span class="${cls} sc-${cat}" aria-label="${CATS[cat].dit(n)}">${n}${CATS[cat].ic()}</span>`;
 const PODIUM = 3;          // places montrées par catégorie sur l'accueil (le classement complet : « Voir tout »)
@@ -2152,7 +2219,7 @@ async function ecranClassement(onglet) {
     ${onglets}
     <h2>${CATS[k].titre} de la semaine</h2>
     ${C.semaine.length ? `<ol class="classement">${C.semaine.map((r, i) => ligne(r, i + 1)).join("")}${horsTop}</ol>`
-      : `<div class="grosse-ic">${k === "experts" ? IC.ok : IC.piege}</div><p class="champ-passe">${k === "experts" ? "Aucune pièce authentifiée cette semaine." : "Personne n'a encore été dupé cette semaine."}</p>`}
+      : `<div class="grosse-ic">${k === "experts" ? IC.ok : IC.piege}</div><p class="champ-passe">${k === "experts" ? "Aucune vraie trouvée cette semaine." : "Personne n'a encore été dupé cette semaine."}</p>`}
     ${C.passee ? `<p class="champ-passe">Semaine dernière : <b>${esc(nomClasse(C.passee.id))}</b>, ${CATS[k].dit(C.passee.n)}</p>` : ""}
     <button class="bouton plein" type="button" id="jouerTab">Jouer</button>
   </main>`;

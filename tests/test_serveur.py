@@ -132,17 +132,17 @@ def test_donnees_coherentes():
     type_de = {k: q.get("type") for k, q in questions.items()}
     textes = [(q.get("type"), q["vraie"]) for q in questions.values()] + [(type_de[x["mot"]], x["texte"]) for x in faux]
     for typ, t in textes:
-        if typ in ("anecdote", "coutume", "photo", "plat"):
+        if typ in ("anecdote", "coutume", "photo", "plat", "loi", "superstition", "invention", "proverbe"):
             assert not t[:1].isupper() or t[1:2].isupper(), t
-        if typ in ("anecdote", "coutume", "plat"):
+        if typ in ("anecdote", "coutume", "plat", "loi", "superstition", "invention", "proverbe"):
             assert not t.endswith("."), t
-        # Devise : formule lapidaire de la banderole (majuscule, pas de point).
-        if typ == "devise":
-            assert t[:1].isupper() and not t.endswith("."), t
+        # Devise, titre de film ou de livre, nom d'habitants : majuscule, pas de point.
+        if typ in ("devise", "film", "livre", "habitants"):
+            assert (t[:1].isupper() or t[:1].isdigit()) and not t.endswith("."), t
     # Charte, règle 8 : la question se comprend seule. Phrase à trou entière (un seul « ___ »),
     # coutume « Ici, … » avec son lieu « Ville, Pays », 125 signes au plus (mesuré à 360 × 640).
     for k, q in questions.items():
-        if q.get("type") in ("anecdote", "coutume"):
+        if q.get("type") in ("anecdote", "coutume", "loi", "superstition", "invention", "proverbe"):
             assert q["question"].count("___") == 1, k
         if q.get("type") == "coutume":
             assert q["question"].startswith("Ici") and ", " in q.get("lieu", ""), k
@@ -300,6 +300,31 @@ def test_defi_par_lien(client):
         assert ami.get("/api/etat?defi=inconnu1").json()["defis"] == {}
 
 
+def test_defi_compte_les_faux_en_vente(client):
+    """Trois faux dont un supprimé : il n'en reste que deux à jouer, pas de défi."""
+    import app.main as m
+    client.get("/api/moi")
+    j = client.cookies[m.COOKIE]
+    for i, mot in enumerate(list(m.QUESTIONS)[:3]):
+        m.db.execute("INSERT INTO faux (id, mot, texte, auteur, cree, prix) VALUES (?, ?, 'un faux', ?, 0, 0)", (f"f{i}", mot, j))
+    m.db.commit()
+    assert client.post("/api/actes", json={"sorte": "suppression", "faux": "f0"}).status_code == 200
+    assert client.post("/api/defis", json={"code": "abc12345"}).status_code == 403
+
+
+def test_question_retiree(client):
+    """Une question sortie des données : son faux rend ses écus et sa place, sa mise de côté aussi."""
+    import app.main as m
+    client.get("/api/moi")
+    j = client.cookies[m.COOKIE]
+    m.db.execute("INSERT INTO faux (id, mot, texte, auteur, cree, prix) VALUES ('vieux', 'd-bordeaux', 'Un faux', ?, 0, 10)", (j,))
+    m.db.execute("INSERT INTO actes (joueur, sorte, mot, prix, t) VALUES (?, 'cote', 'd-nancy', 0, 0)", (j,))
+    m.db.commit()
+    assert client.get("/api/moi").json()["solde"] == m.ECUS_DEPART
+    assert m._places(j)[0] == 0 and m._de_cote(j) == []
+    assert "vieux" not in {f["id"] for f in client.get("/api/etat").json()["pieges"]}
+
+
 def test_mise_a_trois_paliers(client):
     """La mise (docs/economie.md, « La mise ») : juste +1/+2/+3, dupé 0/−2/−6, au faussaire 1/2/6 ;
     une mise dont on ne pourrait pas payer la perte est refusée."""
@@ -393,6 +418,7 @@ def test_migration_vers_la_vitrine(tmp_path, monkeypatch):
     """Base d'avant le 08/12/2026 : un faux épuisé (10 duels) est rangé, les places manquantes sont
     données pour garder en vente ce qui l'était ; le rendu des faux reprend les dupes (1 chacune)."""
     import sqlite3
+    from pathlib import Path
     monkeypatch.setenv("BONIMENTEUR_DATA_DIR", str(tmp_path))
     c = sqlite3.connect(tmp_path / "bonimenteur.db")
     c.executescript("""
@@ -405,8 +431,9 @@ def test_migration_vers_la_vitrine(tmp_path, monkeypatch):
         CREATE TABLE stats (faux TEXT PRIMARY KEY, vu INTEGER NOT NULL DEFAULT 0, pris INTEGER NOT NULL DEFAULT 0,
             demasque INTEGER NOT NULL DEFAULT 0);
     """)
-    for i in range(8):
-        c.execute("INSERT INTO faux VALUES (?, ?, 'x', 'a', 0, 10, NULL)", (f"f{i}", f"m{i}"))
+    racine = Path(__file__).resolve().parent.parent
+    for i, mot in enumerate(list(json.loads((racine / "data" / "questions.json").read_text()))[:8]):
+        c.execute("INSERT INTO faux VALUES (?, ?, 'x', 'a', 0, 10, NULL)", (f"f{i}", mot))
     c.execute("INSERT INTO stats VALUES ('f0', 10, 4, 6)")
     c.execute("INSERT INTO stats VALUES ('f1', 3, 2, 1)")
     c.commit(); c.close()
@@ -431,6 +458,22 @@ def test_la_vraie_ne_se_trahit_pas_par_sa_longueur():
         faux.setdefault(f["mot"], []).append(len(f["texte"]))
     hors = [k for k, v in q.items() if v.get("type") != "commune"
             and not 0.7 <= len(v["vraie"]) / (sum(faux[k]) / len(faux[k])) <= 1.35]
+    assert not hors, hors
+
+
+def test_la_plus_longue_ne_gagne_pas_dans_un_theme():
+    """Choisir toujours la réponse la plus longue gagne une fois sur deux environ, dans chaque thème
+    d'au moins 20 questions : 87 % pour les expressions avant le 22/12/2026 (docs/audit-gameplay.md)."""
+    from pathlib import Path
+    racine = Path(__file__).resolve().parent.parent
+    q = json.loads((racine / "data" / "questions.json").read_text())
+    points: dict = {}
+    for f in json.loads((racine / "data" / "faux-de-depart.json").read_text()):
+        vraie, faux = len(q[f["mot"]]["vraie"]), len(f["texte"])
+        points.setdefault(q[f["mot"]].get("type", "definition"), []).append(
+            1 if vraie > faux else 0.5 if vraie == faux else 0)
+    hors = {t: round(sum(p) / len(p), 2) for t, p in points.items()
+            if len(p) >= 60 and not 0.38 <= sum(p) / len(p) <= 0.62}
     assert not hors, hors
 
 

@@ -24,21 +24,28 @@ et le faux les plus longs : cartes et « Retourne ! » dans l'écran.
 
 ## Thèmes
 
-Nombre de questions au 26/11/2026 (650 en tout).
+Nombre de questions au 22/12/2026 (1 154 en tout).
 
 | Thème (`type`) | Questions |
 |---|---|
-| définition | 173 |
+| définition | 189 |
 | commune | 103 |
-| anecdote | 75 |
-| métier | 74 |
-| coutume | 52 |
-| expression étrangère (`etrangere`) | 46 |
-| mot étranger (`intraduisible`) | 43 |
+| anecdote | 87 |
+| métier | 82 |
+| coutume | 61 |
+| expression étrangère (`etrangere`) | 67 |
+| mot étranger (`intraduisible`) | 60 |
 | photo | 39 |
-| expression | 26 |
-| devise | 10 |
-| plat | 9 |
+| expression | 44 |
+| devise | 23 |
+| plat | 49 |
+| superstition | 47 |
+| film au Québec (`film`) | 64 |
+| loi insolite (`loi`) | 54 |
+| proverbe | 52 |
+| invention brevetée (`invention`) | 47 |
+| noms d'habitants (`habitants`) | 47 |
+| titre de livre (`livre`) | 39 |
 
 ## Pistes de l'Atelier du faussaire (abandonnées le 09/12/2026)
 
@@ -99,7 +106,7 @@ Maquettés en duel (vraie contre faux de Mr Halifax), pièce à 330 px.
 Deux réserves relevées à l'écriture : les devises des grandes villes tombent
 sous la règle 1 (le vivier jouable, ce sont les communes inconnues, 17 586
 fiches sur armorialdefrance.fr), et une devise latine demande au faussaire
-d'écrire en latin — à trancher, ou restreindre aux devises en français.
+d'écrire en latin. Tranché par l'auteur le 22/12/2026 : plus de devise en latin.
 
 Le carnet de voyage a trouvé son thème : « Coutumes du monde », ajouté le
 25/11/2026.
