@@ -38,7 +38,7 @@ AGENT = "bonimenteur-outils/1.0 (jeu de mots ; import de questions)"
 # Seuils de l'arbitre par thème (FAMILLES de prototype/index.html, docs/arbitre.md).
 SEUILS = {"definition": 0.5, "anecdote": 0.65, "coutume": 0.65, "expression": 0.65, "photo": 0.65,
           "intraduisible": 0.55, "etrangere": 0.55, "metier": 0.5, "devise": 0.6, "plat": 0.6,
-          "loi": 0.65, "superstition": 0.65, "invention": 0.65, "proverbe": 0.65}
+          "loi": 0.65, "superstition": 0.65, "invention": 0.65, "proverbe": 0.65, "livre": 0.65}
 CATEGORIES = {"n. m.", "n. f.", "n.", "adj.", "v.", "adv."}
 
 # « Quel nom de commune de la Mayenne… » : article de chaque département (code INSEE).
@@ -200,13 +200,14 @@ def controler(lot: dict, questions: dict, faux: list):
                     erreurs.append(f"{qid} : « {x} » : majuscule au début, pas de point final")
             if not q.get("mot"):
                 erreurs.append(f"{qid} : pas de ville (`mot`)")
-        # Titre de film : majuscule au début, pas de point final (« ! » et « ? » permis).
-        if fam == "film":
+        # Titre de film ou de livre, nom d'habitants : majuscule au début, pas de point final
+        # (« ! » et « ? » permis).
+        if fam in ("film", "livre", "habitants"):
             for x in [q["vraie"], *fx]:
-                if not x[:1].isupper() or x.endswith("."):
-                    erreurs.append(f"{qid} : « {x} » : majuscule au début, pas de point final")
-            if not q.get("mot"):
-                erreurs.append(f"{qid} : pas de titre français (`mot`)")
+                if not (x[:1].isupper() or x[:1].isdigit()) or x.endswith("."):
+                    erreurs.append(f"{qid} : « {x} » : majuscule ou chiffre au début, pas de point final")
+            if fam != "livre" and not q.get("mot"):
+                erreurs.append(f"{qid} : pas de titre français ni de ville (`mot`)")
         if fam in ("anecdote", "coutume", "loi", "superstition", "invention", "proverbe") and q.get("question", "").count("___") != 1:
             erreurs.append(f"{qid} : il faut un seul « ___ » dans la question")
         if len(q.get("question", "")) > 125:
@@ -249,7 +250,7 @@ def arbitre():
     for f in json.loads(FAUX.read_text()):
         q = questions.get(f["mot"])
         L = d["mots"].get(f["mot"])
-        if not q or not L or famille(q) in ("commune", "film"):
+        if not q or not L or famille(q) in ("commune", "film", "habitants"):
             continue
         cadre = set(q.get("cadre", []))
         ws = [w for w in re.findall(r"[a-zàâäéèêëîïôöùûüçœ-]+", f["texte"].lower()) if w not in vides and w not in cadre]

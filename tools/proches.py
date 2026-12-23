@@ -67,7 +67,7 @@ def main():
     questions = json.loads((RACINE / "data" / "questions.json").read_text())
     sortie = {}
     for qid, q in questions.items():
-        if q.get("type") in ("commune", "film"):
+        if q.get("type") in ("commune", "film", "habitants"):
             continue
         vt = [w for w in mots(q["vraie"], set(q.get("cadre", []))) if w in idx]
         a = (X @ X[[idx[w] for w in vt]].T).max(1) if vt else np.zeros(len(X))

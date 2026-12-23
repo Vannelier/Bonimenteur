@@ -15103,5 +15103,2210 @@
   "id": "t-d-rochefort-3",
   "mot": "d-rochefort",
   "texte": "Rochefort, ferme au port"
+ },
+ {
+  "id": "t-h-fontainebleau-1",
+  "mot": "h-fontainebleau",
+  "texte": "Fontainebliens"
+ },
+ {
+  "id": "t-h-fontainebleau-2",
+  "mot": "h-fontainebleau",
+  "texte": "Bellaquois"
+ },
+ {
+  "id": "t-h-fontainebleau-3",
+  "mot": "h-fontainebleau",
+  "texte": "Fontenois-royaux"
+ },
+ {
+  "id": "t-h-meaux-1",
+  "mot": "h-meaux",
+  "texte": "Mélusiens"
+ },
+ {
+  "id": "t-h-meaux-2",
+  "mot": "h-meaux",
+  "texte": "Miauliens"
+ },
+ {
+  "id": "t-h-meaux-3",
+  "mot": "h-meaux",
+  "texte": "Melliots"
+ },
+ {
+  "id": "t-h-chateau-thierry-1",
+  "mot": "h-chateau-thierry",
+  "texte": "Castelthierriens"
+ },
+ {
+  "id": "t-h-chateau-thierry-2",
+  "mot": "h-chateau-thierry",
+  "texte": "Thierrycastellois"
+ },
+ {
+  "id": "t-h-chateau-thierry-3",
+  "mot": "h-chateau-thierry",
+  "texte": "Théodocastriens"
+ },
+ {
+  "id": "t-h-bourg-1",
+  "mot": "h-bourg",
+  "texte": "Bressobourgeois"
+ },
+ {
+  "id": "t-h-bourg-2",
+  "mot": "h-bourg",
+  "texte": "Bourcains"
+ },
+ {
+  "id": "t-h-bourg-3",
+  "mot": "h-bourg",
+  "texte": "Burgondins"
+ },
+ {
+  "id": "t-h-cahors-1",
+  "mot": "h-cahors",
+  "texte": "Cahortins"
+ },
+ {
+  "id": "t-h-cahors-2",
+  "mot": "h-cahors",
+  "texte": "Quercynois"
+ },
+ {
+  "id": "t-h-cahors-3",
+  "mot": "h-cahors",
+  "texte": "Cadourquois"
+ },
+ {
+  "id": "t-h-pau-1",
+  "mot": "h-pau",
+  "texte": "Pauliens"
+ },
+ {
+  "id": "t-h-pau-2",
+  "mot": "h-pau",
+  "texte": "Paussois"
+ },
+ {
+  "id": "t-h-pau-3",
+  "mot": "h-pau",
+  "texte": "Pavins"
+ },
+ {
+  "id": "t-h-beziers-1",
+  "mot": "h-beziers",
+  "texte": "Bézirois"
+ },
+ {
+  "id": "t-h-beziers-2",
+  "mot": "h-beziers",
+  "texte": "Bitumiens"
+ },
+ {
+  "id": "t-h-beziers-3",
+  "mot": "h-beziers",
+  "texte": "Béziérots"
+ },
+ {
+  "id": "t-h-bourges-1",
+  "mot": "h-bourges",
+  "texte": "Bourgeois"
+ },
+ {
+  "id": "t-h-bourges-2",
+  "mot": "h-bourges",
+  "texte": "Bituriens"
+ },
+ {
+  "id": "t-h-bourges-3",
+  "mot": "h-bourges",
+  "texte": "Bourgeauds"
+ },
+ {
+  "id": "t-h-evreux-1",
+  "mot": "h-evreux",
+  "texte": "Évriciens"
+ },
+ {
+  "id": "t-h-evreux-2",
+  "mot": "h-evreux",
+  "texte": "Éburonais"
+ },
+ {
+  "id": "t-h-evreux-3",
+  "mot": "h-evreux",
+  "texte": "Évreusiens"
+ },
+ {
+  "id": "t-h-lisieux-1",
+  "mot": "h-lisieux",
+  "texte": "Lisiards"
+ },
+ {
+  "id": "t-h-lisieux-2",
+  "mot": "h-lisieux",
+  "texte": "Luxiotins"
+ },
+ {
+  "id": "t-h-lisieux-3",
+  "mot": "h-lisieux",
+  "texte": "Lisiérois"
+ },
+ {
+  "id": "t-h-saint-brieuc-1",
+  "mot": "h-saint-brieuc",
+  "texte": "Brieuciens"
+ },
+ {
+  "id": "t-h-saint-brieuc-2",
+  "mot": "h-saint-brieuc",
+  "texte": "Briocards"
+ },
+ {
+  "id": "t-h-saint-brieuc-3",
+  "mot": "h-saint-brieuc",
+  "texte": "Sambriochois"
+ },
+ {
+  "id": "t-h-gap-1",
+  "mot": "h-gap",
+  "texte": "Gapiots"
+ },
+ {
+  "id": "t-h-gap-2",
+  "mot": "h-gap",
+  "texte": "Gapoliens"
+ },
+ {
+  "id": "t-h-gap-3",
+  "mot": "h-gap",
+  "texte": "Vapinois"
+ },
+ {
+  "id": "t-h-rodez-1",
+  "mot": "h-rodez",
+  "texte": "Rodéziens"
+ },
+ {
+  "id": "t-h-rodez-2",
+  "mot": "h-rodez",
+  "texte": "Rodanais"
+ },
+ {
+  "id": "t-h-rodez-3",
+  "mot": "h-rodez",
+  "texte": "Ruthéniques"
+ },
+ {
+  "id": "t-h-castelnaudary-1",
+  "mot": "h-castelnaudary",
+  "texte": "Naudaryens"
+ },
+ {
+  "id": "t-h-castelnaudary-2",
+  "mot": "h-castelnaudary",
+  "texte": "Cassouletins"
+ },
+ {
+  "id": "t-h-castelnaudary-3",
+  "mot": "h-castelnaudary",
+  "texte": "Castelnauds"
+ },
+ {
+  "id": "t-h-pamiers-1",
+  "mot": "h-pamiers",
+  "texte": "Pamiérains"
+ },
+ {
+  "id": "t-h-pamiers-2",
+  "mot": "h-pamiers",
+  "texte": "Pamirois"
+ },
+ {
+  "id": "t-h-pamiers-3",
+  "mot": "h-pamiers",
+  "texte": "Apamiots"
+ },
+ {
+  "id": "t-h-saint-malo-1",
+  "mot": "h-saint-malo",
+  "texte": "Malonais"
+ },
+ {
+  "id": "t-h-saint-malo-2",
+  "mot": "h-saint-malo",
+  "texte": "Malovars"
+ },
+ {
+  "id": "t-h-saint-malo-3",
+  "mot": "h-saint-malo",
+  "texte": "Sammaliens"
+ },
+ {
+  "id": "t-h-dax-1",
+  "mot": "h-dax",
+  "texte": "Daxiens"
+ },
+ {
+  "id": "t-h-dax-2",
+  "mot": "h-dax",
+  "texte": "Aquadaxins"
+ },
+ {
+  "id": "t-h-dax-3",
+  "mot": "h-dax",
+  "texte": "Daquitains"
+ },
+ {
+  "id": "t-h-puy-1",
+  "mot": "h-puy",
+  "texte": "Puyoux"
+ },
+ {
+  "id": "t-h-puy-2",
+  "mot": "h-puy",
+  "texte": "Velaisiens"
+ },
+ {
+  "id": "t-h-puy-3",
+  "mot": "h-puy",
+  "texte": "Podicins"
+ },
+ {
+  "id": "t-h-issoudun-1",
+  "mot": "h-issoudun",
+  "texte": "Issoudards"
+ },
+ {
+  "id": "t-h-issoudun-2",
+  "mot": "h-issoudun",
+  "texte": "Issodunquins"
+ },
+ {
+  "id": "t-h-issoudun-3",
+  "mot": "h-issoudun",
+  "texte": "Uxellodiens"
+ },
+ {
+  "id": "t-h-saint-cloud-1",
+  "mot": "h-saint-cloud",
+  "texte": "Cloutiers"
+ },
+ {
+  "id": "t-h-saint-cloud-2",
+  "mot": "h-saint-cloud",
+  "texte": "Sancloviens"
+ },
+ {
+  "id": "t-h-saint-cloud-3",
+  "mot": "h-saint-cloud",
+  "texte": "Clodovéens"
+ },
+ {
+  "id": "t-h-neufchateau-1",
+  "mot": "h-neufchateau",
+  "texte": "Neufcastellois"
+ },
+ {
+  "id": "t-h-neufchateau-2",
+  "mot": "h-neufchateau",
+  "texte": "Novocastrins"
+ },
+ {
+  "id": "t-h-neufchateau-3",
+  "mot": "h-neufchateau",
+  "texte": "Neuchâtelards"
+ },
+ {
+  "id": "t-h-brive-1",
+  "mot": "h-brive",
+  "texte": "Gaillardins"
+ },
+ {
+  "id": "t-h-brive-2",
+  "mot": "h-brive",
+  "texte": "Brivadois"
+ },
+ {
+  "id": "t-h-brive-3",
+  "mot": "h-brive",
+  "texte": "Brivois"
+ },
+ {
+  "id": "t-h-tulle-1",
+  "mot": "h-tulle",
+  "texte": "Tullards"
+ },
+ {
+  "id": "t-h-tulle-2",
+  "mot": "h-tulle",
+  "texte": "Tulleliers"
+ },
+ {
+  "id": "t-h-tulle-3",
+  "mot": "h-tulle",
+  "texte": "Dentelliers"
+ },
+ {
+  "id": "t-h-sceaux-1",
+  "mot": "h-sceaux",
+  "texte": "Sigillois"
+ },
+ {
+  "id": "t-h-sceaux-2",
+  "mot": "h-sceaux",
+  "texte": "Scelins"
+ },
+ {
+  "id": "t-h-sceaux-3",
+  "mot": "h-sceaux",
+  "texte": "Sceautins"
+ },
+ {
+  "id": "t-h-uzes-1",
+  "mot": "h-uzes",
+  "texte": "Uzéchois"
+ },
+ {
+  "id": "t-h-uzes-2",
+  "mot": "h-uzes",
+  "texte": "Ucétains"
+ },
+ {
+  "id": "t-h-uzes-3",
+  "mot": "h-uzes",
+  "texte": "Uzégeauds"
+ },
+ {
+  "id": "t-h-charleville-1",
+  "mot": "h-charleville",
+  "texte": "Charlemézièrois"
+ },
+ {
+  "id": "t-h-charleville-2",
+  "mot": "h-charleville",
+  "texte": "Rimbaldiens"
+ },
+ {
+  "id": "t-h-charleville-3",
+  "mot": "h-charleville",
+  "texte": "Carolovilliens"
+ },
+ {
+  "id": "t-h-pont-leveque-1",
+  "mot": "h-pont-leveque",
+  "texte": "Pontévêquois"
+ },
+ {
+  "id": "t-h-pont-leveque-2",
+  "mot": "h-pont-leveque",
+  "texte": "Crossépontins"
+ },
+ {
+  "id": "t-h-pont-leveque-3",
+  "mot": "h-pont-leveque",
+  "texte": "Épiscopontains"
+ },
+ {
+  "id": "t-h-pont-a-mousson-1",
+  "mot": "h-pont-a-mousson",
+  "texte": "Moussipontois"
+ },
+ {
+  "id": "t-h-pont-a-mousson-2",
+  "mot": "h-pont-a-mousson",
+  "texte": "Pontamoussards"
+ },
+ {
+  "id": "t-h-pont-a-mousson-3",
+  "mot": "h-pont-a-mousson",
+  "texte": "Moussonnais"
+ },
+ {
+  "id": "t-h-saint-die-1",
+  "mot": "h-saint-die",
+  "texte": "Diévosgiens"
+ },
+ {
+  "id": "t-h-saint-die-2",
+  "mot": "h-saint-die",
+  "texte": "Sandiésards"
+ },
+ {
+  "id": "t-h-saint-die-3",
+  "mot": "h-saint-die",
+  "texte": "Dionysards"
+ },
+ {
+  "id": "t-h-saint-omer-1",
+  "mot": "h-saint-omer",
+  "texte": "Omérites"
+ },
+ {
+  "id": "t-h-saint-omer-2",
+  "mot": "h-saint-omer",
+  "texte": "Homériques"
+ },
+ {
+  "id": "t-h-saint-omer-3",
+  "mot": "h-saint-omer",
+  "texte": "Santomérins"
+ },
+ {
+  "id": "t-h-epernay-1",
+  "mot": "h-epernay",
+  "texte": "Épernaisiens"
+ },
+ {
+  "id": "t-h-epernay-2",
+  "mot": "h-epernay",
+  "texte": "Champenouins"
+ },
+ {
+  "id": "t-h-epernay-3",
+  "mot": "h-epernay",
+  "texte": "Épernots"
+ },
+ {
+  "id": "t-h-besancon-1",
+  "mot": "h-besancon",
+  "texte": "Besançonnards"
+ },
+ {
+  "id": "t-h-besancon-2",
+  "mot": "h-besancon",
+  "texte": "Vésontiens"
+ },
+ {
+  "id": "t-h-besancon-3",
+  "mot": "h-besancon",
+  "texte": "Bisonnais"
+ },
+ {
+  "id": "t-h-coulommiers-1",
+  "mot": "h-coulommiers",
+  "texte": "Coulommerçants"
+ },
+ {
+  "id": "t-h-coulommiers-2",
+  "mot": "h-coulommiers",
+  "texte": "Colombinois"
+ },
+ {
+  "id": "t-h-coulommiers-3",
+  "mot": "h-coulommiers",
+  "texte": "Coulmarins"
+ },
+ {
+  "id": "t-h-foix-1",
+  "mot": "h-foix",
+  "texte": "Foixiens"
+ },
+ {
+  "id": "t-h-foix-2",
+  "mot": "h-foix",
+  "texte": "Foissards"
+ },
+ {
+  "id": "t-h-foix-3",
+  "mot": "h-foix",
+  "texte": "Fidéens"
+ },
+ {
+  "id": "t-h-lons-1",
+  "mot": "h-lons",
+  "texte": "Longessois"
+ },
+ {
+  "id": "t-h-lons-2",
+  "mot": "h-lons",
+  "texte": "Saulniérois"
+ },
+ {
+  "id": "t-h-lons-3",
+  "mot": "h-lons",
+  "texte": "Lonsouniers"
+ },
+ {
+  "id": "t-h-martigues-1",
+  "mot": "h-martigues",
+  "texte": "Martiguais"
+ },
+ {
+  "id": "t-h-martigues-2",
+  "mot": "h-martigues",
+  "texte": "Martiguiens"
+ },
+ {
+  "id": "t-h-martigues-3",
+  "mot": "h-martigues",
+  "texte": "Martins"
+ },
+ {
+  "id": "t-h-montelimar-1",
+  "mot": "h-montelimar",
+  "texte": "Nougatins"
+ },
+ {
+  "id": "t-h-montelimar-2",
+  "mot": "h-montelimar",
+  "texte": "Limarois"
+ },
+ {
+  "id": "t-h-montelimar-3",
+  "mot": "h-montelimar",
+  "texte": "Montélimards"
+ },
+ {
+  "id": "t-h-agde-1",
+  "mot": "h-agde",
+  "texte": "Agdéens"
+ },
+ {
+  "id": "t-h-agde-2",
+  "mot": "h-agde",
+  "texte": "Agadirois"
+ },
+ {
+  "id": "t-h-agde-3",
+  "mot": "h-agde",
+  "texte": "Agdelins"
+ },
+ {
+  "id": "t-h-luxeuil-1",
+  "mot": "h-luxeuil",
+  "texte": "Luxeuillards"
+ },
+ {
+  "id": "t-h-luxeuil-2",
+  "mot": "h-luxeuil",
+  "texte": "Luxembains"
+ },
+ {
+  "id": "t-h-luxeuil-3",
+  "mot": "h-luxeuil",
+  "texte": "Luxotins"
+ },
+ {
+  "id": "t-h-remiremont-1",
+  "mot": "h-remiremont",
+  "texte": "Remiremontois"
+ },
+ {
+  "id": "t-h-remiremont-2",
+  "mot": "h-remiremont",
+  "texte": "Romarichards"
+ },
+ {
+  "id": "t-h-remiremont-3",
+  "mot": "h-remiremont",
+  "texte": "Mirmontains"
+ },
+ {
+  "id": "t-h-saint-denis-1",
+  "mot": "h-saint-denis",
+  "texte": "Sandenisards"
+ },
+ {
+  "id": "t-h-saint-denis-2",
+  "mot": "h-saint-denis",
+  "texte": "Denisois"
+ },
+ {
+  "id": "t-h-saint-denis-3",
+  "mot": "h-saint-denis",
+  "texte": "Basilicains"
+ },
+ {
+  "id": "t-h-ville-davray-1",
+  "mot": "h-ville-davray",
+  "texte": "Avraysiens"
+ },
+ {
+  "id": "t-h-ville-davray-2",
+  "mot": "h-ville-davray",
+  "texte": "Villavraysois"
+ },
+ {
+  "id": "t-h-ville-davray-3",
+  "mot": "h-ville-davray",
+  "texte": "Davrillons"
+ },
+ {
+  "id": "t-h-y-1",
+  "mot": "h-y",
+  "texte": "Igréquois"
+ },
+ {
+  "id": "t-h-y-2",
+  "mot": "h-y",
+  "texte": "Y-Grecs"
+ },
+ {
+  "id": "t-h-y-3",
+  "mot": "h-y",
+  "texte": "Ygréciens"
+ },
+ {
+  "id": "t-h-saint-leonard-1",
+  "mot": "h-saint-leonard",
+  "texte": "Noblatiens"
+ },
+ {
+  "id": "t-h-saint-leonard-2",
+  "mot": "h-saint-leonard",
+  "texte": "Léonardesques"
+ },
+ {
+  "id": "t-h-saint-leonard-3",
+  "mot": "h-saint-leonard",
+  "texte": "Miaugrands"
+ },
+ {
+  "id": "t-h-eymoutiers-1",
+  "mot": "h-eymoutiers",
+  "texte": "Moutards"
+ },
+ {
+  "id": "t-h-eymoutiers-2",
+  "mot": "h-eymoutiers",
+  "texte": "Eymoutins"
+ },
+ {
+  "id": "t-h-eymoutiers-3",
+  "mot": "h-eymoutiers",
+  "texte": "Moutiérous"
+ },
+ {
+  "id": "t-h-trois-rivieres-1",
+  "mot": "h-trois-rivieres",
+  "texte": "Riviérains"
+ },
+ {
+  "id": "t-h-trois-rivieres-2",
+  "mot": "h-trois-rivieres",
+  "texte": "Tririvois"
+ },
+ {
+  "id": "t-h-trois-rivieres-3",
+  "mot": "h-trois-rivieres",
+  "texte": "Triplériverois"
+ },
+ {
+  "id": "t-h-douarnenez-1",
+  "mot": "h-douarnenez",
+  "texte": "Bras-de-Mer"
+ },
+ {
+  "id": "t-h-douarnenez-2",
+  "mot": "h-douarnenez",
+  "texte": "Filets-Bleus"
+ },
+ {
+  "id": "t-h-douarnenez-3",
+  "mot": "h-douarnenez",
+  "texte": "Têtes-de-Thon"
+ },
+ {
+  "id": "t-b-souris-1",
+  "mot": "b-souris",
+  "texte": "La souris sans fromage : vingt ans d'attente"
+ },
+ {
+  "id": "t-b-souris-2",
+  "mot": "b-souris",
+  "texte": "Le mulot en blouse blanche, une introduction en douze leçons"
+ },
+ {
+  "id": "t-b-souris-3",
+  "mot": "b-souris",
+  "texte": "Souris qui rient : manuel du rire chez les petits rongeurs"
+ },
+ {
+  "id": "t-b-poules-1",
+  "mot": "b-poules",
+  "texte": "La poule, cette inconnue"
+ },
+ {
+  "id": "t-b-poules-2",
+  "mot": "b-poules",
+  "texte": "Mes voisines ont des plumes"
+ },
+ {
+  "id": "t-b-poules-3",
+  "mot": "b-poules",
+  "texte": "L'Œuf avant tout"
+ },
+ {
+  "id": "t-b-laminage-1",
+  "mot": "b-laminage",
+  "texte": "Le Marteau heureux : trente ans de forge en petite série"
+ },
+ {
+  "id": "t-b-laminage-2",
+  "mot": "b-laminage",
+  "texte": "Ce que pense l'enclume : essai de métallurgie sensible"
+ },
+ {
+  "id": "t-b-laminage-3",
+  "mot": "b-laminage",
+  "texte": "Tordre droit : principes, méthodes et regrets d'un ingénieur du fil de fer"
+ },
+ {
+  "id": "t-b-marmelade-1",
+  "mot": "b-marmelade",
+  "texte": "Tartiner sous l'Empire, tome 2 : la question du beurre et des miettes à la cour"
+ },
+ {
+  "id": "t-b-marmelade-2",
+  "mot": "b-marmelade",
+  "texte": "La Marmelade face à la confiture : anatomie d'une haine"
+ },
+ {
+  "id": "t-b-marmelade-3",
+  "mot": "b-marmelade",
+  "texte": "Une orange, un pot, un destin"
+ },
+ {
+  "id": "t-b-versailles-1",
+  "mot": "b-versailles",
+  "texte": "Louis XIV en moufles"
+ },
+ {
+  "id": "t-b-versailles-2",
+  "mot": "b-versailles",
+  "texte": "Le Roi-Soleil de minuit"
+ },
+ {
+  "id": "t-b-versailles-3",
+  "mot": "b-versailles",
+  "texte": "Perruques, rennes et chandelles"
+ },
+ {
+  "id": "t-b-bateaux-1",
+  "mot": "b-bateaux",
+  "texte": "Ramer sans se fâcher en famille"
+ },
+ {
+  "id": "t-b-bateaux-2",
+  "mot": "b-bateaux",
+  "texte": "Couler avec élégance"
+ },
+ {
+  "id": "t-b-bateaux-3",
+  "mot": "b-bateaux",
+  "texte": "Le port est derrière vous : guide du marin distrait"
+ },
+ {
+  "id": "t-b-beton-1",
+  "mot": "b-beton",
+  "texte": "Le Parpaing à travers les âges"
+ },
+ {
+  "id": "t-b-beton-2",
+  "mot": "b-beton",
+  "texte": "Le Plâtre et ses nombreux ennemis"
+ },
+ {
+  "id": "t-b-beton-3",
+  "mot": "b-beton",
+  "texte": "Sable, eau, patience : une épopée du mortier"
+ },
+ {
+  "id": "t-b-tombes-1",
+  "mot": "b-tombes",
+  "texte": "Le Cimetière complet : dix promenades"
+ },
+ {
+  "id": "t-b-tombes-2",
+  "mot": "b-tombes",
+  "texte": "Pelouses éternelles"
+ },
+ {
+  "id": "t-b-tombes-3",
+  "mot": "b-tombes",
+  "texte": "Bien choisir ses voisins pour toujours"
+ },
+ {
+  "id": "t-b-facteurs-1",
+  "mot": "b-facteurs",
+  "texte": "Un âne, trois lettres et beaucoup d'escaliers : souvenirs de Naxos"
+ },
+ {
+  "id": "t-b-facteurs-2",
+  "mot": "b-facteurs",
+  "texte": "Timbres mouillés des Cyclades, inventaire complet"
+ },
+ {
+  "id": "t-b-facteurs-3",
+  "mot": "b-facteurs",
+  "texte": "Boîtes aux lettres disparues du Péloponnèse"
+ },
+ {
+  "id": "t-b-vaches-1",
+  "mot": "b-vaches",
+  "texte": "La Vache assise : bilan et perspectives pour les éleveurs pressés"
+ },
+ {
+  "id": "t-b-vaches-2",
+  "mot": "b-vaches",
+  "texte": "Meuglements comparés de six étables du Kent"
+ },
+ {
+  "id": "t-b-vaches-3",
+  "mot": "b-vaches",
+  "texte": "Traire en silence, un défi"
+ },
+ {
+  "id": "t-b-herbes-1",
+  "mot": "b-herbes",
+  "texte": "Pissenlits : la menace jaune, de 1850 à nos jours"
+ },
+ {
+  "id": "t-b-herbes-2",
+  "mot": "b-herbes",
+  "texte": "Le Chiendent, un adversaire loyal"
+ },
+ {
+  "id": "t-b-herbes-3",
+  "mot": "b-herbes",
+  "texte": "Arracher, disent-ils : actes du colloque"
+ },
+ {
+  "id": "t-b-raidies-1",
+  "mot": "b-raidies",
+  "texte": "La Poutre et le doute : mélanges offerts à un ingénieur"
+ },
+ {
+  "id": "t-b-raidies-2",
+  "mot": "b-raidies",
+  "texte": "Plier n'est pas rompre : études de cas sur des passerelles"
+ },
+ {
+  "id": "t-b-raidies-3",
+  "mot": "b-raidies",
+  "texte": "Boulons solitaires : une approche statistique"
+ },
+ {
+  "id": "t-b-fesses-1",
+  "mot": "b-fesses",
+  "texte": "Le Pantalon a gagné"
+ },
+ {
+  "id": "t-b-fesses-2",
+  "mot": "b-fesses",
+  "texte": "Ma frange et autres désastres"
+ },
+ {
+  "id": "t-b-fesses-3",
+  "mot": "b-fesses",
+  "texte": "Trop de sacs à main"
+ },
+ {
+  "id": "t-b-cheval-1",
+  "mot": "b-cheval",
+  "texte": "Votre cheval vous ment : le reconnaître, lui répondre"
+ },
+ {
+  "id": "t-b-cheval-2",
+  "mot": "b-cheval",
+  "texte": "Le Cheval nerveux et son cavalier toujours trempé"
+ },
+ {
+  "id": "t-b-cheval-3",
+  "mot": "b-cheval",
+  "texte": "Au pas, au trot, au secours"
+ },
+ {
+  "id": "t-b-morts-1",
+  "mot": "b-morts",
+  "texte": "Le Spectre de bureau : le comprendre, le reclasser"
+ },
+ {
+  "id": "t-b-morts-2",
+  "mot": "b-morts",
+  "texte": "Mon grenier a des opinions"
+ },
+ {
+  "id": "t-b-morts-3",
+  "mot": "b-morts",
+  "texte": "Cohabiter avec un revenant : droits et devoirs"
+ },
+ {
+  "id": "t-b-caddies-1",
+  "mot": "b-caddies",
+  "texte": "Une roue qui tire à gauche : enquête sur un mal ordinaire"
+ },
+ {
+  "id": "t-b-caddies-2",
+  "mot": "b-caddies",
+  "texte": "Le Caddie à l'état sauvage : mœurs et migrations"
+ },
+ {
+  "id": "t-b-caddies-3",
+  "mot": "b-caddies",
+  "texte": "Pousser : une histoire américaine"
+ },
+ {
+  "id": "t-b-fromage-1",
+  "mot": "b-fromage",
+  "texte": "Le Fromage blanc et la chute des empires, de Rome à nos jours"
+ },
+ {
+  "id": "t-b-fromage-2",
+  "mot": "b-fromage",
+  "texte": "Petits-suisses : la grande stagnation, 1990-2010"
+ },
+ {
+  "id": "t-b-fromage-3",
+  "mot": "b-fromage",
+  "texte": "Faut-il égoutter l'Europe ? Actes du congrès de Lausanne sur le lait caillé"
+ },
+ {
+  "id": "t-b-crochet-1",
+  "mot": "b-crochet",
+  "texte": "Le Triangle qui voulait être rond, et autres drames"
+ },
+ {
+  "id": "t-b-crochet-2",
+  "mot": "b-crochet",
+  "texte": "Tricoter Pythagore : quarante modèles faciles à laver"
+ },
+ {
+  "id": "t-b-crochet-3",
+  "mot": "b-crochet",
+  "texte": "Mes vacances en quatre dimensions"
+ },
+ {
+  "id": "t-b-dentiste-1",
+  "mot": "b-dentiste",
+  "texte": "Napoléon et la molaire : leçons de gestion pour praticiens"
+ },
+ {
+  "id": "t-b-dentiste-2",
+  "mot": "b-dentiste",
+  "texte": "Ouvrez grand : le profit par la carie"
+ },
+ {
+  "id": "t-b-dentiste-3",
+  "mot": "b-dentiste",
+  "texte": "La Salle d'attente comme champ de bataille"
+ },
+ {
+  "id": "t-b-gobelins-1",
+  "mot": "b-gobelins",
+  "texte": "Vendre sa maison à des elfes"
+ },
+ {
+  "id": "t-b-gobelins-2",
+  "mot": "b-gobelins",
+  "texte": "Le Lutin de garage"
+ },
+ {
+  "id": "t-b-gobelins-3",
+  "mot": "b-gobelins",
+  "texte": "Que faire quand une fée s'installe chez vous"
+ },
+ {
+  "id": "t-b-bonbons-1",
+  "mot": "b-bonbons",
+  "texte": "Perdue avec trois cartes et un chien"
+ },
+ {
+  "id": "t-b-bonbons-2",
+  "mot": "b-bonbons",
+  "texte": "Ne jamais dormir à Toledo"
+ },
+ {
+  "id": "t-b-bonbons-3",
+  "mot": "b-bonbons",
+  "texte": "Mille motels et un seul oreiller"
+ },
+ {
+  "id": "t-b-cochons-1",
+  "mot": "b-cochons",
+  "texte": "Le Cochon du dimanche soir : élever après la messe"
+ },
+ {
+  "id": "t-b-cochons-2",
+  "mot": "b-cochons",
+  "texte": "Un porc dans l'ascenseur"
+ },
+ {
+  "id": "t-b-cochons-3",
+  "mot": "b-cochons",
+  "texte": "Groin et bien-être au bureau"
+ },
+ {
+  "id": "t-b-bouilloire-1",
+  "mot": "b-bouilloire",
+  "texte": "Vapeur et sentiments"
+ },
+ {
+  "id": "t-b-bouilloire-2",
+  "mot": "b-bouilloire",
+  "texte": "Cent plats sans jamais quitter son lit"
+ },
+ {
+  "id": "t-b-bouilloire-3",
+  "mot": "b-bouilloire",
+  "texte": "La Bouilloire, cette casserole fermée"
+ },
+ {
+  "id": "t-b-trou-1",
+  "mot": "b-trou",
+  "texte": "Assis derrière un buisson, tome 1"
+ },
+ {
+  "id": "t-b-trou-2",
+  "mot": "b-trou",
+  "texte": "Le renard a déjà lu ce livre"
+ },
+ {
+  "id": "t-b-trou-3",
+  "mot": "b-trou",
+  "texte": "Creuser ne suffit pas : confessions d'un trappeur"
+ },
+ {
+  "id": "t-b-klaxon-1",
+  "mot": "b-klaxon",
+  "texte": "Pouêt : une biographie non autorisée"
+ },
+ {
+  "id": "t-b-klaxon-2",
+  "mot": "b-klaxon",
+  "texte": "Le Bruit que fait la colère"
+ },
+ {
+  "id": "t-b-klaxon-3",
+  "mot": "b-klaxon",
+  "texte": "Avertir ou insulter ?"
+ },
+ {
+  "id": "t-b-esturgeon-1",
+  "mot": "b-esturgeon",
+  "texte": "La Tartine du tsar"
+ },
+ {
+  "id": "t-b-esturgeon-2",
+  "mot": "b-esturgeon",
+  "texte": "Des œufs et des larmes"
+ },
+ {
+  "id": "t-b-esturgeon-3",
+  "mot": "b-esturgeon",
+  "texte": "Mon ami l'esturgeon"
+ },
+ {
+  "id": "t-b-bouse-1",
+  "mot": "b-bouse",
+  "texte": "La Bouse en sept leçons"
+ },
+ {
+  "id": "t-b-bouse-2",
+  "mot": "b-bouse",
+  "texte": "Pas dans le plat : les bousiers racontés aux enfants"
+ },
+ {
+  "id": "t-b-bouse-3",
+  "mot": "b-bouse",
+  "texte": "Ce que la vache laisse derrière elle, et pourquoi"
+ },
+ {
+  "id": "t-b-jardin-1",
+  "mot": "b-jardin",
+  "texte": "Moïse et les limaces"
+ },
+ {
+  "id": "t-b-jardin-2",
+  "mot": "b-jardin",
+  "texte": "Le Navet de Noé"
+ },
+ {
+  "id": "t-b-jardin-3",
+  "mot": "b-jardin",
+  "texte": "Prier pour ses tomates"
+ },
+ {
+  "id": "t-b-fromage-guerre-1",
+  "mot": "b-fromage-guerre",
+  "texte": "Coulant mais digne : plaidoyer pour une pâte molle"
+ },
+ {
+  "id": "t-b-fromage-guerre-2",
+  "mot": "b-fromage-guerre",
+  "texte": "Le Camembert ne se rendra pas"
+ },
+ {
+  "id": "t-b-fromage-guerre-3",
+  "mot": "b-fromage-guerre",
+  "texte": "Une croûte contre l'administration fédérale"
+ },
+ {
+  "id": "t-b-ane-1",
+  "mot": "b-ane",
+  "texte": "L'Âne, ce chevalier"
+ },
+ {
+  "id": "t-b-ane-2",
+  "mot": "b-ane",
+  "texte": "Braire au XIIIe siècle"
+ },
+ {
+  "id": "t-b-ane-3",
+  "mot": "b-ane",
+  "texte": "Le Bonnet et les oreilles : une réhabilitation"
+ },
+ {
+  "id": "t-b-metal-1",
+  "mot": "b-metal",
+  "texte": "Guitares et confessionnal : enquête"
+ },
+ {
+  "id": "t-b-metal-2",
+  "mot": "b-metal",
+  "texte": "Le Solo de batterie chez les moines"
+ },
+ {
+  "id": "t-b-metal-3",
+  "mot": "b-metal",
+  "texte": "Cheveux longs, idées hautes : une sociologie"
+ },
+ {
+  "id": "t-b-tondeuses-1",
+  "mot": "b-tondeuses",
+  "texte": "Vert, ras, dimanche : le siècle de la lame"
+ },
+ {
+  "id": "t-b-tondeuses-2",
+  "mot": "b-tondeuses",
+  "texte": "La Pelouse du voisin, étude de cas"
+ },
+ {
+  "id": "t-b-tondeuses-3",
+  "mot": "b-tondeuses",
+  "texte": "Deux siècles d'herbe coupée et de voisins fâchés"
+ },
+ {
+  "id": "t-b-couvre-theiere-1",
+  "mot": "b-couvre-theiere",
+  "texte": "La théière a froid, et personne n'en parle"
+ },
+ {
+  "id": "t-b-couvre-theiere-2",
+  "mot": "b-couvre-theiere",
+  "texte": "Tricoter pour les objets : morale et méthode"
+ },
+ {
+  "id": "t-b-couvre-theiere-3",
+  "mot": "b-couvre-theiere",
+  "texte": "Une laine, deux anses : le siècle du thé tiède"
+ },
+ {
+  "id": "t-b-crayons-1",
+  "mot": "b-crayons",
+  "texte": "La Mine grise, un roman"
+ },
+ {
+  "id": "t-b-crayons-2",
+  "mot": "b-crayons",
+  "texte": "Gommer sans regret"
+ },
+ {
+  "id": "t-b-crayons-3",
+  "mot": "b-crayons",
+  "texte": "Le Crayon a deux bouts"
+ },
+ {
+  "id": "t-b-pigeonniers-1",
+  "mot": "b-pigeonniers",
+  "texte": "Le pigeon ne reviendra pas"
+ },
+ {
+  "id": "t-b-pigeonniers-2",
+  "mot": "b-pigeonniers",
+  "texte": "Roucouler en ville"
+ },
+ {
+  "id": "t-b-pigeonniers-3",
+  "mot": "b-pigeonniers",
+  "texte": "Plumes grises, toits rouges : un tour du Canada"
+ },
+ {
+  "id": "t-b-abribus-1",
+  "mot": "b-abribus",
+  "texte": "Le Béton et la faucille"
+ },
+ {
+  "id": "t-b-abribus-2",
+  "mot": "b-abribus",
+  "texte": "Balcons de Minsk"
+ },
+ {
+  "id": "t-b-abribus-3",
+  "mot": "b-abribus",
+  "texte": "Ascenseurs en panne de l'ancien bloc de l'Est"
+ },
+ {
+  "id": "t-b-foie-1",
+  "mot": "b-foie",
+  "texte": "L'oracle est absent"
+ },
+ {
+  "id": "t-b-foie-2",
+  "mot": "b-foie",
+  "texte": "Le Poulet de Delphes"
+ },
+ {
+  "id": "t-b-foie-3",
+  "mot": "b-foie",
+  "texte": "Tripes et vérité"
+ },
+ {
+  "id": "t-b-jumelles-1",
+  "mot": "b-jumelles",
+  "texte": "La Mésange m'a vu"
+ },
+ {
+  "id": "t-b-jumelles-2",
+  "mot": "b-jumelles",
+  "texte": "Silence, il pond"
+ },
+ {
+  "id": "t-b-jumelles-3",
+  "mot": "b-jumelles",
+  "texte": "Trente ans dans un buisson humide"
+ },
+ {
+  "id": "t-b-parents-1",
+  "mot": "b-parents",
+  "texte": "Négocier avec un nain en pyjama"
+ },
+ {
+  "id": "t-b-parents-2",
+  "mot": "b-parents",
+  "texte": "Le Dragon refuse toujours ses épinards"
+ },
+ {
+  "id": "t-b-parents-3",
+  "mot": "b-parents",
+  "texte": "La Chambre du chaos : ranger sans combattre"
+ },
+ {
+  "id": "t-f-kuzco-1",
+  "mot": "f-kuzco",
+  "texte": "Le Lama impérial"
+ },
+ {
+  "id": "t-f-kuzco-2",
+  "mot": "f-kuzco",
+  "texte": "Sa Majesté crache"
+ },
+ {
+  "id": "t-f-kuzco-3",
+  "mot": "f-kuzco",
+  "texte": "Le Trône à quatre pattes"
+ },
+ {
+  "id": "t-f-petit-dinosaure-1",
+  "mot": "f-petit-dinosaure",
+  "texte": "Longue-Queue part en voyage"
+ },
+ {
+  "id": "t-f-petit-dinosaure-2",
+  "mot": "f-petit-dinosaure",
+  "texte": "La Grande Marche des lézards"
+ },
+ {
+  "id": "t-f-petit-dinosaure-3",
+  "mot": "f-petit-dinosaure",
+  "texte": "Dino cherche maman"
+ },
+ {
+  "id": "t-f-journee-enfer-1",
+  "mot": "f-journee-enfer",
+  "texte": "New York va sauter : dernier appel"
+ },
+ {
+  "id": "t-f-journee-enfer-2",
+  "mot": "f-journee-enfer",
+  "texte": "Mourir en ville : le retour du policier"
+ },
+ {
+  "id": "t-f-journee-enfer-3",
+  "mot": "f-journee-enfer",
+  "texte": "Cours toujours, McClane"
+ },
+ {
+  "id": "t-f-sexe-intentions-1",
+  "mot": "f-sexe-intentions",
+  "texte": "Jeux de vilains"
+ },
+ {
+  "id": "t-f-sexe-intentions-2",
+  "mot": "f-sexe-intentions",
+  "texte": "Cœurs à prendre"
+ },
+ {
+  "id": "t-f-sexe-intentions-3",
+  "mot": "f-sexe-intentions",
+  "texte": "Demi-frère, demi-mal"
+ },
+ {
+  "id": "t-f-american-girls-1",
+  "mot": "f-american-girls",
+  "texte": "Pompons en folie"
+ },
+ {
+  "id": "t-f-american-girls-2",
+  "mot": "f-american-girls",
+  "texte": "Les Meneuses de claques"
+ },
+ {
+  "id": "t-f-american-girls-3",
+  "mot": "f-american-girls",
+  "texte": "Saute, crie, gagne !"
+ },
+ {
+  "id": "t-f-sexy-dance-1",
+  "mot": "f-sexy-dance",
+  "texte": "Le Pas de trop"
+ },
+ {
+  "id": "t-f-sexy-dance-2",
+  "mot": "f-sexy-dance",
+  "texte": "Déhanche-toi"
+ },
+ {
+  "id": "t-f-sexy-dance-3",
+  "mot": "f-sexy-dance",
+  "texte": "Danse sur l'asphalte"
+ },
+ {
+  "id": "t-f-american-trip-1",
+  "mot": "f-american-trip",
+  "texte": "Rock à livrer"
+ },
+ {
+  "id": "t-f-american-trip-2",
+  "mot": "f-american-trip",
+  "texte": "Aller simple"
+ },
+ {
+  "id": "t-f-american-trip-3",
+  "mot": "f-american-trip",
+  "texte": "Sobre jeudi"
+ },
+ {
+  "id": "t-f-anges-boston-1",
+  "mot": "f-anges-boston",
+  "texte": "Deux frères sans pitié"
+ },
+ {
+  "id": "t-f-anges-boston-2",
+  "mot": "f-anges-boston",
+  "texte": "Jumeaux et justiciers"
+ },
+ {
+  "id": "t-f-anges-boston-3",
+  "mot": "f-anges-boston",
+  "texte": "Amen et bang"
+ },
+ {
+  "id": "t-f-ennemis-1",
+  "mot": "f-ennemis",
+  "texte": "L'Invité du sous-sol"
+ },
+ {
+  "id": "t-f-ennemis-2",
+  "mot": "f-ennemis",
+  "texte": "Un Irlandais de trop"
+ },
+ {
+  "id": "t-f-ennemis-3",
+  "mot": "f-ennemis",
+  "texte": "Sang et trèfle"
+ },
+ {
+  "id": "t-f-no-pain-1",
+  "mot": "f-no-pain",
+  "texte": "Gonflés à bloc"
+ },
+ {
+  "id": "t-f-no-pain-2",
+  "mot": "f-no-pain",
+  "texte": "Muscles volés"
+ },
+ {
+  "id": "t-f-no-pain-3",
+  "mot": "f-no-pain",
+  "texte": "Les Haltères"
+ },
+ {
+  "id": "t-f-nuit-enfer-1",
+  "mot": "f-nuit-enfer",
+  "texte": "Le Bar des sangsues"
+ },
+ {
+  "id": "t-f-nuit-enfer-2",
+  "mot": "f-nuit-enfer",
+  "texte": "Crocs et tequila"
+ },
+ {
+  "id": "t-f-nuit-enfer-3",
+  "mot": "f-nuit-enfer",
+  "texte": "Pas de quartier avant l'aube"
+ },
+ {
+  "id": "t-f-daylight-1",
+  "mot": "f-daylight",
+  "texte": "Sous le fleuve"
+ },
+ {
+  "id": "t-f-daylight-2",
+  "mot": "f-daylight",
+  "texte": "Pas de lumière au bout"
+ },
+ {
+  "id": "t-f-daylight-3",
+  "mot": "f-daylight",
+  "texte": "Prisonniers du béton"
+ },
+ {
+  "id": "t-f-au-revoir-1",
+  "mot": "f-au-revoir",
+  "texte": "La Tueuse amnésique"
+ },
+ {
+  "id": "t-f-au-revoir-2",
+  "mot": "f-au-revoir",
+  "texte": "Maman a un passé"
+ },
+ {
+  "id": "t-f-au-revoir-3",
+  "mot": "f-au-revoir",
+  "texte": "Qui a peur de Samantha ?"
+ },
+ {
+  "id": "t-f-collectionneur-1",
+  "mot": "f-collectionneur",
+  "texte": "Le Baiser du chasseur"
+ },
+ {
+  "id": "t-f-collectionneur-2",
+  "mot": "f-collectionneur",
+  "texte": "Huit femmes en cage"
+ },
+ {
+  "id": "t-f-collectionneur-3",
+  "mot": "f-collectionneur",
+  "texte": "L'Amant des bois"
+ },
+ {
+  "id": "t-f-agent-zero-1",
+  "mot": "f-agent-zero",
+  "texte": "Espion en solde"
+ },
+ {
+  "id": "t-f-agent-zero-2",
+  "mot": "f-agent-zero",
+  "texte": "Permis de gaffer"
+ },
+ {
+  "id": "t-f-agent-zero-3",
+  "mot": "f-agent-zero",
+  "texte": "Le Smoking de trop : mission ratée"
+ },
+ {
+  "id": "t-f-super-noel-1",
+  "mot": "f-super-noel",
+  "texte": "Papa a pris du ventre"
+ },
+ {
+  "id": "t-f-super-noel-2",
+  "mot": "f-super-noel",
+  "texte": "Le Traîneau de papa"
+ },
+ {
+  "id": "t-f-super-noel-3",
+  "mot": "f-super-noel",
+  "texte": "La Barbe lui va si bien, mon vieux !"
+ },
+ {
+  "id": "t-f-flic-haut-vol-1",
+  "mot": "f-flic-haut-vol",
+  "texte": "Police pour rire"
+ },
+ {
+  "id": "t-f-flic-haut-vol-2",
+  "mot": "f-flic-haut-vol",
+  "texte": "Le Diamant du poste"
+ },
+ {
+  "id": "t-f-flic-haut-vol-3",
+  "mot": "f-flic-haut-vol",
+  "texte": "Insigne à vendre"
+ },
+ {
+  "id": "t-f-hitman-1",
+  "mot": "f-hitman",
+  "texte": "Garde du corps à corps"
+ },
+ {
+  "id": "t-f-hitman-2",
+  "mot": "f-hitman",
+  "texte": "Tueur sous escorte"
+ },
+ {
+  "id": "t-f-hitman-3",
+  "mot": "f-hitman",
+  "texte": "Protège-moi si tu peux"
+ },
+ {
+  "id": "t-f-maison-blanche-1",
+  "mot": "f-maison-blanche",
+  "texte": "Le Président est pris"
+ },
+ {
+  "id": "t-f-maison-blanche-2",
+  "mot": "f-maison-blanche",
+  "texte": "Washington ne répond plus"
+ },
+ {
+  "id": "t-f-maison-blanche-3",
+  "mot": "f-maison-blanche",
+  "texte": "Alerte rouge au Bureau ovale"
+ },
+ {
+  "id": "t-f-spartatouille-1",
+  "mot": "f-spartatouille",
+  "texte": "Trois cents nonos en jupette"
+ },
+ {
+  "id": "t-f-spartatouille-2",
+  "mot": "f-spartatouille",
+  "texte": "Sparte en slip"
+ },
+ {
+  "id": "t-f-spartatouille-3",
+  "mot": "f-spartatouille",
+  "texte": "Pas doués"
+ },
+ {
+  "id": "t-f-mafia-blues-1",
+  "mot": "f-mafia-blues",
+  "texte": "Le Parrain déprime"
+ },
+ {
+  "id": "t-f-mafia-blues-2",
+  "mot": "f-mafia-blues",
+  "texte": "Un divan pour deux"
+ },
+ {
+  "id": "t-f-mafia-blues-3",
+  "mot": "f-mafia-blues",
+  "texte": "Psy et mafieux"
+ },
+ {
+  "id": "t-f-jeepers-1",
+  "mot": "f-jeepers",
+  "texte": "La Route du diable"
+ },
+ {
+  "id": "t-f-jeepers-2",
+  "mot": "f-jeepers",
+  "texte": "Le Camion rouillé"
+ },
+ {
+  "id": "t-f-jeepers-3",
+  "mot": "f-jeepers",
+  "texte": "Vingt-trois jours"
+ },
+ {
+  "id": "t-l-caravane-1",
+  "mot": "l-caravane",
+  "texte": "une baignoire"
+ },
+ {
+  "id": "t-l-caravane-2",
+  "mot": "l-caravane",
+  "texte": "une barque de pêche"
+ },
+ {
+  "id": "t-l-caravane-3",
+  "mot": "l-caravane",
+  "texte": "une cabane"
+ },
+ {
+  "id": "t-l-voyante-1",
+  "mot": "l-voyante",
+  "texte": "siffler en public"
+ },
+ {
+  "id": "t-l-voyante-2",
+  "mot": "l-voyante",
+  "texte": "élever des perruches"
+ },
+ {
+  "id": "t-l-voyante-3",
+  "mot": "l-voyante",
+  "texte": "jouer du banjo"
+ },
+ {
+  "id": "t-l-jambalaya-1",
+  "mot": "l-jambalaya",
+  "texte": "la soupe de tortue"
+ },
+ {
+  "id": "t-l-jambalaya-2",
+  "mot": "l-jambalaya",
+  "texte": "les beignets"
+ },
+ {
+  "id": "t-l-jambalaya-3",
+  "mot": "l-jambalaya",
+  "texte": "les écureuils"
+ },
+ {
+  "id": "t-l-pigeons-1",
+  "mot": "l-pigeons",
+  "texte": "les joueurs endormis"
+ },
+ {
+  "id": "t-l-pigeons-2",
+  "mot": "l-pigeons",
+  "texte": "les lézards"
+ },
+ {
+  "id": "t-l-pigeons-3",
+  "mot": "l-pigeons",
+  "texte": "les ânes du désert"
+ },
+ {
+  "id": "t-l-essence-1",
+  "mot": "l-essence",
+  "texte": "manger des spaghettis au volant"
+ },
+ {
+  "id": "t-l-essence-2",
+  "mot": "l-essence",
+  "texte": "se garer sous un pommier"
+ },
+ {
+  "id": "t-l-essence-3",
+  "mot": "l-essence",
+  "texte": "conduire avec un chapeau haut de forme"
+ },
+ {
+  "id": "t-l-kennesaw-1",
+  "mot": "l-kennesaw",
+  "texte": "une échelle"
+ },
+ {
+  "id": "t-l-kennesaw-2",
+  "mot": "l-kennesaw",
+  "texte": "un drapeau américain"
+ },
+ {
+  "id": "t-l-kennesaw-3",
+  "mot": "l-kennesaw",
+  "texte": "une cloche"
+ },
+ {
+  "id": "t-l-dimanche-1",
+  "mot": "l-dimanche",
+  "texte": "des cravates"
+ },
+ {
+  "id": "t-l-dimanche-2",
+  "mot": "l-dimanche",
+  "texte": "des ballons gonflés"
+ },
+ {
+  "id": "t-l-dimanche-3",
+  "mot": "l-dimanche",
+  "texte": "des poissons"
+ },
+ {
+  "id": "t-l-bingo-1",
+  "mot": "l-bingo",
+  "texte": "concours de tartes"
+ },
+ {
+  "id": "t-l-bingo-2",
+  "mot": "l-bingo",
+  "texte": "bals masqués"
+ },
+ {
+  "id": "t-l-bingo-3",
+  "mot": "l-bingo",
+  "texte": "ventes de gâteaux"
+ },
+ {
+  "id": "t-l-cheval-1",
+  "mot": "l-cheval",
+  "texte": "danser une vache"
+ },
+ {
+  "id": "t-l-cheval-2",
+  "mot": "l-cheval",
+  "texte": "courir un dindon en ville"
+ },
+ {
+  "id": "t-l-cheval-3",
+  "mot": "l-cheval",
+  "texte": "rougir un juge"
+ },
+ {
+  "id": "t-l-ski-1",
+  "mot": "l-ski",
+  "texte": "tondre un mouton"
+ },
+ {
+  "id": "t-l-ski-2",
+  "mot": "l-ski",
+  "texte": "pêcher"
+ },
+ {
+  "id": "t-l-ski-3",
+  "mot": "l-ski",
+  "texte": "jouer au golf"
+ },
+ {
+  "id": "t-l-halloween-1",
+  "mot": "l-halloween",
+  "texte": "bâtir des châteaux de sable"
+ },
+ {
+  "id": "t-l-halloween-2",
+  "mot": "l-halloween",
+  "texte": "lancer des cerfs-volants sur la plage"
+ },
+ {
+  "id": "t-l-halloween-3",
+  "mot": "l-halloween",
+  "texte": "crier dans la rue"
+ },
+ {
+  "id": "t-l-utah-1",
+  "mot": "l-utah",
+  "texte": "des cacahuètes salées"
+ },
+ {
+  "id": "t-l-utah-2",
+  "mot": "l-utah",
+  "texte": "une chaise aux clients debout"
+ },
+ {
+  "id": "t-l-utah-3",
+  "mot": "l-utah",
+  "texte": "des glaçons en forme d'animaux sauvages"
+ },
+ {
+  "id": "t-l-vermont-1",
+  "mot": "l-vermont",
+  "texte": "des bonshommes de neige"
+ },
+ {
+  "id": "t-l-vermont-2",
+  "mot": "l-vermont",
+  "texte": "des épouvantails"
+ },
+ {
+  "id": "t-l-vermont-3",
+  "mot": "l-vermont",
+  "texte": "des stands de sirop d'érable"
+ },
+ {
+  "id": "t-l-oregon-1",
+  "mot": "l-oregon",
+  "texte": "le toit d'une école"
+ },
+ {
+  "id": "t-l-oregon-2",
+  "mot": "l-oregon",
+  "texte": "une balançoire"
+ },
+ {
+  "id": "t-l-oregon-3",
+  "mot": "l-oregon",
+  "texte": "un lit à roulettes"
+ },
+ {
+  "id": "t-l-cochons-1",
+  "mot": "l-cochons",
+  "texte": "un prénom de baptême"
+ },
+ {
+  "id": "t-l-cochons-2",
+  "mot": "l-cochons",
+  "texte": "de la bière tiède"
+ },
+ {
+  "id": "t-l-cochons-3",
+  "mot": "l-cochons",
+  "texte": "du bacon grillé"
+ },
+ {
+  "id": "t-l-gros-mots-1",
+  "mot": "l-gros-mots",
+  "texte": "bâiller bruyamment"
+ },
+ {
+  "id": "t-l-gros-mots-2",
+  "mot": "l-gros-mots",
+  "texte": "se couper les ongles"
+ },
+ {
+  "id": "t-l-gros-mots-3",
+  "mot": "l-gros-mots",
+  "texte": "chanter faux"
+ },
+ {
+  "id": "t-l-texas-1",
+  "mot": "l-texas",
+  "texte": "tatou"
+ },
+ {
+  "id": "t-l-texas-2",
+  "mot": "l-texas",
+  "texte": "dindon"
+ },
+ {
+  "id": "t-l-texas-3",
+  "mot": "l-texas",
+  "texte": "serpent"
+ },
+ {
+  "id": "t-r-potjevleesch-1",
+  "mot": "r-potjevleesch",
+  "texte": "anguilles coupées en tronçons, étouffées à la bière brune et à l'oseille"
+ },
+ {
+  "id": "t-r-potjevleesch-2",
+  "mot": "r-potjevleesch",
+  "texte": "harengs et pommes de terre en terrine"
+ },
+ {
+  "id": "t-r-potjevleesch-3",
+  "mot": "r-potjevleesch",
+  "texte": "joue de bœuf confite sous une croûte de pain d'épices"
+ },
+ {
+  "id": "t-r-sapeur-1",
+  "mot": "r-sapeur",
+  "texte": "large escalope de veau à la moutarde, grillée sur la braise"
+ },
+ {
+  "id": "t-r-sapeur-2",
+  "mot": "r-sapeur",
+  "texte": "couenne de porc roulée autour d'un hachis d'herbes"
+ },
+ {
+  "id": "t-r-sapeur-3",
+  "mot": "r-sapeur",
+  "texte": "galette de lentilles au lard"
+ },
+ {
+  "id": "t-r-canut-1",
+  "mot": "r-canut",
+  "texte": "cervelle d'agneau pochée, au beurre noir, aux câpres et au persil"
+ },
+ {
+  "id": "t-r-canut-2",
+  "mot": "r-canut",
+  "texte": "purée de pois cassés au saindoux"
+ },
+ {
+  "id": "t-r-canut-3",
+  "mot": "r-canut",
+  "texte": "chou-fleur écrasé à la crème et à la noix de muscade"
+ },
+ {
+  "id": "t-r-baeckeoffe-1",
+  "mot": "r-baeckeoffe",
+  "texte": "oie désossée, farcie de châtaignes et rôtie au four du boulanger"
+ },
+ {
+  "id": "t-r-baeckeoffe-2",
+  "mot": "r-baeckeoffe",
+  "texte": "choucroute gratinée au munster, sous une pâte à pain"
+ },
+ {
+  "id": "t-r-baeckeoffe-3",
+  "mot": "r-baeckeoffe",
+  "texte": "jarret de porc glacé au miel et au raifort, servi sur des navets salés"
+ },
+ {
+  "id": "t-r-hakarl-1",
+  "mot": "r-hakarl",
+  "texte": "tête de mouton fumée au feu de bouse"
+ },
+ {
+  "id": "t-r-hakarl-2",
+  "mot": "r-hakarl",
+  "texte": "macareux au lait"
+ },
+ {
+  "id": "t-r-hakarl-3",
+  "mot": "r-hakarl",
+  "texte": "œufs de cabillaud pressés dans du petit-lait aigre"
+ },
+ {
+  "id": "t-r-nonne-1",
+  "mot": "r-nonne",
+  "texte": "gaufrette roulée, garnie de miel"
+ },
+ {
+  "id": "t-r-nonne-2",
+  "mot": "r-nonne",
+  "texte": "dragée fourrée d'une crème à l'anis"
+ },
+ {
+  "id": "t-r-nonne-3",
+  "mot": "r-nonne",
+  "texte": "petite meringue soufflée, cuite sur une hostie"
+ },
+ {
+  "id": "t-r-pochouse-1",
+  "mot": "r-pochouse",
+  "texte": "poches de seiche farcies au riz, à l'ail et au persil"
+ },
+ {
+  "id": "t-r-pochouse-2",
+  "mot": "r-pochouse",
+  "texte": "joues de porc au vin rouge"
+ },
+ {
+  "id": "t-r-pochouse-3",
+  "mot": "r-pochouse",
+  "texte": "escargots mijotés avec du lard et des noix"
+ },
+ {
+  "id": "t-r-kig-1",
+  "mot": "r-kig",
+  "texte": "galettes de seigle empilées, arrosées de lait ribot"
+ },
+ {
+  "id": "t-r-kig-2",
+  "mot": "r-kig",
+  "texte": "congre et oignons cuits au four sous une couche de beurre"
+ },
+ {
+  "id": "t-r-kig-3",
+  "mot": "r-kig",
+  "texte": "andouille mijotée aux pommes"
+ },
+ {
+  "id": "t-r-haggis-1",
+  "mot": "r-haggis",
+  "texte": "saumon et poireaux cuits dans une feuille de chou, au beurre d'algues"
+ },
+ {
+  "id": "t-r-haggis-2",
+  "mot": "r-haggis",
+  "texte": "sang de bœuf caillé au whisky"
+ },
+ {
+  "id": "t-r-haggis-3",
+  "mot": "r-haggis",
+  "texte": "pâté de cerf aux airelles, sous une croûte d'orge"
+ },
+ {
+  "id": "t-r-lutefisk-1",
+  "mot": "r-lutefisk",
+  "texte": "harengs crus roulés autour d'un cornichon et d'un oignon mariné"
+ },
+ {
+  "id": "t-r-lutefisk-2",
+  "mot": "r-lutefisk",
+  "texte": "boulettes de brochet, pochées dans du lait aigre"
+ },
+ {
+  "id": "t-r-lutefisk-3",
+  "mot": "r-lutefisk",
+  "texte": "filet de renne fumé au genévrier et tranché très fin"
+ },
+ {
+  "id": "t-r-grenier-1",
+  "mot": "r-grenier",
+  "texte": "haricots secs et confit d'oie, gratinés à la chapelure"
+ },
+ {
+  "id": "t-r-grenier-2",
+  "mot": "r-grenier",
+  "texte": "épis de maïs grillés au lard, puis flambés"
+ },
+ {
+  "id": "t-r-grenier-3",
+  "mot": "r-grenier",
+  "texte": "agneau de lait rôti sur un lit de sarments et d'ail"
+ },
+ {
+  "id": "t-r-welsh-1",
+  "mot": "r-welsh",
+  "texte": "lapin mijoté aux poireaux et au cidre, servi sur du pain rassis"
+ },
+ {
+  "id": "t-r-welsh-2",
+  "mot": "r-welsh",
+  "texte": "gigot d'agneau à la menthe"
+ },
+ {
+  "id": "t-r-welsh-3",
+  "mot": "r-welsh",
+  "texte": "algues hachées, roulées dans l'avoine et frites"
+ },
+ {
+  "id": "t-r-tripoux-1",
+  "mot": "r-tripoux",
+  "texte": "pieds de porc désossés, farcis au roquefort"
+ },
+ {
+  "id": "t-r-tripoux-2",
+  "mot": "r-tripoux",
+  "texte": "boudin aux châtaignes et à l'eau-de-vie"
+ },
+ {
+  "id": "t-r-tripoux-3",
+  "mot": "r-tripoux",
+  "texte": "petites saucisses de foie, séchées dans la cendre"
+ },
+ {
+  "id": "t-r-barbajuan-1",
+  "mot": "r-barbajuan",
+  "texte": "barbue grillée au fenouil et au citron"
+ },
+ {
+  "id": "t-r-barbajuan-2",
+  "mot": "r-barbajuan",
+  "texte": "brioche à l'anis et au miel"
+ },
+ {
+  "id": "t-r-barbajuan-3",
+  "mot": "r-barbajuan",
+  "texte": "soupe de poissons de roche au safran"
+ },
+ {
+  "id": "t-r-bourdelot-1",
+  "mot": "r-bourdelot",
+  "texte": "boudin noir aux pommes, flambé au cidre"
+ },
+ {
+  "id": "t-r-bourdelot-2",
+  "mot": "r-bourdelot",
+  "texte": "andouille à la crème"
+ },
+ {
+  "id": "t-r-bourdelot-3",
+  "mot": "r-bourdelot",
+  "texte": "petit pain au lait fourré de confiture de poire"
+ },
+ {
+  "id": "t-r-garbure-1",
+  "mot": "r-garbure",
+  "texte": "gâteau de maïs au foie de canard et aux raisins"
+ },
+ {
+  "id": "t-r-garbure-2",
+  "mot": "r-garbure",
+  "texte": "omelette au jambon et aux piments, dorée au four"
+ },
+ {
+  "id": "t-r-garbure-3",
+  "mot": "r-garbure",
+  "texte": "sanglier mariné trois jours dans l'armagnac"
+ },
+ {
+  "id": "t-r-socca-1",
+  "mot": "r-socca",
+  "texte": "beignet de courgette à l'anchois"
+ },
+ {
+  "id": "t-r-socca-2",
+  "mot": "r-socca",
+  "texte": "pain plat aux olives"
+ },
+ {
+  "id": "t-r-socca-3",
+  "mot": "r-socca",
+  "texte": "tourte de blettes sucrée, aux pignons de pin"
+ },
+ {
+  "id": "t-r-presskopf-1",
+  "mot": "r-presskopf",
+  "texte": "chou farci de lard, pressé une nuit sous une pierre"
+ },
+ {
+  "id": "t-r-presskopf-2",
+  "mot": "r-presskopf",
+  "texte": "foie d'oie cuit en brioche"
+ },
+ {
+  "id": "t-r-presskopf-3",
+  "mot": "r-presskopf",
+  "texte": "fromage de vache affiné sous un poids de fonte"
+ },
+ {
+  "id": "t-d-vervins-1",
+  "mot": "d-vervins",
+  "texte": "Vert nous vaincrons"
+ },
+ {
+  "id": "t-d-vervins-2",
+  "mot": "d-vervins",
+  "texte": "Vin, foi et loi"
+ },
+ {
+  "id": "t-d-vervins-3",
+  "mot": "d-vervins",
+  "texte": "Toujours en éveil"
+ },
+ {
+  "id": "t-d-rieux-1",
+  "mot": "d-rieux",
+  "texte": "Je ris et je tiens"
+ },
+ {
+  "id": "t-d-rieux-2",
+  "mot": "d-rieux",
+  "texte": "Ma rivière me garde"
+ },
+ {
+  "id": "t-d-rieux-3",
+  "mot": "d-rieux",
+  "texte": "Petite rive, grande foi"
+ },
+ {
+  "id": "t-d-ligny-1",
+  "mot": "d-ligny",
+  "texte": "Droite ligne, droit chemin"
+ },
+ {
+  "id": "t-d-ligny-2",
+  "mot": "d-ligny",
+  "texte": "Barrois je suis, Barrois je meurs"
+ },
+ {
+  "id": "t-d-ligny-3",
+  "mot": "d-ligny",
+  "texte": "Plus on me plie, plus je tiens"
+ },
+ {
+  "id": "t-d-villefranche-1",
+  "mot": "d-villefranche",
+  "texte": "Franchise"
+ },
+ {
+  "id": "t-d-villefranche-2",
+  "mot": "d-villefranche",
+  "texte": "Toujours franche"
+ },
+ {
+  "id": "t-d-villefranche-3",
+  "mot": "d-villefranche",
+  "texte": "Loyauté"
  }
 ]

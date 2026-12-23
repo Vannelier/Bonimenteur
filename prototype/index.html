@@ -957,6 +957,9 @@ const IC = {
   // Inventions brevetées : l'ampoule. Proverbes : le rouleau.
   invention: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 15.5a6.5 6.5 0 1 1 7 0V18h-7z"/><path d="M10 21h4"/></svg>',
   proverbe: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6.5V18a2.5 2.5 0 0 0 2.5 2.5H20V18H11"/><path d="M6 6.5A2.5 2.5 0 1 0 3.5 9H6"/><path d="M3.5 4H16v14"/><path d="M9.5 8.5h3M9.5 12.5h3"/></svg>',
+  // Habitants : deux passants. Livre : le livre ouvert.
+  habitants: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M15.5 4.8a3.5 3.5 0 0 1 0 6.4M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg>',
+  livre: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 3 4.5V18c4 0 7 .5 9 2 2-1.5 5-2 9-2V4.5c-4 0-7 .5-9 2z"/><path d="M12 6.5V20"/></svg>',
   plat: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18"/><path d="M4.5 18a7.5 7.5 0 0 1 15 0"/><path d="M12 7V5"/></svg>',
   anecdote: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M8 9.5h8M8 12.5h5" stroke-linecap="round"/></svg>',
   expression: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 17.5c0-4.2 1.6-7.5 5-9.5l1 1.6c-1.9 1.4-2.8 3-2.9 4.9H10v3H5zm9 0c0-4.2 1.6-7.5 5-9.5l1 1.6c-1.9 1.4-2.8 3-2.9 4.9H19v3h-5z"/></svg>',
@@ -1199,13 +1202,17 @@ const FAMILLES = {
   // Inventions brevetées et proverbes du monde (23/12/2026) : phrases à trou, même seuil.
   invention:  { label: "Invention", consigne: "", piege: "Invente une fausse invention crédible.", champ: "Ta fausse invention", max: 110, seuil: 0.65 },
   proverbe:   { label: "Proverbe", consigne: "", piege: "Invente une fausse fin de proverbe.", champ: "Ta fausse fin", max: 90, seuil: 0.65 },
+  // Noms d'habitants et vrais titres de livres improbables (23/12/2026). Habitants : comme les films,
+  // seule la ressemblance des mots est jugée, un nom de ville n'a pas de sens voisin.
+  habitants:  { label: "Habitants", consigne: "", piege: "Invente un faux nom d'habitants.", champ: "Ton faux nom", max: 40, seuil: 2 },
+  livre:      { label: "Livre", consigne: "", piege: "Invente un titre de livre crédible, mais faux.", champ: "Ton faux titre", max: 90, seuil: 0.65 },
   film:       { label: "Film", consigne: "", piege: "Invente un faux titre québécois.", champ: "Ton faux titre", max: 60, seuil: 2 },
 };
 /* Le faux s'affiche tel que le faussaire l'a écrit : majuscules et ponctuation sont à lui, comme le soin
    qu'il met à imiter la vraie (demande de l'auteur, 24/11/2026). Seuls les espaces en trop sont retirés.
    Les vraies réponses sont écrites dans leur forme d'affichage (docs/questions.md, « Forme des réponses »). */
 const formater = brut => String(brut).replace(/\s+/g, " ").trim();
-const ORDRE = ["definition", "anecdote", "coutume", "expression", "commune", "photo", "metier", "intraduisible", "etrangere", "devise", "plat", "loi", "superstition", "film", "invention", "proverbe"];
+const ORDRE = ["definition", "anecdote", "coutume", "expression", "commune", "photo", "metier", "intraduisible", "etrangere", "devise", "plat", "loi", "superstition", "film", "invention", "proverbe", "habitants", "livre"];
 /* Thèmes en phrase à trou : la question est la phrase entière, avec le pays ou la date. */
 const A_TROU = new Set(["anecdote", "coutume", "loi", "superstition", "invention", "proverbe"]);
 const famille = m => FAMILLES[m.type] ? m.type : "definition";
@@ -1213,7 +1220,7 @@ function titre(m) {
   const f = famille(m);
   if (f === "expression") return `« ${m.mot} »`;
   if (A_TROU.has(f)) return questionClaire(m);
-  if (f === "commune" || f === "photo" || f === "intraduisible" || f === "etrangere") return m.question;
+  if (f === "commune" || f === "photo" || f === "intraduisible" || f === "etrangere" || f === "livre") return m.question;
   return m.mot;
 }
 const taux = (I, id) => ((I.pris.get(id) || 0) + 1) / ((I.pris.get(id) || 0) + (I.demasque.get(id) || 0) + 3);
@@ -1457,6 +1464,8 @@ const ville = m => { const l = String(m.lieu || ""), v = l.lastIndexOf(","); ret
 const pays = m => { const l = String(m.lieu || ""), v = l.lastIndexOf(","); return v < 0 ? "" : l.slice(v + 1).trim(); };
 const trou = q => String(q || "").replace(/\s*___\s*\.?\s*$/, "…").replace(/___/, "…");
 const sansFin = q => String(q || "").replace(/\s*…\s*$/, " ?").replace(/\s+\?$/, " ?");
+/* « de » devant un nom de ville : « d'Agde », « du Puy-en-Velay ». */
+const deVille = v => /^Le /.test(v) ? "du " + v.slice(3) : /^[AEIOUYÀÂÉÈÊËÎÔ]/.test(v) ? "d'" + v : "de " + v;
 const QUESTIONS = {
   definition: m => `Que veut dire « ${m.mot} » ?`,
   // Réponse écrite en réclame (`ouvrage` : `carte`, charte, règle 7) : la question le dit.
@@ -1466,10 +1475,11 @@ const QUESTIONS = {
   anecdote: m => trou(m.question),
   // « Ici, … » devient « À Aberdeen (Écosse), … » : le lieu n'est plus écrit ailleurs.
   coutume: m => trou(m.lieu ? String(m.question).replace(/^Ici\b/, `À ${ville(m)} (${pays(m)})`) : m.question),
-  devise: m => `Quelle est la devise de ${m.mot} ?`,
+  devise: m => `Quelle est la devise ${deVille(m.mot)} ?`,
   plat: m => `Quelle est la recette de ce plat ancien : « ${m.mot} » ?`,
   loi: m => trou(m.question), superstition: m => trou(m.question),
   invention: m => trou(m.question), proverbe: m => trou(m.question),
+  habitants: m => `Comment s'appellent les habitants ${deVille(m.mot)} ?`, livre: m => m.question,
   film: m => `Quel est le titre de « ${m.mot} » au Québec ?`,
   intraduisible: m => sansFin(m.question), etrangere: m => sansFin(m.question),
   commune: m => m.question, photo: m => m.question,

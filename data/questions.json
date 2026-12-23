@@ -7138,5 +7138,1108 @@
   "cadre": [
    "rochefort"
   ]
+ },
+ "h-fontainebleau": {
+  "mot": "Fontainebleau",
+  "type": "habitants",
+  "vraie": "Bellifontains",
+  "source": "wikipedia:Fontainebleau"
+ },
+ "h-meaux": {
+  "mot": "Meaux",
+  "type": "habitants",
+  "vraie": "Meldois",
+  "source": "wikipedia:Meaux"
+ },
+ "h-chateau-thierry": {
+  "mot": "Château-Thierry",
+  "type": "habitants",
+  "vraie": "Castrothéodoriciens",
+  "source": "wikipedia:Château-Thierry"
+ },
+ "h-bourg": {
+  "mot": "Bourg-en-Bresse",
+  "type": "habitants",
+  "vraie": "Burgiens",
+  "source": "wikipedia:Bourg-en-Bresse"
+ },
+ "h-cahors": {
+  "mot": "Cahors",
+  "type": "habitants",
+  "vraie": "Cadurciens",
+  "source": "wikipedia:Cahors"
+ },
+ "h-pau": {
+  "mot": "Pau",
+  "type": "habitants",
+  "vraie": "Palois",
+  "source": "wikipedia:Pau"
+ },
+ "h-beziers": {
+  "mot": "Béziers",
+  "type": "habitants",
+  "vraie": "Biterrois",
+  "source": "wikipedia:Béziers"
+ },
+ "h-bourges": {
+  "mot": "Bourges",
+  "type": "habitants",
+  "vraie": "Berruyers",
+  "source": "wikipedia:Bourges"
+ },
+ "h-evreux": {
+  "mot": "Évreux",
+  "type": "habitants",
+  "vraie": "Ébroïciens",
+  "source": "wikipedia:Évreux"
+ },
+ "h-lisieux": {
+  "mot": "Lisieux",
+  "type": "habitants",
+  "vraie": "Lexoviens",
+  "source": "wikipedia:Lisieux"
+ },
+ "h-saint-brieuc": {
+  "mot": "Saint-Brieuc",
+  "type": "habitants",
+  "vraie": "Briochins",
+  "source": "wikipedia:Saint-Brieuc"
+ },
+ "h-gap": {
+  "mot": "Gap",
+  "type": "habitants",
+  "vraie": "Gapençais",
+  "source": "wikipedia:Gap"
+ },
+ "h-rodez": {
+  "mot": "Rodez",
+  "type": "habitants",
+  "vraie": "Ruthénois",
+  "source": "wikipedia:Rodez"
+ },
+ "h-castelnaudary": {
+  "mot": "Castelnaudary",
+  "type": "habitants",
+  "vraie": "Chauriens",
+  "source": "wikipedia:Castelnaudary"
+ },
+ "h-pamiers": {
+  "mot": "Pamiers",
+  "type": "habitants",
+  "vraie": "Appaméens",
+  "source": "wikipedia:Pamiers"
+ },
+ "h-saint-malo": {
+  "mot": "Saint-Malo",
+  "type": "habitants",
+  "vraie": "Malouins",
+  "source": "wikipedia:Saint-Malo"
+ },
+ "h-dax": {
+  "mot": "Dax",
+  "type": "habitants",
+  "vraie": "Dacquois",
+  "source": "wikipedia:Dax"
+ },
+ "h-puy": {
+  "mot": "Le Puy-en-Velay",
+  "type": "habitants",
+  "vraie": "Ponots",
+  "source": "wikipedia:Le Puy-en-Velay"
+ },
+ "h-issoudun": {
+  "mot": "Issoudun",
+  "type": "habitants",
+  "vraie": "Issoldunois",
+  "source": "wikipedia:Issoudun"
+ },
+ "h-saint-cloud": {
+  "mot": "Saint-Cloud",
+  "type": "habitants",
+  "vraie": "Clodoaldiens",
+  "source": "wikipedia:Saint-Cloud"
+ },
+ "h-neufchateau": {
+  "mot": "Neufchâteau, dans les Vosges",
+  "type": "habitants",
+  "vraie": "Néocastriens",
+  "source": "wikipedia:Neufchâteau (Vosges)"
+ },
+ "h-brive": {
+  "mot": "Brive-la-Gaillarde",
+  "type": "habitants",
+  "vraie": "Brivistes",
+  "source": "wikipedia:Brive-la-Gaillarde"
+ },
+ "h-tulle": {
+  "mot": "Tulle",
+  "type": "habitants",
+  "vraie": "Tullistes",
+  "source": "wikipedia:Tulle"
+ },
+ "h-sceaux": {
+  "mot": "Sceaux",
+  "type": "habitants",
+  "vraie": "Scéens",
+  "source": "wikipedia:Sceaux (Hauts-de-Seine)"
+ },
+ "h-uzes": {
+  "mot": "Uzès",
+  "type": "habitants",
+  "vraie": "Uzétiens",
+  "source": "wikipedia:Uzès"
+ },
+ "h-charleville": {
+  "mot": "Charleville-Mézières",
+  "type": "habitants",
+  "vraie": "Carolomacériens",
+  "source": "wikipedia:Charleville-Mézières"
+ },
+ "h-pont-leveque": {
+  "mot": "Pont-l'Évêque",
+  "type": "habitants",
+  "vraie": "Pontépiscopiens",
+  "source": "wikipedia:Pont-l'Évêque (Calvados)"
+ },
+ "h-pont-a-mousson": {
+  "mot": "Pont-à-Mousson",
+  "type": "habitants",
+  "vraie": "Mussipontains",
+  "source": "wikipedia:Pont-à-Mousson"
+ },
+ "h-saint-die": {
+  "mot": "Saint-Dié-des-Vosges",
+  "type": "habitants",
+  "vraie": "Déodatiens",
+  "source": "wikipedia:Saint-Dié-des-Vosges"
+ },
+ "h-saint-omer": {
+  "mot": "Saint-Omer",
+  "type": "habitants",
+  "vraie": "Audomarois",
+  "source": "wikipedia:Saint-Omer (Pas-de-Calais)"
+ },
+ "h-epernay": {
+  "mot": "Épernay",
+  "type": "habitants",
+  "vraie": "Sparnaciens",
+  "source": "wikipedia:Épernay"
+ },
+ "h-besancon": {
+  "mot": "Besançon",
+  "type": "habitants",
+  "vraie": "Bisontins",
+  "source": "wikipedia:Besançon"
+ },
+ "h-coulommiers": {
+  "mot": "Coulommiers",
+  "type": "habitants",
+  "vraie": "Columériens",
+  "source": "wikipedia:Coulommiers (Seine-et-Marne)"
+ },
+ "h-foix": {
+  "mot": "Foix",
+  "type": "habitants",
+  "vraie": "Fuxéens",
+  "source": "wikipedia:Foix"
+ },
+ "h-lons": {
+  "mot": "Lons-le-Saunier",
+  "type": "habitants",
+  "vraie": "Lédoniens",
+  "source": "wikipedia:Lons-le-Saunier"
+ },
+ "h-martigues": {
+  "mot": "Martigues",
+  "type": "habitants",
+  "vraie": "Martégaux",
+  "source": "wikipedia:Martigues"
+ },
+ "h-montelimar": {
+  "mot": "Montélimar",
+  "type": "habitants",
+  "vraie": "Montiliens",
+  "source": "wikipedia:Montélimar"
+ },
+ "h-agde": {
+  "mot": "Agde",
+  "type": "habitants",
+  "vraie": "Agathois",
+  "source": "wikipedia:Agde"
+ },
+ "h-luxeuil": {
+  "mot": "Luxeuil-les-Bains",
+  "type": "habitants",
+  "vraie": "Luxoviens",
+  "source": "wikipedia:Luxeuil-les-Bains"
+ },
+ "h-remiremont": {
+  "mot": "Remiremont",
+  "type": "habitants",
+  "vraie": "Romarimontains",
+  "source": "wikipedia:Remiremont"
+ },
+ "h-saint-denis": {
+  "mot": "Saint-Denis, près de Paris",
+  "type": "habitants",
+  "vraie": "Dionysiens",
+  "source": "wikipedia:Saint-Denis (Seine-Saint-Denis)"
+ },
+ "h-ville-davray": {
+  "mot": "Ville-d'Avray",
+  "type": "habitants",
+  "vraie": "Dagovéraniens",
+  "source": "wikipedia:Ville-d'Avray"
+ },
+ "h-y": {
+  "mot": "Y, dans la Somme",
+  "type": "habitants",
+  "vraie": "Ypsiloniens",
+  "source": "wikipedia:Y (Somme)"
+ },
+ "h-saint-leonard": {
+  "mot": "Saint-Léonard-de-Noblat",
+  "type": "habitants",
+  "vraie": "Miaulétous",
+  "source": "wikipedia:Gentilé"
+ },
+ "h-eymoutiers": {
+  "mot": "Eymoutiers",
+  "type": "habitants",
+  "vraie": "Pelauds",
+  "source": "wikipedia:Gentilé"
+ },
+ "h-trois-rivieres": {
+  "mot": "Trois-Rivières, au Québec",
+  "type": "habitants",
+  "vraie": "Trifluviens",
+  "source": "wikipedia:Gentilé"
+ },
+ "h-douarnenez": {
+  "mot": "Douarnenez",
+  "type": "habitants",
+  "vraie": "Penn-Sardin",
+  "source": "wikipedia:Douarnenez"
+ },
+ "b-souris": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur les souris de laboratoire a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Actes du deuxième congrès international sur les souris nues",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "souris",
+   "laboratoire"
+  ]
+ },
+ "b-poules": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur les races de poules a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Les Joies de la poule",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "races",
+   "poules"
+  ]
+ },
+ "b-laminage": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur le travail des métaux a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Problèmes non résolus de la théorie moderne du laminage en long",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "travail",
+   "métaux"
+  ]
+ },
+ "b-marmelade": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur la marmelade a reçu le prix du titre le plus bizarre ?",
+  "vraie": "La Marmelade : ses ancêtres, son histoire, son rôle dans le monde actuel",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "marmelade"
+  ]
+ },
+ "b-versailles": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur l'art français en Suède a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Versailles vu de Suède",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "français"
+  ]
+ },
+ "b-bateaux": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur la navigation de plaisance a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Comment éviter les énormes navires",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "navigation",
+   "plaisance"
+  ]
+ },
+ "b-beton": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur l'histoire d'un matériau a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Les Grands Moments de l'histoire du béton",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "histoire",
+   "matériau"
+  ]
+ },
+ "b-tombes": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur les cimetières britanniques a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Réutiliser les vieilles tombes",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "cimetières",
+   "britanniques"
+  ]
+ },
+ "b-facteurs": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur la poste en Grèce a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Les Facteurs ruraux grecs et leurs numéros d'oblitération",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "poste",
+   "grèce"
+  ]
+ },
+ "b-vaches": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur l'élevage des vaches laitières a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Nouvelles perspectives pour élargir l'usage de la paille",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "élevage",
+   "vaches",
+   "laitières"
+  ]
+ },
+ "b-herbes": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur le désherbage a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Les Mauvaises Herbes dans un monde qui change",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "désherbage"
+  ]
+ },
+ "b-raidies": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur la solidité des matériaux a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Concevoir des structures raidies à hautes performances",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "solidité",
+   "matériaux"
+  ]
+ },
+ "b-fesses": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur les modes de notre époque a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Vivre avec des fesses folles",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "modes",
+   "notre",
+   "époque"
+  ]
+ },
+ "b-cheval": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur le dressage des chevaux a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Rendez votre cheval insensible aux bombes",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "dressage",
+   "chevaux"
+  ]
+ },
+ "b-morts": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur les fantômes a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Ces gens qui ne savent pas qu'ils sont morts",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "fantômes"
+  ]
+ },
+ "b-caddies": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur les chariots de supermarché a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Les Caddies errants de l'est de l'Amérique du Nord",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "chariots",
+   "supermarché"
+  ]
+ },
+ "b-fromage": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur le marché du fromage frais a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Perspectives mondiales des pots de fromage frais de 60 milligrammes",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "marché",
+   "fromage",
+   "frais"
+  ]
+ },
+ "b-crochet": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur la géométrie a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Aventures au crochet dans les plans hyperboliques",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "géométrie"
+  ]
+ },
+ "b-dentiste": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur la gestion d'un cabinet dentaire a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Gérer un cabinet dentaire à la manière de Gengis Khan",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "gestion",
+   "cabinet",
+   "dentaire"
+  ]
+ },
+ "b-gobelins": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur les fées et les lutins a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Protéger son poulailler des gobelins",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "fées",
+   "lutins"
+  ]
+ },
+ "b-bonbons": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur un voyage en Amérique a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Les inconnus ont les meilleurs bonbons",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "voyage",
+   "amérique"
+  ]
+ },
+ "b-cochons": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur l'élevage des cochons a reçu le prix du titre le plus bizarre ?",
+  "vraie": "L'Éleveur de cochons qui fait la navette",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "élevage",
+   "cochons"
+  ]
+ },
+ "b-bouilloire": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur la cuisine à la bouilloire a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Le Plaisir de faire bouillir de l'eau",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "cuisine",
+   "bouilloire"
+  ]
+ },
+ "b-trou": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur le piégeage des renards a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Le Trou dans la terre et ses variantes",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "piégeage",
+   "renards"
+  ]
+ },
+ "b-klaxon": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur l'histoire du klaxon a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Danger, sonnez du klaxon !",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "histoire",
+   "klaxon"
+  ]
+ },
+ "b-esturgeon": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur le caviar a reçu le prix du titre le plus bizarre ?",
+  "vraie": "Le Poisson philosophe",
+  "source": "wikipedia-en:Bookseller/Diagram Prize for Oddest Title of the Year",
+  "cadre": [
+   "caviar"
+  ]
+ },
+ "b-bouse": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur la bouse a concouru pour le prix du titre le plus bizarre ?",
+  "vraie": "L'Appel de la nature : la vie secrète de la bouse",
+  "source": "https://thebookseller.com/news/diagram-prize-2018-shortlist-revealed-881971",
+  "cadre": [
+   "bouse"
+  ]
+ },
+ "b-jardin": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur le jardinage a concouru pour le prix du titre le plus bizarre ?",
+  "vraie": "Jésus et le jardinage",
+  "source": "https://thebookseller.com/news/diagram-prize-2018-shortlist-revealed-881971",
+  "cadre": [
+   "jardinage"
+  ]
+ },
+ "b-fromage-guerre": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur le fromage au lait cru a concouru pour le prix du titre le plus bizarre ?",
+  "vraie": "Mettre fin à la guerre contre le fromage artisanal",
+  "source": "https://thebookseller.com/news/dirt-hole-war-cheese-head-diagram-prize-2019-shortlist-1109141",
+  "cadre": [
+   "fromage",
+   "lait"
+  ]
+ },
+ "b-ane": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur l'âne au Moyen Âge a concouru pour le prix du titre le plus bizarre ?",
+  "vraie": "Introduction à l'âne médiéval",
+  "source": "https://thebookseller.com/news/newsbookseller-announces-diagram-prize-2020-shortlist-1223230",
+  "cadre": [
+   "moyen"
+  ]
+ },
+ "b-metal": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur la musique heavy metal a concouru pour le prix du titre le plus bizarre ?",
+  "vraie": "L'Antiquité classique dans la musique metal",
+  "source": "https://thebookseller.com/news/newsbookseller-announces-diagram-prize-2020-shortlist-1223230",
+  "cadre": [
+   "musique",
+   "heavy",
+   "metal"
+  ]
+ },
+ "b-tondeuses": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur les tondeuses à gazon a concouru pour le prix du titre le plus bizarre ?",
+  "vraie": "Tondeuses à gazon : une histoire illustrée",
+  "source": "https://thebookseller.com/news/newsbookseller-announces-diagram-prize-2020-shortlist-1223230",
+  "cadre": [
+   "tondeuses",
+   "gazon"
+  ]
+ },
+ "b-couvre-theiere": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur les couvre-théières a concouru pour le prix du titre le plus bizarre ?",
+  "vraie": "Comment les couvre-théières ont changé le monde",
+  "source": "https://theweek.com/articles/467346/diagram-prize-vote-weirdest-book-title-year",
+  "cadre": [
+   "couvre-théières"
+  ]
+ },
+ "b-crayons": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur les crayons a concouru pour le prix du titre le plus bizarre ?",
+  "vraie": "Comment tailler les crayons",
+  "source": "https://theweek.com/articles/467346/diagram-prize-vote-weirdest-book-title-year",
+  "cadre": [
+   "crayons"
+  ]
+ },
+ "b-pigeonniers": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur les pigeons a concouru pour le prix du titre le plus bizarre ?",
+  "vraie": "Pigeonniers d'Amérique du Nord",
+  "source": "https://theweek.com/articles/467346/diagram-prize-vote-weirdest-book-title-year",
+  "cadre": [
+   "pigeons"
+  ]
+ },
+ "b-abribus": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur l'architecture en URSS a concouru pour le prix du titre le plus bizarre ?",
+  "vraie": "Arrêts de bus soviétiques",
+  "source": "https://thebookseller.com/news/diagram-shortlist-revealed-323345",
+  "cadre": [
+   "architecture",
+   "urss"
+  ]
+ },
+ "b-foie": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur la divination en Grèce antique a concouru pour le prix du titre le plus bizarre ?",
+  "vraie": "Lire dans le foie",
+  "source": "https://thebookseller.com/news/diagram-shortlist-revealed-323345",
+  "cadre": [
+   "divination",
+   "grèce",
+   "antique"
+  ]
+ },
+ "b-jumelles": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur les observateurs d'oiseaux a concouru pour le prix du titre le plus bizarre ?",
+  "vraie": "Derrière les jumelles",
+  "source": "https://thebookseller.com/news/diagram-shortlist-revealed-323345",
+  "cadre": [
+   "observateurs",
+   "oiseaux"
+  ]
+ },
+ "b-parents": {
+  "mot": "",
+  "type": "livre",
+  "question": "Quel livre sur l'éducation des enfants a concouru pour le prix du titre le plus bizarre ?",
+  "vraie": "Élever ses enfants en maître du donjon",
+  "source": "https://www.shelf-awareness.com/theshelf/2024-11-21/awards:_diagram_oddest_book_title_shortlist.html",
+  "cadre": [
+   "éducation",
+   "enfants"
+  ]
+ },
+ "f-kuzco": {
+  "mot": "Kuzco, l'empereur mégalo",
+  "type": "film",
+  "vraie": "Un empereur nouveau genre",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-petit-dinosaure": {
+  "mot": "Le Petit Dinosaure et la Vallée des merveilles",
+  "type": "film",
+  "vraie": "Petit-Pied, le dinosaure",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-journee-enfer": {
+  "mot": "Une journée en enfer",
+  "type": "film",
+  "vraie": "Marche ou crève : vengeance définitive",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-sexe-intentions": {
+  "mot": "Sexe Intentions",
+  "type": "film",
+  "vraie": "Un pari cruel",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-american-girls": {
+  "mot": "American Girls",
+  "type": "film",
+  "vraie": "Ce soir, tout est permis",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-sexy-dance": {
+  "mot": "Sexy Dance",
+  "type": "film",
+  "vraie": "Vivre pour danser",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-american-trip": {
+  "mot": "American Trip",
+  "type": "film",
+  "vraie": "72 heures",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-anges-boston": {
+  "mot": "Les Anges de Boston",
+  "type": "film",
+  "vraie": "Mission des dieux",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-ennemis": {
+  "mot": "Ennemis rapprochés",
+  "type": "film",
+  "vraie": "La Rage au cœur",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-no-pain": {
+  "mot": "No Pain No Gain",
+  "type": "film",
+  "vraie": "Coup musclé",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-nuit-enfer": {
+  "mot": "Une nuit en enfer",
+  "type": "film",
+  "vraie": "La Nuit la plus longue",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-daylight": {
+  "mot": "Daylight",
+  "type": "film",
+  "vraie": "Le Tunnel de l'enfer",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-au-revoir": {
+  "mot": "Au revoir à jamais",
+  "type": "film",
+  "vraie": "Souviens-toi Charlie",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-collectionneur": {
+  "mot": "Le Collectionneur",
+  "type": "film",
+  "vraie": "Et tombent les filles",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-agent-zero": {
+  "mot": "Agent zéro zéro",
+  "type": "film",
+  "vraie": "L'agent secret se découvre",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-super-noel": {
+  "mot": "Super Noël",
+  "type": "film",
+  "vraie": "Sur les traces du père Noël",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-flic-haut-vol": {
+  "mot": "Flic de haut vol",
+  "type": "film",
+  "vraie": "Flic ou voleur",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-hitman": {
+  "mot": "Hitman and Bodyguard",
+  "type": "film",
+  "vraie": "Mon meilleur ennemi",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-maison-blanche": {
+  "mot": "La Chute de la Maison-Blanche",
+  "type": "film",
+  "vraie": "Assaut sur la Maison-Blanche",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-spartatouille": {
+  "mot": "Spartatouille",
+  "type": "film",
+  "vraie": "Voici les Spartiates",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-mafia-blues": {
+  "mot": "Mafia Blues",
+  "type": "film",
+  "vraie": "Analyse-moi ça",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/CompletelyDifferentTitle/French"
+ },
+ "f-jeepers": {
+  "mot": "Jeepers Creepers",
+  "type": "film",
+  "vraie": "Morts de peur",
+  "source": "https://www.allocine.fr/diaporamas/cinema/diaporama-18654421/"
+ },
+ "l-caravane": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Anchorage, en Alaska, il est interdit d'occuper ___ pendant qu'on la remorque dans la rue.",
+  "vraie": "une caravane",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-voyante": {
+  "mot": "",
+  "type": "loi",
+  "question": "Dans le comté de Calvert, au Maryland, il faut une licence à 1 000 dollars pour ___.",
+  "vraie": "prédire l'avenir",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-jambalaya": {
+  "mot": "",
+  "type": "loi",
+  "question": "En Louisiane, une loi autorise, malgré les règles d'hygiène, à cuisiner en public et en plein air ___.",
+  "vraie": "le jambalaya",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-pigeons": {
+  "mot": "",
+  "type": "loi",
+  "question": "Dans le comté de Clark, au Nevada, il est interdit de nourrir ___.",
+  "vraie": "les pigeons sauvages",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-essence": {
+  "mot": "",
+  "type": "loi",
+  "question": "Dans le New Jersey, la loi interdit aux automobilistes de ___.",
+  "vraie": "faire leur plein eux-mêmes",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-kennesaw": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Kennesaw, en Géorgie, un règlement oblige chaque chef de famille à posséder ___.",
+  "vraie": "une arme à feu",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-dimanche": {
+  "mot": "",
+  "type": "loi",
+  "question": "Dans le Missouri, le dimanche, un professionnel n'a pas le droit de vendre ___.",
+  "vraie": "des voitures",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-bingo": {
+  "mot": "",
+  "type": "loi",
+  "question": "En Caroline du Nord, une association ne peut pas organiser plus de deux ___ par semaine.",
+  "vraie": "soirées de bingo",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-cheval": {
+  "mot": "",
+  "type": "loi",
+  "question": "Au Nouveau-Mexique, la loi interdit de faire ___.",
+  "vraie": "trébucher un cheval",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-ski": {
+  "mot": "",
+  "type": "loi",
+  "question": "Dans le Wyoming, il est interdit par la loi de ___ en état d'ivresse.",
+  "vraie": "faire du ski",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-halloween": {
+  "mot": "",
+  "type": "loi",
+  "question": "À Rehoboth Beach, dans le Delaware, un règlement fixe les heures où les enfants peuvent ___.",
+  "vraie": "réclamer des bonbons à Halloween",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-utah": {
+  "mot": "",
+  "type": "loi",
+  "question": "Dans l'Utah, les bars n'ont pas le droit d'offrir ___.",
+  "vraie": "un verre gratuit pour un verre acheté",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-vermont": {
+  "mot": "",
+  "type": "loi",
+  "question": "Dans tout le Vermont, il est interdit d'installer au bord des routes ___.",
+  "vraie": "des panneaux publicitaires",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-oregon": {
+  "mot": "",
+  "type": "loi",
+  "question": "En Oregon, il est interdit de chasser le gros gibier depuis ___.",
+  "vraie": "un véhicule à moteur",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-cochons": {
+  "mot": "",
+  "type": "loi",
+  "question": "Au Montana, la loi interdit de donner aux cochons ___.",
+  "vraie": "des ordures à manger",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-gros-mots": {
+  "mot": "",
+  "type": "loi",
+  "question": "Dans le Mississippi, devant au moins deux personnes, il est interdit de ___ en public.",
+  "vraie": "dire des gros mots",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "l-texas": {
+  "mot": "",
+  "type": "loi",
+  "question": "Au Texas, il est interdit de vendre, pour la table, de la viande de ___.",
+  "vraie": "cheval",
+  "source": "https://www.enjuris.com/blog/resources/weirdest-laws-in-every-state/"
+ },
+ "r-potjevleesch": {
+  "mot": "Potjevleesch",
+  "type": "plat",
+  "vraie": "poule, lapin, porc et veau, servis froids dans leur gelée",
+  "source": "wikipedia:Potjevleesch"
+ },
+ "r-sapeur": {
+  "mot": "Tablier de sapeur",
+  "type": "plat",
+  "vraie": "gras-double mariné au vin blanc, pané puis frit",
+  "source": "wikipedia:Tablier de sapeur"
+ },
+ "r-canut": {
+  "mot": "Cervelle de canut",
+  "type": "plat",
+  "vraie": "fromage blanc battu avec des herbes et de l'échalote",
+  "source": "wikipedia:Cervelle de canut"
+ },
+ "r-baeckeoffe": {
+  "mot": "Baeckeoffe",
+  "type": "plat",
+  "vraie": "agneau, bœuf et porc marinés au vin blanc, mijotés avec des pommes de terre",
+  "source": "wikipedia:Baeckeoffe"
+ },
+ "r-hakarl": {
+  "mot": "Hákarl",
+  "type": "plat",
+  "vraie": "requin enterré plusieurs semaines, puis séché",
+  "source": "wikipedia:Hákarl"
+ },
+ "r-nonne": {
+  "mot": "Pet-de-nonne",
+  "type": "plat",
+  "vraie": "boule de pâte à chou frite, saupoudrée de sucre",
+  "source": "wikipedia:Pet-de-nonne"
+ },
+ "r-pochouse": {
+  "mot": "Pôchouse",
+  "type": "plat",
+  "vraie": "brochet, perche, anguille et tanche au vin blanc",
+  "source": "wikipedia:Pochouse"
+ },
+ "r-kig": {
+  "mot": "Kig ha farz",
+  "type": "plat",
+  "vraie": "viandes et légumes bouillis avec une pâte de sarrasin",
+  "source": "wikipedia:Kig ha farz"
+ },
+ "r-haggis": {
+  "mot": "Haggis",
+  "type": "plat",
+  "vraie": "cœur, foie et poumons de mouton, avec oignon et avoine",
+  "source": "wikipedia:Haggis"
+ },
+ "r-lutefisk": {
+  "mot": "Lutefisk",
+  "type": "plat",
+  "vraie": "poisson séché, trempé dans la soude jusqu'à devenir gélatineux",
+  "source": "wikipedia:Lutefisk"
+ },
+ "r-grenier": {
+  "mot": "Grenier médocain",
+  "type": "plat",
+  "vraie": "estomac de porc farci d'estomacs de porc et de jambon",
+  "source": "wikipedia:Grenier médocain"
+ },
+ "r-welsh": {
+  "mot": "Welsh rarebit",
+  "type": "plat",
+  "vraie": "cheddar fondu à la bière, versé sur du pain grillé",
+  "source": "wikipedia:Welsh (cuisine)"
+ },
+ "r-tripoux": {
+  "mot": "Tripoux",
+  "type": "plat",
+  "vraie": "tripes de veau roulées dans une panse de mouton",
+  "source": "wikipedia:Tripoux"
+ },
+ "r-barbajuan": {
+  "mot": "Barbajuan",
+  "type": "plat",
+  "vraie": "chausson frit, garni de blettes et de riz",
+  "source": "wikipedia:Barbajuan"
+ },
+ "r-bourdelot": {
+  "mot": "Bourdelot",
+  "type": "plat",
+  "vraie": "pomme entière au calvados, cuite dans la pâte",
+  "source": "wikipedia:Bourdelot"
+ },
+ "r-garbure": {
+  "mot": "Garbure",
+  "type": "plat",
+  "vraie": "soupe au chou, aux haricots blancs et au confit",
+  "source": "wikipedia:Garbure"
+ },
+ "r-socca": {
+  "mot": "Socca",
+  "type": "plat",
+  "vraie": "galette de farine de pois chiche",
+  "source": "wikipedia:Socca"
+ },
+ "r-presskopf": {
+  "mot": "Presskopf",
+  "type": "plat",
+  "vraie": "tête de porc en morceaux, moulée dans sa gelée",
+  "source": "wikipedia:Presskopf"
+ },
+ "d-vervins": {
+  "mot": "Vervins",
+  "type": "devise",
+  "vraie": "Dieu nous secoure",
+  "source": "https://dn790000.ca.archive.org/0/items/lesdevisesdesvil00taus/lesdevisesdesvil00taus.pdf",
+  "cadre": [
+   "vervins"
+  ]
+ },
+ "d-rieux": {
+  "mot": "Rieux-Minervois",
+  "type": "devise",
+  "vraie": "Dieu seul est mon appui",
+  "source": "https://dn790000.ca.archive.org/0/items/lesdevisesdesvil00taus/lesdevisesdesvil00taus.pdf",
+  "cadre": [
+   "rieux",
+   "minervois"
+  ]
+ },
+ "d-ligny": {
+  "mot": "Ligny-en-Barrois",
+  "type": "devise",
+  "vraie": "En mes peines je vais croissant",
+  "source": "https://dn790000.ca.archive.org/0/items/lesdevisesdesvil00taus/lesdevisesdesvil00taus.pdf",
+  "cadre": [
+   "ligny",
+   "barrois"
+  ]
+ },
+ "d-villefranche": {
+  "mot": "Villefranche-sur-Saône",
+  "type": "devise",
+  "vraie": "Espérance",
+  "source": "https://dn790000.ca.archive.org/0/items/lesdevisesdesvil00taus/lesdevisesdesvil00taus.pdf",
+  "cadre": [
+   "villefranche",
+   "saône"
+  ]
  }
 }

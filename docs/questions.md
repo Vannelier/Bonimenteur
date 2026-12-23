@@ -58,6 +58,8 @@ prix Ig Nobel).
 | `film` | Film | le titre québécois d'un film (`mot` = le titre en France) | 42 (22/12/2026) |
 | `invention` | Invention | une invention brevetée, phrase à trou `___` | 47 (23/12/2026) |
 | `proverbe` | Proverbe | la fin d'un proverbe, avec son pays, phrase à trou `___` | 52 (23/12/2026) |
+| `habitants` | Habitants | le nom des habitants d'une ville (`mot` = la ville) | 47 (23/12/2026) |
+| `livre` | Livre | le vrai titre d'un livre improbable, avec son sujet dans la question | 39 (23/12/2026) |
 
 Trois thèmes du 22/12/2026 : la source est une adresse (`https://…`), relue à la main ;
 `tools/lot.py` ne contrôle que les pages de Wikimedia. Lois : pas de loi citée sans date ni
@@ -69,6 +71,11 @@ Inventions : partir d'un office de brevets (OMPI, INPI, Google Patents). list25.
 ses numéros renvoient à d'autres brevets (3 sur 3 vérifiés le 23/12/2026). Proverbes : pas de
 proverbe connu en français. Devises en français : Henri Tausin, *Les devises des villes de
 France* ; `cadre` porte le nom de la ville, sans quoi l'arbitre refuse un faux qui la nomme.
+
+Habitants : nom relevé dans l'infobox de la commune sur Wikipédia ; écarter ceux qui se devinent
+(Mantes-la-Jolie, Mantais). Livres : lauréats et finalistes du prix Diagram (titre le plus bizarre de
+l'année), titres traduits par nous, sujets tout public. `cadre` porte les mots du sujet, déjà dans la
+question. L'arbitre du sens ne juge pas les noms d'habitants (`docs/arbitre.md`).
 
 Familles faibles : celles dont la réponse se sait souvent (expressions
 françaises, anecdotes connues).

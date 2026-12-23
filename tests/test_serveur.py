@@ -136,9 +136,9 @@ def test_donnees_coherentes():
             assert not t[:1].isupper() or t[1:2].isupper(), t
         if typ in ("anecdote", "coutume", "plat", "loi", "superstition", "invention", "proverbe"):
             assert not t.endswith("."), t
-        # Devise et titre de film : majuscule, pas de point.
-        if typ in ("devise", "film"):
-            assert t[:1].isupper() and not t.endswith("."), t
+        # Devise, titre de film ou de livre, nom d'habitants : majuscule, pas de point.
+        if typ in ("devise", "film", "livre", "habitants"):
+            assert (t[:1].isupper() or t[:1].isdigit()) and not t.endswith("."), t
     # Charte, règle 8 : la question se comprend seule. Phrase à trou entière (un seul « ___ »),
     # coutume « Ici, … » avec son lieu « Ville, Pays », 125 signes au plus (mesuré à 360 × 640).
     for k, q in questions.items():

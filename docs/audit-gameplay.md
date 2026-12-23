@@ -120,6 +120,10 @@ superstition 38, mot étranger 45, définition 60.
 français. Jour où le thème est épuisé, après : devise 21, plat 32, loi 38, photo 40, film 42, expression 44,
 superstition 45, invention 46, proverbe 49, définition 68.
 
+**Troisième lot, même jour** : 147 questions de plus (lot 21), 1 154 en tout, dont deux thèmes neufs (noms
+d'habitants, titres de livres improbables), 22 films, 18 plats, 17 lois, 4 devises. Jour où le thème est
+épuisé, après : devise 27, photo 46, livre 46, expression 50, invention 54, habitants 54, définition 77.
+
 ## Ensuite
 
 - **Le classement des experts mesure la présence.** Il compte les bonnes réponses, 105 au plus par

@@ -24,7 +24,7 @@ et le faux les plus longs : cartes et « Retourne ! » dans l'écran.
 
 ## Thèmes
 
-Nombre de questions au 22/12/2026 (1 007 en tout).
+Nombre de questions au 22/12/2026 (1 154 en tout).
 
 | Thème (`type`) | Questions |
 |---|---|
@@ -37,13 +37,15 @@ Nombre de questions au 22/12/2026 (1 007 en tout).
 | mot étranger (`intraduisible`) | 60 |
 | photo | 39 |
 | expression | 44 |
-| devise | 19 |
-| plat | 31 |
+| devise | 23 |
+| plat | 49 |
 | superstition | 47 |
-| film au Québec (`film`) | 42 |
-| loi insolite (`loi`) | 37 |
+| film au Québec (`film`) | 64 |
+| loi insolite (`loi`) | 54 |
 | proverbe | 52 |
 | invention brevetée (`invention`) | 47 |
+| noms d'habitants (`habitants`) | 47 |
+| titre de livre (`livre`) | 39 |
 
 ## Pistes de l'Atelier du faussaire (abandonnées le 09/12/2026)
 
