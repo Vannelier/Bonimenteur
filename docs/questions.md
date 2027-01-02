@@ -53,6 +53,29 @@ prix Ig Nobel).
 | `metier` | Métier | un métier disparu, sa spécialité à deviner ; en réclame si `ouvrage` vaut `carte` (la question change) | 24 |
 | `devise` | Devise | la devise d'une ville (`mot` = la ville) | 10 |
 | `plat` | Plat | la recette d'un plat ancien (`mot` = le plat) | 9 |
+| `loi` | Loi | une loi ou un arrêté insolite, phrase à trou `___` | 37 (22/12/2026) |
+| `superstition` | Superstition | une croyance d'un pays, phrase à trou `___` | 47 (22/12/2026) |
+| `film` | Film | le titre québécois d'un film (`mot` = le titre en France) | 42 (22/12/2026) |
+| `invention` | Invention | une invention brevetée, phrase à trou `___` | 47 (23/12/2026) |
+| `proverbe` | Proverbe | la fin d'un proverbe, avec son pays, phrase à trou `___` | 52 (23/12/2026) |
+| `habitants` | Habitants | le nom des habitants d'une ville (`mot` = la ville) | 47 (23/12/2026) |
+| `livre` | Livre | le vrai titre d'un livre improbable, avec son sujet dans la question | 39 (23/12/2026) |
+
+Trois thèmes du 22/12/2026 : la source est une adresse (`https://…`), relue à la main ;
+`tools/lot.py` ne contrôle que les pages de Wikimedia. Lois : pas de loi citée sans date ni
+référence (les listes du web recopient des légendes : la fausse moustache à l'église en Alabama).
+Superstitions : le pays est toujours dans la question. Films : pas de titre traduit mot à mot,
+il se devine ; l'arbitre du sens ne les juge pas (`docs/arbitre.md`).
+
+Inventions : partir d'un office de brevets (OMPI, INPI, Google Patents). list25.com est écarté :
+ses numéros renvoient à d'autres brevets (3 sur 3 vérifiés le 23/12/2026). Proverbes : pas de
+proverbe connu en français. Devises en français : Henri Tausin, *Les devises des villes de
+France* ; `cadre` porte le nom de la ville, sans quoi l'arbitre refuse un faux qui la nomme.
+
+Habitants : nom relevé dans l'infobox de la commune sur Wikipédia ; écarter ceux qui se devinent
+(Mantes-la-Jolie, Mantais). Livres : lauréats et finalistes du prix Diagram (titre le plus bizarre de
+l'année), titres traduits par nous, sujets tout public. `cadre` porte les mots du sujet, déjà dans la
+question. L'arbitre du sens ne juge pas les noms d'habitants (`docs/arbitre.md`).
 
 Familles faibles : celles dont la réponse se sait souvent (expressions
 françaises, anecdotes connues).
@@ -91,9 +114,8 @@ d'affichage, vérifiée par `test_donnees_coherentes` :
 - plat : la recette, sans majuscule ni point final
   (« crêtes et rognons de coq, quenelles… ») ;
 - devise : la formule, majuscule au début, sans point final
-  (« Fluctuat nec mergitur »). Elle est souvent latine : les trois faux de
-  Mr Halifax sont dans la langue de la vraie, pour montrer au faussaire le
-  style à imiter ;
+  (« Petite ville, grand renom »). Jamais en latin (décision de l'auteur,
+  22/12/2026) : ni le joueur ni le faussaire ne le lisent ;
 - autres familles : une phrase, majuscule et point final.
 
 Seuls retouchés à l'affichage : les espaces en trop.
@@ -258,6 +280,24 @@ répond 429 à urllib).
   (eschatologie, bassinoire, tire-botte, pareidolie, haut du pavé,
   zigouiller) ; quatre faux réécrits trop proches pour l'arbitre (girafe,
   brimbelle, lunule, pareidolie). Gardé par `test_la_vraie_ne_se_trahit_pas_par_sa_longueur`.
+
+- 22/12/2026, devises en latin retirées (décision de l'auteur) : Montpellier,
+  Nancy, Bordeaux, Marseille, Orléans, Bayonne, La Rochelle, Pau, Chambéry.
+  Reste Toulouse, en occitan. Le serveur ignore les faux de joueurs posés sur
+  une question retirée : l'écu et la place sont rendus (`test_question_retiree`).
+- 22/12/2026, seconde passe sur les longueurs (`tools/lots/longueurs-2.json`) :
+  chaque question respectait la règle de 0,7 à 1,35, mais la vraie était presque
+  toujours un peu plus longue (87 % des expressions). Chiffres dans
+  `docs/audit-gameplay.md`, priorité 2. Règle pour la suite : dans un lot, la
+  vraie est la plus longue une fois sur deux.
+- Lot 18 (22/12/2026) : 114 questions,
+  21 expressions étrangères,
+  17 mots étrangers,
+  16 définitions, 15 plats, 12 anecdotes, 11 expressions, 9 coutumes, 8 métiers, 5 devises en français.
+  « Sauce cameline » écartée faute de page.
+  Écartés : l'explication par la carte gardée en main pour « se tenir à
+  carreau » (vraie hypothèse, elle ne peut pas servir de faux), « échaudeur »
+  (la page ne dit que « celui qui échaude »).
 
 ## Ajouter une question
 

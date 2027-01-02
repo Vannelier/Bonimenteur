@@ -1,0 +1,1554 @@
+{
+ "questions": [
+  {
+   "id": "gougnafier",
+   "mot": "gougnafier",
+   "categorie": "n. m.",
+   "vraie": "Bon à rien, rustre.",
+   "source": "wiktionary:gougnafier",
+   "cle": "bon à rien",
+   "faux": [
+    "Mangeur de gaufres.",
+    "Petit gant de cuisine.",
+    "Fabricant de gonds."
+   ]
+  },
+  {
+   "id": "zoile",
+   "mot": "zoïle",
+   "categorie": "n. m.",
+   "vraie": "Critique envieux et méchant.",
+   "source": "wiktionary:zoïle",
+   "cle": "critique",
+   "faux": [
+    "Petit singe des forêts d'Afrique.",
+    "Voile triangulaire des boutres.",
+    "Moitié d'une olive dénoyautée."
+   ]
+  },
+  {
+   "id": "lantiponner",
+   "mot": "lantiponner",
+   "categorie": "v.",
+   "vraie": "Tenir des discours frivoles et importuns.",
+   "source": "wiktionary:lantiponner",
+   "cle": "importun",
+   "faux": [
+    "Poncer un meuble avec une peau de requin.",
+    "Avancer à tâtons, une lanterne à la main.",
+    "Traverser un pont sur la pointe des pieds."
+   ]
+  },
+  {
+   "id": "nasarde",
+   "mot": "nasarde",
+   "categorie": "n. f.",
+   "vraie": "Chiquenaude sur le nez.",
+   "source": "wiktionary:nasarde",
+   "cle": "nez",
+   "faux": [
+    "Sauce aux câpres et au vin.",
+    "Barque du lac de Côme.",
+    "Ronflement très sonore."
+   ]
+  },
+  {
+   "id": "hapax",
+   "mot": "hapax",
+   "categorie": "n. m.",
+   "vraie": "Mot dont on ne connaît qu'un seul exemple.",
+   "source": "wiktionary:hapax",
+   "cle": "occurrence",
+   "faux": [
+    "Bouclier rond des gladiateurs les plus lourds.",
+    "Sursaut que l'on a au moment de s'endormir.",
+    "Serment d'amitié échangé devant témoins."
+   ]
+  },
+  {
+   "id": "thuriferaire",
+   "mot": "thuriféraire",
+   "categorie": "n. m.",
+   "vraie": "Clerc qui porte l'encensoir.",
+   "source": "wiktionary:thuriféraire",
+   "cle": "encens",
+   "faux": [
+    "Dompteur de taureaux sauvages.",
+    "Fabricant de tuiles vernissées.",
+    "Notaire chargé des testaments."
+   ]
+  },
+  {
+   "id": "capilotade",
+   "mot": "capilotade",
+   "categorie": "n. f.",
+   "vraie": "Ragoût de restes de viande.",
+   "source": "wiktionary:capilotade",
+   "cle": "ragoût",
+   "faux": [
+    "Coupe de cheveux au bol.",
+    "Reddition sans combattre.",
+    "Troupe de vieux capitaines."
+   ]
+  },
+  {
+   "id": "clabauder",
+   "mot": "clabauder",
+   "categorie": "v.",
+   "vraie": "Aboyer à tout bout de champ.",
+   "source": "wiktionary:clabauder",
+   "cle": "aboyer",
+   "faux": [
+    "Claquer des dents, grelotter.",
+    "Jeter ses sabots dans l'entrée.",
+    "Clouer le couvercle d'une caisse."
+   ]
+  },
+  {
+   "id": "borborygme",
+   "mot": "borborygme",
+   "categorie": "n. m.",
+   "vraie": "Gargouillement du ventre.",
+   "source": "wiktionary:borborygme",
+   "cle": "intestin",
+   "faux": [
+    "Bourdon des abbayes russes.",
+    "Énigme en vers rimés.",
+    "Boue noire des marais salants."
+   ]
+  },
+  {
+   "id": "gobe-mouches",
+   "mot": "gobe-mouches",
+   "categorie": "n. m.",
+   "vraie": "Homme qui croit sans examen tout ce qu'on lui dit.",
+   "source": "wiktionary:gobe-mouches",
+   "cle": "croit",
+   "faux": [
+    "Élève qui dort la bouche ouverte au fond de la classe.",
+    "Cloche de verre posée sur les fromages l'été.",
+    "Chanteur de rue qui n'a presque plus de voix."
+   ]
+  },
+  {
+   "id": "coruscant",
+   "mot": "coruscant",
+   "categorie": "adj.",
+   "vraie": "Qui étincelle vivement.",
+   "source": "wiktionary:coruscant",
+   "cle": "brille",
+   "faux": [
+    "Qui court en zigzag, affolé.",
+    "Qui râpe la langue.",
+    "Qui a la peau tannée par le sel."
+   ]
+  },
+  {
+   "id": "valetudinaire",
+   "mot": "valétudinaire",
+   "categorie": "adj.",
+   "vraie": "Qui est souvent malade.",
+   "source": "wiktionary:valétudinaire",
+   "cle": "malade",
+   "faux": [
+    "Qui sert à table en livrée.",
+    "Qui habite au fond d'une vallée.",
+    "Qui ment par politesse."
+   ]
+  },
+  {
+   "id": "ensuquer",
+   "mot": "ensuquer",
+   "categorie": "v.",
+   "vraie": "Assommer d'un coup sur la tête.",
+   "source": "wiktionary:ensuquer",
+   "cle": "assommer",
+   "faux": [
+    "Enrober de sucre les amandes.",
+    "Tomber amoureux au premier regard.",
+    "Boucher une bouteille à la cire."
+   ]
+  },
+  {
+   "id": "coquefredouille",
+   "mot": "coquefredouille",
+   "categorie": "n. m.",
+   "vraie": "Pauvre diable un peu ridicule.",
+   "source": "wiktionary:coquefredouille",
+   "cle": "pauvre diable",
+   "faux": [
+    "Omelette ratée qui colle à la poêle.",
+    "Coq battu dès le premier combat.",
+    "Chasseur qui rentre les mains vides."
+   ]
+  },
+  {
+   "id": "morigener",
+   "mot": "morigéner",
+   "categorie": "v.",
+   "vraie": "Gronder avec un air de pédant.",
+   "source": "wiktionary:morigéner",
+   "cle": "réprimander",
+   "faux": [
+    "Broyer du noir pendant des jours.",
+    "Élever des mûriers pour la soie.",
+    "Mourir de rire à un enterrement."
+   ]
+  },
+  {
+   "id": "sigisbee",
+   "mot": "sigisbée",
+   "categorie": "n. m.",
+   "vraie": "Chevalier servant d'une dame mariée.",
+   "source": "wiktionary:sigisbée",
+   "cle": "dame",
+   "faux": [
+    "Petit sac brodé pour ranger l'éventail.",
+    "Vent chaud qui souffle sur Venise en août.",
+    "Gâteau de carnaval fourré à la crème."
+   ]
+  },
+  {
+   "id": "coquetier",
+   "mot": "coquetier",
+   "type": "metier",
+   "vraie": "Vendre des œufs et des volailles en gros.",
+   "source": "wiktionary:coquetier",
+   "cle": "volaille",
+   "faux": [
+    "Peindre des coqs sur les assiettes.",
+    "Sculpter des boutons dans les coquilles d'huîtres.",
+    "Fixer les coqs de cuivre sur les clochers."
+   ]
+  },
+  {
+   "id": "layetier",
+   "mot": "layetier",
+   "type": "metier",
+   "vraie": "Fabriquer des caisses en bois.",
+   "source": "wiktionary:layetier",
+   "cle": "caisse",
+   "faux": [
+    "Coudre la layette des princes.",
+    "Traire les ânesses à domicile.",
+    "Tracer des sentiers en forêt."
+   ]
+  },
+  {
+   "id": "caudataire",
+   "mot": "caudataire",
+   "type": "metier",
+   "vraie": "Porter la traîne d'un cardinal.",
+   "source": "wiktionary:caudataire",
+   "cle": "cardinal",
+   "faux": [
+    "Tresser la queue des chevaux.",
+    "Goûter le vin de la messe.",
+    "Copier les codes de lois à la plume."
+   ]
+  },
+  {
+   "id": "eperonnier",
+   "mot": "éperonnier",
+   "type": "metier",
+   "vraie": "Fabriquer et vendre des éperons.",
+   "source": "wiktionary:éperonnier",
+   "cle": "éperon",
+   "faux": [
+    "Dresser les coqs de combat.",
+    "Consolider les falaises qui s'effritent.",
+    "Réveiller les cavaliers à l'aube."
+   ]
+  },
+  {
+   "id": "bahutier",
+   "mot": "bahutier",
+   "type": "metier",
+   "vraie": "Fabriquer des coffres en bois.",
+   "source": "wiktionary:bahutier",
+   "cle": "coffre",
+   "faux": [
+    "Surveiller les dortoirs des collèges.",
+    "Livrer l'eau à dos de baudet, porte à porte.",
+    "Conduire les chars à bœufs."
+   ]
+  },
+  {
+   "id": "epinglier",
+   "mot": "épinglier",
+   "type": "metier",
+   "vraie": "Fabriquer et vendre des épingles.",
+   "source": "wiktionary:épinglier",
+   "cle": "épingles",
+   "faux": [
+    "Afficher les condamnés sur la place.",
+    "Arracher les épines des roses.",
+    "Redresser les clous tordus des chantiers."
+   ]
+  },
+  {
+   "id": "dominotier",
+   "mot": "dominotier",
+   "type": "metier",
+   "vraie": "Imprimer du papier marbré ou colorié.",
+   "source": "wiktionary:dominotier",
+   "cle": "papier",
+   "faux": [
+    "Sculpter des dominos en os de bœuf.",
+    "Coudre les capes à capuchon du carnaval.",
+    "Garder les domaines quand le seigneur voyage."
+   ]
+  },
+  {
+   "id": "vidangeur",
+   "mot": "vidangeur",
+   "type": "metier",
+   "vraie": "Vider les fosses d'aisances.",
+   "source": "wiktionary:vidangeur",
+   "cle": "fosse",
+   "faux": [
+    "Transvaser le vin des tonneaux.",
+    "Assécher les étangs avant la pêche.",
+    "Purger les malades chaque printemps."
+   ]
+  },
+  {
+   "id": "e-panneau",
+   "mot": "tomber dans le panneau",
+   "type": "expression",
+   "vraie": "Le « panneau » était un filet tendu pour attraper le gibier.",
+   "source": "wiktionary:tomber dans le panneau",
+   "cle": "filet",
+   "faux": [
+    "Le « panneau » était un décor de théâtre qui s'écroulait souvent.",
+    "Un « panneau » de bois cachait la trappe des oubliettes.",
+    "Les peintres tombaient de fatigue dans leurs « panneaux » frais."
+   ]
+  },
+  {
+   "id": "e-roses",
+   "mot": "découvrir le pot aux roses",
+   "type": "expression",
+   "vraie": "Les dames cachaient des billets doux dans leur boîte à fard rose.",
+   "source": "wiktionary:découvrir le pot aux roses",
+   "cle": "mots doux",
+   "faux": [
+    "Les moines cachaient leur eau-de-vie dans les vases de l'autel.",
+    "Un jardinier avait enterré l'or du roi sous un rosier de Versailles.",
+    "Les fleuristes cachaient sous des roses la viande de contrebande."
+   ]
+  },
+  {
+   "id": "e-rubis",
+   "mot": "payer rubis sur l'ongle",
+   "type": "expression",
+   "vraie": "Le « rubis » était la dernière goutte de vin, que l'on léchait sur son ongle.",
+   "source": "wiktionary:rubis sur l’ongle",
+   "cle": "goutte de vin",
+   "faux": [
+    "Les joailliers testaient un « rubis » en rayant leur ongle avec la pierre.",
+    "Une dame ruinée se peignait les ongles en rouge pour simuler des bagues.",
+    "Les usuriers marquaient d'une goutte de sang le pouce de leurs clients."
+   ]
+  },
+  {
+   "id": "e-bourre",
+   "mot": "être à la bourre",
+   "type": "expression",
+   "vraie": "L'expression vient d'un jeu de cartes, pour celui qui prenait du retard aux points.",
+   "source": "wiktionary:à la bourre",
+   "cle": "cartes",
+   "faux": [
+    "Un facteur nommé Bourre livrait le courrier avec deux jours de retard.",
+    "Les matelassiers livraient en retard quand la « bourre » de laine était mouillée.",
+    "Les gendarmes, dits « bourres », arrivaient toujours après la bataille."
+   ]
+  },
+  {
+   "id": "e-midi",
+   "mot": "chercher midi à quatorze heures",
+   "type": "expression",
+   "vraie": "En Italie, on comptait les heures à partir du coucher du soleil.",
+   "source": "wiktionary:chercher midi à quatorze heures",
+   "cle": "coucher du soleil",
+   "faux": [
+    "Un horloger distrait avait peint quatorze heures sur son cadran.",
+    "Les marins ivres lisaient le cadran solaire à la lanterne, la nuit.",
+    "À la cour, le déjeuner de midi n'était servi qu'à quatorze heures."
+   ]
+  },
+  {
+   "id": "e-blanc",
+   "mot": "de but en blanc",
+   "type": "expression",
+   "vraie": "Les canonniers tiraient en ligne droite de la « butte » vers la cible blanche.",
+   "source": "wiktionary:de but en blanc",
+   "cle": "canon",
+   "faux": [
+    "Les notaires pressés faisaient signer des actes laissés en blanc.",
+    "Les joueurs de paume marquaient le but à la craie, sans prévenir l'adversaire.",
+    "Les peintres commençaient une toile blanche sans aucun dessin."
+   ]
+  },
+  {
+   "id": "e-plat",
+   "mot": "mettre les pieds dans le plat",
+   "type": "expression",
+   "vraie": "Le « plat » était une eau basse, dont on remuait la vase en marchant.",
+   "source": "wiktionary:mettre les pieds dans le plat",
+   "cle": "boueux",
+   "faux": [
+    "Un convive ivre avait dansé sur la table de Louis XV, en plein souper.",
+    "On foulait la choucroute pieds nus dans un grand « plat » de bois.",
+    "Les valets chauffaient leurs pieds dans les plats qui revenaient de table."
+   ]
+  },
+  {
+   "id": "e-draps",
+   "mot": "être dans de beaux draps",
+   "type": "expression",
+   "vraie": "Pour expier une faute, on devait se montrer vêtu de blanc.",
+   "source": "wiktionary:être dans de beaux draps",
+   "cle": "expiation",
+   "faux": [
+    "Les invités de marque dormaient dans les draps du dernier mort.",
+    "Les voleurs de linge étaient roulés dans leur butin.",
+    "Les débiteurs devaient vendre leurs draps de noces au marché."
+   ]
+  },
+  {
+   "id": "e-carreau",
+   "mot": "se tenir à carreau",
+   "type": "expression",
+   "vraie": "On se mettait à l'abri des « carreaux », les flèches d'arbalète.",
+   "source": "wiktionary:se tenir à carreau",
+   "cle": "arbalète",
+   "faux": [
+    "Les écoliers punis restaient debout sur un seul carreau de la classe.",
+    "Les domestiques attendaient les ordres derrière la vitre de la cuisine.",
+    "Les vitriers ambulants marchaient à petits pas, leur verre sur le dos."
+   ]
+  },
+  {
+   "id": "e-trentain",
+   "mot": "se mettre sur son trente-et-un",
+   "type": "expression",
+   "vraie": "Le « trentain » était un drap de luxe, réservé aux beaux habits.",
+   "source": "wiktionary:se mettre sur son trente-et-un",
+   "cle": "trentain",
+   "faux": [
+    "Un tailleur de la rue Royale numérotait ses plus belles robes jusqu'à 31.",
+    "La coiffure des mariées coûtait trente et un sous.",
+    "Le costume complet du dimanche comptait trente et un boutons."
+   ]
+  },
+  {
+   "id": "e-potron",
+   "mot": "dès potron-minet",
+   "type": "expression",
+   "vraie": "On disait « dès potron-jacquet », quand paraît le derrière de l'écureuil.",
+   "source": "wiktionary:dès potron-minet",
+   "cle": "écureuil",
+   "faux": [
+    "« Minet » était le boulanger de Louis XIII, toujours le premier levé.",
+    "Le « potron » était le bol de lait que le chat réclamait au réveil.",
+    "Le « potron » était la première cloche du matin, dans les couvents."
+   ]
+  },
+  {
+   "id": "i-geisterfahrer",
+   "mot": "",
+   "type": "intraduisible",
+   "question": "En allemand, « Geisterfahrer » (conducteur fantôme) désigne…",
+   "vraie": "Un automobiliste qui roule à contresens.",
+   "source": "wiktionary-en:Geisterfahrer",
+   "cle": "wrong",
+   "faux": [
+    "Un chauffeur de corbillard en service.",
+    "Un cycliste sans lumière, la nuit.",
+    "Un passager clandestin dans un train de nuit."
+   ]
+  },
+  {
+   "id": "i-eselsbrucke",
+   "mot": "",
+   "type": "intraduisible",
+   "question": "En allemand, « Eselsbrücke » (pont aux ânes) désigne…",
+   "vraie": "Une astuce pour retenir quelque chose.",
+   "source": "wiktionary-en:Eselsbrücke",
+   "cle": "mnemonic",
+   "faux": [
+    "Un raccourci qui fait perdre du temps.",
+    "Un village où personne ne s'arrête jamais.",
+    "Une excuse d'écolier que personne ne croit."
+   ]
+  },
+  {
+   "id": "i-morgenmuffel",
+   "mot": "",
+   "type": "intraduisible",
+   "question": "En allemand, « Morgenmuffel » désigne…",
+   "vraie": "Quelqu'un de grognon le matin.",
+   "source": "wiktionary-en:Morgenmuffel",
+   "cle": "morning",
+   "faux": [
+    "Une moufle oubliée dans un train.",
+    "Un petit pain encore tiède.",
+    "La trace de l'oreiller sur la joue, au réveil."
+   ]
+  },
+  {
+   "id": "i-zechpreller",
+   "mot": "",
+   "type": "intraduisible",
+   "question": "En allemand, « Zechpreller » désigne…",
+   "vraie": "Un client qui part sans payer.",
+   "source": "wiktionary-en:Zechpreller",
+   "cle": "pay",
+   "faux": [
+    "Un voisin qui frappe au plafond.",
+    "Un vendeur de tickets à la sauvette.",
+    "Un buveur qui raconte toujours la même histoire."
+   ]
+  },
+  {
+   "id": "i-katzenjammer",
+   "mot": "",
+   "type": "intraduisible",
+   "question": "En allemand, « Katzenjammer » (plainte des chats) désigne…",
+   "vraie": "Une bonne gueule de bois.",
+   "source": "wiktionary-en:Katzenjammer",
+   "cle": "hangover",
+   "faux": [
+    "Un violon mal accordé.",
+    "Une dispute entre deux belles-mères.",
+    "Un rhume qui ne finit pas."
+   ]
+  },
+  {
+   "id": "i-kuddelmuddel",
+   "mot": "",
+   "type": "intraduisible",
+   "question": "En allemand, « Kuddelmuddel » désigne…",
+   "vraie": "Un joyeux désordre.",
+   "source": "wiktionary-en:Kuddelmuddel",
+   "cle": "mess",
+   "faux": [
+    "Un gros câlin collectif.",
+    "Une soupe de la veille.",
+    "Un secret mal gardé."
+   ]
+  },
+  {
+   "id": "i-dreikasehoch",
+   "mot": "",
+   "type": "intraduisible",
+   "question": "En allemand, « Dreikäsehoch » (haut de trois fromages) désigne…",
+   "vraie": "Un petit enfant, un bout de chou.",
+   "source": "wiktionary-en:Dreikäsehoch",
+   "cle": "small child",
+   "faux": [
+    "Un sandwich de randonneur, trop garni.",
+    "Un clocher de village très bas.",
+    "Un vantard qui se hausse sur la pointe des pieds."
+   ]
+  },
+  {
+   "id": "i-sturmfrei",
+   "mot": "",
+   "type": "intraduisible",
+   "question": "En allemand, « sturmfrei » (libre de tempête) se dit quand…",
+   "vraie": "On a la maison pour soi, sans les parents.",
+   "source": "wiktionary-en:sturmfrei",
+   "cle": "parents",
+   "faux": [
+    "On rentre du travail avant la pluie.",
+    "On garde son calme pendant une dispute de famille.",
+    "On prend la mer sans une ride sur l'eau."
+   ]
+  },
+  {
+   "id": "i-schilderwald",
+   "mot": "",
+   "type": "intraduisible",
+   "question": "En allemand, « Schilderwald » désigne…",
+   "vraie": "Un endroit envahi de panneaux de signalisation.",
+   "source": "wiktionary-en:Schilderwald",
+   "cle": "sign",
+   "faux": [
+    "Une forêt où l'on se perd à chaque promenade.",
+    "Une vitrine couverte de petites annonces.",
+    "Un salon rempli de portraits d'ancêtres au regard sévère."
+   ]
+  },
+  {
+   "id": "i-turnbeutel",
+   "mot": "",
+   "type": "intraduisible",
+   "question": "En allemand, « Turnbeutelvergesser » désigne…",
+   "vraie": "Un élève qui « oublie » exprès ses affaires de sport.",
+   "source": "wiktionary-en:Turnbeutelvergesser",
+   "cle": "sport",
+   "faux": [
+    "Un père qui rate toujours les matchs de son fils.",
+    "Un sportif du dimanche qui ne vient qu'au vestiaire.",
+    "Un gymnaste qui salue avant d'avoir fini."
+   ]
+  },
+  {
+   "id": "i-uitbuiken",
+   "mot": "",
+   "type": "intraduisible",
+   "question": "En néerlandais, « uitbuiken » signifie…",
+   "vraie": "Se reposer à table après un gros repas.",
+   "source": "wiktionary-en:uitbuiken",
+   "cle": "meal",
+   "faux": [
+    "Rentrer le ventre devant un photographe.",
+    "Déboutonner son manteau dès l'entrée du restaurant.",
+    "Sortir les poubelles en pyjama."
+   ]
+  },
+  {
+   "id": "i-yakamoz",
+   "mot": "",
+   "type": "intraduisible",
+   "question": "En turc, « yakamoz » désigne…",
+   "vraie": "La mer qui luit la nuit, grâce au plancton.",
+   "source": "wiktionary-en:yakamoz",
+   "cle": "bioluminescent",
+   "faux": [
+    "Le premier thé du matin, bu face au Bosphore.",
+    "Le cri des vendeurs de pain au sésame.",
+    "La brume qui cache les minarets à l'aube."
+   ]
+  },
+  {
+   "id": "i-mamihlapinatapai",
+   "mot": "",
+   "type": "intraduisible",
+   "question": "En yagan, langue de la Terre de Feu, « mamihlapinatapai » désigne…",
+   "vraie": "Le moment où chacun attend que l'autre se lance.",
+   "source": "wiktionary-en:mamihlapinatapai",
+   "cle": "none want",
+   "faux": [
+    "Le silence qui suit la chute d'un glacier dans la mer.",
+    "La peur de réveiller un phoque endormi.",
+    "La dernière braise, que chacun surveille à tour de rôle."
+   ]
+  },
+  {
+   "id": "i-pantofolaio",
+   "mot": "",
+   "type": "intraduisible",
+   "question": "En italien, « pantofolaio » désigne…",
+   "vraie": "Un casanier qui vit en pantoufles.",
+   "source": "wiktionary-en:pantofolaio",
+   "cle": "stay-at-home",
+   "faux": [
+    "Un chanteur qui fausse sous la douche.",
+    "Un serveur qui traîne les pieds.",
+    "Un chien qui dort sur les chaussures de son maître."
+   ]
+  },
+  {
+   "id": "i-tocayo",
+   "mot": "",
+   "type": "intraduisible",
+   "question": "En espagnol, « tocayo » désigne…",
+   "vraie": "Quelqu'un qui porte le même prénom que vous.",
+   "source": "wiktionary-en:tocayo",
+   "cle": "same",
+   "faux": [
+    "Un ami qui parle toujours à votre place.",
+    "Un cousin que l'on ne voit qu'aux mariages.",
+    "Un voisin de table bavard, dans un banquet."
+   ]
+  },
+  {
+   "id": "i-empalagar",
+   "mot": "",
+   "type": "intraduisible",
+   "question": "En espagnol, « empalagar » se dit d'un aliment qui…",
+   "vraie": "Écœure à force d'être sucré.",
+   "source": "wiktionary-en:empalagar",
+   "cle": "sweet",
+   "faux": [
+    "Colle au fond de la casserole.",
+    "Change de goût en refroidissant.",
+    "Laisse des miettes dans la barbe."
+   ]
+  },
+  {
+   "id": "i-poronkusema",
+   "mot": "",
+   "type": "intraduisible",
+   "question": "En finnois, « poronkusema » désigne…",
+   "vraie": "La distance qu'un renne parcourt sans uriner.",
+   "source": "wiktionary-en:poronkusema",
+   "cle": "urin",
+   "faux": [
+    "Le bruit de la neige sous des bottes neuves.",
+    "La nuit la plus longue de l'année, passée au sauna.",
+    "La part du repas laissée aux lutins de la grange."
+   ]
+  },
+  {
+   "id": "x-kater",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En allemand, « avoir un matou » veut dire…",
+   "vraie": "Avoir la gueule de bois.",
+   "source": "wiktionary-en:Kater",
+   "cle": "hangover",
+   "faux": [
+    "Avoir un chat dans la gorge.",
+    "Avoir un amant caché.",
+    "Avoir peur de rentrer chez soi, la nuit."
+   ]
+  },
+  {
+   "id": "x-loffel",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En allemand, « rendre sa cuillère » veut dire…",
+   "vraie": "Passer l'arme à gauche.",
+   "source": "wiktionary-en:den Löffel abgeben",
+   "cle": "die",
+   "faux": [
+    "Se marier sur le tard.",
+    "Perdre tout son argent.",
+    "Se mettre à la diète."
+   ]
+  },
+  {
+   "id": "x-korb",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En allemand, « donner un panier à quelqu'un » veut dire…",
+   "vraie": "Refuser ses avances.",
+   "source": "wiktionary-en:Korb",
+   "cle": "reject",
+   "faux": [
+    "Lui confier un secret.",
+    "L'inviter à un pique-nique.",
+    "Le mettre à la porte."
+   ]
+  },
+  {
+   "id": "x-ventana",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En espagnol, « jeter la maison par la fenêtre » veut dire…",
+   "vraie": "Dépenser sans compter.",
+   "source": "wiktionary-en:tirar la casa por la ventana",
+   "cle": "spare no",
+   "faux": [
+    "Se fâcher avec toute sa famille.",
+    "Faire le grand ménage.",
+    "Partir sans laisser d'adresse."
+   ]
+  },
+  {
+   "id": "x-bottone",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En italien, « attacher un bouton » veut dire…",
+   "vraie": "Engager la conversation avec quelqu'un.",
+   "source": "wiktionary-en:attaccare bottone",
+   "cle": "conversation",
+   "faux": [
+    "Demander la main d'une jeune fille.",
+    "Réparer une erreur au dernier moment.",
+    "Se mettre au travail sans attendre."
+   ]
+  },
+  {
+   "id": "x-polli",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En italien, « faire rire les poulets » veut dire…",
+   "vraie": "Être complètement ridicule.",
+   "source": "wiktionary-en:far ridere i polli",
+   "cle": "ridiculous",
+   "faux": [
+    "Chanter dès le lever du jour.",
+    "Travailler pour des clopinettes.",
+    "Raconter une blague dans un silence de mort."
+   ]
+  },
+  {
+   "id": "x-pero",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En italien, « tomber du poirier » veut dire…",
+   "vraie": "Être très surpris.",
+   "source": "wiktionary-en:cadere dal pero",
+   "cle": "surprised",
+   "faux": [
+    "Rater son mariage.",
+    "Arriver à maturité.",
+    "Perdre son accent de la campagne."
+   ]
+  },
+  {
+   "id": "x-mani",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En italien, « avoir les mains percées » veut dire…",
+   "vraie": "Gaspiller son argent.",
+   "source": "wiktionary-en:avere le mani bucate",
+   "cle": "squander",
+   "faux": [
+    "Faire tomber les assiettes.",
+    "Se blesser en cousant.",
+    "Rater toutes ses sauces."
+   ]
+  },
+  {
+   "id": "x-picos",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En espagnol, « partir en pointes brunes » veut dire…",
+   "vraie": "Aller faire la fête.",
+   "source": "wiktionary-en:irse de picos pardos",
+   "cle": "paint the town",
+   "faux": [
+    "Se perdre en montagne.",
+    "Quitter la table avant le dessert.",
+    "Bronzer trop vite."
+   ]
+  },
+  {
+   "id": "x-saba",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En japonais, « compter les maquereaux » veut dire…",
+   "vraie": "Tricher sur les chiffres, comme son âge.",
+   "source": "wiktionary-en:鯖を読む",
+   "cle": "age",
+   "faux": [
+    "S'endormir en plein après-midi.",
+    "Attendre longtemps au restaurant.",
+    "Se vanter d'une pêche que l'on n'a pas faite."
+   ]
+  },
+  {
+   "id": "x-abura",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En japonais, « vendre de l'huile » veut dire…",
+   "vraie": "Perdre son temps à bavarder.",
+   "source": "wiktionary-en:油を売る",
+   "cle": "waste time",
+   "faux": [
+    "Flatter son patron.",
+    "Mettre de l'ambiance dans une dispute.",
+    "Glisser d'un sujet à l'autre."
+   ]
+  },
+  {
+   "id": "x-calamar",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En chinois, « faire sauter un calamar à la poêle » veut dire…",
+   "vraie": "Renvoyer un employé.",
+   "source": "wiktionary-en:炒魷魚",
+   "cle": "fire",
+   "faux": [
+    "Inviter sa belle-mère.",
+    "Se ridiculiser en public.",
+    "Cuisiner à la va-vite."
+   ]
+  },
+  {
+   "id": "x-vinaigre",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En chinois, « manger du vinaigre » veut dire…",
+   "vraie": "Être jaloux en amour.",
+   "source": "wiktionary-en:吃醋",
+   "cle": "jealous",
+   "faux": [
+    "Avaler une critique.",
+    "Avoir le vin triste.",
+    "Se mettre au régime."
+   ]
+  },
+  {
+   "id": "x-ecrevisse",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En russe, « quand l'écrevisse sifflera sur la montagne » veut dire…",
+   "vraie": "Aux calendes grecques.",
+   "source": "wiktionary-en:когда рак на горе свистнет",
+   "cle": "never",
+   "faux": [
+    "Une fois par siècle.",
+    "Dès que tu seras prêt.",
+    "Au premier jour du printemps."
+   ]
+  },
+  {
+   "id": "x-oursoreille",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En russe, « un ours lui a marché sur l'oreille » se dit de quelqu'un qui…",
+   "vraie": "Chante faux.",
+   "source": "wiktionary-en:медведь на ухо наступил",
+   "cle": "tone-deaf",
+   "faux": [
+    "Ronfle fort.",
+    "N'obéit jamais.",
+    "Dort trop."
+   ]
+  },
+  {
+   "id": "x-mouches",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En polonais, « avoir des mouches dans le nez » veut dire…",
+   "vraie": "Bouder.",
+   "source": "wiktionary-en:mieć muchy w nosie",
+   "cle": "sulk",
+   "faux": [
+    "Mentir.",
+    "Ronfler.",
+    "Loucher un peu."
+   ]
+  },
+  {
+   "id": "x-poedel",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En allemand, « le noyau du caniche » désigne…",
+   "vraie": "Le fond du problème.",
+   "source": "wiktionary-en:des Pudels Kern",
+   "cle": "matter",
+   "faux": [
+    "Un chien trop gâté.",
+    "Une excuse ridicule.",
+    "Le plus petit de la famille."
+   ]
+  },
+  {
+   "id": "x-saucisse",
+   "mot": "",
+   "type": "etrangere",
+   "question": "Au Brésil, « remplir la saucisse » veut dire…",
+   "vraie": "Meubler pour gagner du temps.",
+   "source": "wiktionary-en:encher linguiça",
+   "cle": "waste time",
+   "faux": [
+    "Manger deux fois du dessert.",
+    "Serrer ses amis dans une voiture.",
+    "Mettre de l'argent de côté."
+   ]
+  },
+  {
+   "id": "x-skap",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En suédois, « faire dans l'armoire bleue » veut dire…",
+   "vraie": "Commettre une grosse gaffe.",
+   "source": "wiktionary-en:skita i det blåa skåpet",
+   "cle": "blunder",
+   "faux": [
+    "Ranger ses affaires n'importe comment.",
+    "Garder un secret de famille.",
+    "Dormir chez les voisins."
+   ]
+  },
+  {
+   "id": "x-franse",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En néerlandais, travailler « avec le coup français » veut dire…",
+   "vraie": "Bâcler son travail.",
+   "source": "wiktionary-en:met de Franse slag",
+   "cle": "shoddily",
+   "faux": [
+    "Travailler en chantant.",
+    "Faire une longue pause à midi.",
+    "Soigner la présentation."
+   ]
+  },
+  {
+   "id": "x-troispattes",
+   "mot": "",
+   "type": "etrangere",
+   "question": "En espagnol, « chercher trois pattes au chat » veut dire…",
+   "vraie": "Compliquer les choses pour rien.",
+   "source": "wiktionary-en:buscarle tres pies al gato",
+   "cle": "split hairs",
+   "faux": [
+    "Marcher sur un pied après une chute.",
+    "Croire tous les mensonges.",
+    "Demander un service à un ingrat."
+   ]
+  },
+  {
+   "id": "m-crapaud",
+   "mot": "Crapaud dans le trou",
+   "type": "plat",
+   "vraie": "saucisses cuites au four dans une pâte qui gonfle",
+   "source": "wikipedia:Toad in the hole",
+   "cle": "saucisses",
+   "faux": [
+    "cuisses de grenouille cachées dans un pain creusé",
+    "champignon farci au foie, servi dans un nid de purée",
+    "œuf cassé au milieu d'une tranche de jambon"
+   ]
+  },
+  {
+   "id": "m-anges",
+   "mot": "Anges à cheval",
+   "type": "plat",
+   "vraie": "huîtres grillées, roulées dans du lard",
+   "source": "wikipedia:Anges à cheval",
+   "cle": "huîtres",
+   "faux": [
+    "blancs d'œufs en neige sur du bœuf séché",
+    "ailes de poulet posées sur un pain au miel",
+    "asperges blanches couchées sur du jambon"
+   ]
+  },
+  {
+   "id": "m-etoiles",
+   "mot": "Tourte regarde-étoiles",
+   "type": "plat",
+   "vraie": "tourte aux sardines, dont les têtes dépassent de la croûte",
+   "source": "wikipedia:Stargazy pie",
+   "cle": "sardines",
+   "faux": [
+    "tourte aux œufs entiers, percée de trous en forme d'étoiles",
+    "tourte au fromage bleu, mangée dehors la nuit de Noël",
+    "tourte d'anguille, coiffée d'une étoile de mer en pâte"
+   ]
+  },
+  {
+   "id": "m-haricot",
+   "mot": "Haricot de mouton",
+   "type": "plat",
+   "vraie": "ragoût de mouton aux navets et aux oignons",
+   "source": "wikipedia:Haricot de mouton",
+   "cle": "navets",
+   "faux": [
+    "épaule de mouton farcie de haricots blancs et cousue avec du fil",
+    "rognons de mouton taillés en forme de haricot, sauce au vin",
+    "queues de mouton liées en botte, comme des haricots verts"
+   ]
+  },
+  {
+   "id": "m-oille",
+   "mot": "Oille",
+   "type": "plat",
+   "vraie": "potée de plusieurs viandes, avec des légumes variés",
+   "source": "wikipedia:Oille",
+   "cle": "viandes",
+   "faux": [
+    "oie bouillie, puis rôtie dans son propre duvet",
+    "fromage blanc à l'huile de noix et au pain rassis",
+    "oreilles de porc et ail confit, en gelée"
+   ]
+  },
+  {
+   "id": "m-farcidure",
+   "mot": "Farcidure",
+   "type": "plat",
+   "vraie": "boule de pommes de terre râpées, cuite à l'eau",
+   "source": "wikipedia:Farcidure",
+   "cle": "râpées",
+   "faux": [
+    "pain dur farci d'ail et de couenne, frit au saindoux",
+    "chou farci de châtaignes, puis séché au grenier",
+    "galette de sarrasin fourrée aux orties"
+   ]
+  },
+  {
+   "id": "m-schnacka",
+   "mot": "Fleischschnacka",
+   "type": "plat",
+   "vraie": "reste de pot-au-feu roulé dans des nouilles, puis tranché",
+   "source": "wikipedia:Fleischschnacka",
+   "cle": "pot-au-feu",
+   "faux": [
+    "escargots au beurre, cachés dans une boulette de viande",
+    "jambon fumé au foin, coupé en très fines spirales",
+    "saucisse au cumin, enroulée autour d'un bâton de sapin"
+   ]
+  },
+  {
+   "id": "m-falette",
+   "mot": "Falette",
+   "type": "plat",
+   "vraie": "poitrine de veau farcie aux blettes et au lard",
+   "source": "wikipedia:Falette",
+   "cle": "poitrine de veau",
+   "faux": [
+    "fromage frais battu à l'ail, étalé sur une ardoise chaude",
+    "galette de farine de châtaigne, au lard et au miel",
+    "foie d'agneau haché, cuit sous la cendre dans une feuille de chou"
+   ]
+  },
+  {
+   "id": "m-manouls",
+   "mot": "Manouls",
+   "type": "plat",
+   "vraie": "tripes de mouton, cuites sept heures au vin blanc",
+   "source": "wikipedia:Manouls",
+   "cle": "mouton",
+   "faux": [
+    "moules de rivière au beurre, servies dans un sabot",
+    "mains de porc grillées à la moutarde et aux noix",
+    "merles rôtis en brochette, sur du pain trempé"
+   ]
+  },
+  {
+   "id": "m-gribiche",
+   "mot": "Sauce gribiche",
+   "type": "plat",
+   "vraie": "œufs durs émiettés, moutarde, huile, câpres et cornichons",
+   "source": "wikipedia:Sauce gribiche",
+   "cle": "œufs durs",
+   "faux": [
+    "vin blanc réduit, échalotes, crème et foie de lotte",
+    "gras de rôti, vinaigre, pain grillé et anchois pilés",
+    "oseille fondue, moelle de bœuf, ail et noix râpée"
+   ]
+  },
+  {
+   "id": "m-marengo",
+   "mot": "Poulet Marengo",
+   "type": "plat",
+   "vraie": "poulet sauté aux tomates et à l'ail, avec des écrevisses",
+   "source": "wikipedia:Poulet Marengo",
+   "cle": "écrevisses",
+   "faux": [
+    "poulet bouilli dans du café turc, avec des dattes",
+    "poulet cuit dans un casque, avec du lard et des lentilles",
+    "poulet farci de marrons et arrosé de vin de Marsala"
+   ]
+  },
+  {
+   "id": "m-orloff",
+   "mot": "Veau Orloff",
+   "type": "plat",
+   "vraie": "rôti de veau tranché, garni d'oignons et de champignons",
+   "source": "wikipedia:Veau Orloff",
+   "cle": "champignons",
+   "faux": [
+    "tête de veau au raifort, couverte de caviar et de crème aigre",
+    "épaule de veau cuite à la vodka, sous une croûte de seigle",
+    "foie de veau haché, roulé dans du chou rouge et des airelles"
+   ]
+  },
+  {
+   "id": "m-aurore",
+   "mot": "Oreiller de la Belle Aurore",
+   "type": "plat",
+   "vraie": "pâté en croûte carré, garni de gibiers variés",
+   "source": "wikipedia:Oreiller de la Belle Aurore",
+   "cle": "gibier",
+   "faux": [
+    "matelas de crêpes aux abricots, sous un drap de meringue",
+    "brioche moelleuse fourrée de crème rose, servie au lit",
+    "omelette soufflée à la fleur d'oranger, pliée en quatre"
+   ]
+  },
+  {
+   "id": "m-sang",
+   "mot": "Canard au sang",
+   "type": "plat",
+   "vraie": "canard rôti, dont on presse la carcasse pour lier la sauce",
+   "source": "wikipedia:Canard à la presse",
+   "cle": "presse",
+   "faux": [
+    "canard teint en rouge au jus de betterave",
+    "canard cuit dans un boudin noir, puis flambé au cassis",
+    "canard cru, saisi à table sur une pierre brûlante"
+   ]
+  },
+  {
+   "id": "m-hypocras",
+   "mot": "Hypocras",
+   "type": "plat",
+   "vraie": "vin sucré au miel, avec cannelle et gingembre",
+   "source": "wikipedia:Hypocras",
+   "cle": "gingembre",
+   "faux": [
+    "bouillon de vipère aux herbes, servi aux malades",
+    "foie d'oie écrasé dans du lait d'amande et du sel",
+    "lait caillé aux œufs battus et à la moutarde"
+   ]
+  },
+  {
+   "id": "d-morlaix",
+   "mot": "Morlaix",
+   "type": "devise",
+   "vraie": "S'ils te mordent, mords-les",
+   "source": "wikipedia:Morlaix",
+   "cle": "mordent",
+   "faux": [
+    "Qui trop crie ne mord",
+    "Bretons d'abord, marins toujours",
+    "Mieux vaut l'Anglais dehors"
+   ]
+  },
+  {
+   "id": "d-briancon",
+   "mot": "Briançon",
+   "type": "devise",
+   "vraie": "Petite ville, grand renom",
+   "source": "wikipedia:Briançon",
+   "cle": "grand renom",
+   "faux": [
+    "Haut perchée, jamais prise",
+    "Froid dehors, cœur dedans",
+    "Plus près du ciel que du roi"
+   ]
+  },
+  {
+   "id": "d-metz",
+   "mot": "Metz",
+   "type": "devise",
+   "vraie": "Si nous avons paix dedans, nous avons paix dehors",
+   "source": "wikipedia:Metz",
+   "cle": "paix dedans",
+   "faux": [
+    "Qui frappe à ma porte y laisse son épée",
+    "Ni au roi, ni à l'empereur, mais à nous seuls",
+    "Trois murs, sept portes et pas une clef pour l'ennemi"
+   ]
+  },
+  {
+   "id": "d-rennes",
+   "mot": "Rennes",
+   "type": "devise",
+   "vraie": "Vivre en intelligence",
+   "source": "wikipedia:Rennes",
+   "cle": "Vivre en intelligence",
+   "faux": [
+    "Droit devant, sans plier",
+    "Brûlée, jamais vaincue",
+    "Deux fleuves, un seul cœur"
+   ]
+  },
+  {
+   "id": "d-troyes",
+   "mot": "Troyes",
+   "type": "devise",
+   "vraie": "Passavant le meillor",
+   "source": "wikipedia:Troyes",
+   "cle": "passavant",
+   "faux": [
+    "Foire faite, foi tenue",
+    "Drap franc et juste poids",
+    "Champagne d'abord"
+   ]
+  },
+  {
+   "id": "k-dyngus",
+   "mot": "",
+   "type": "coutume",
+   "question": "Ici, le lundi de Pâques, les jeunes gens ___.",
+   "lieu": "Cracovie, Pologne",
+   "vraie": "aspergent d'eau les jeunes filles",
+   "source": "wikipedia:Śmigus-dyngus",
+   "cle": "eau",
+   "faux": [
+    "échangent leurs chaussures à la messe",
+    "volent les œufs du curé en plein sermon",
+    "enterrent un hareng devant l'église"
+   ]
+  },
+  {
+   "id": "k-berne",
+   "mot": "",
+   "type": "coutume",
+   "question": "Ici, le quatrième lundi de novembre, on se presse au marché pour acheter ___.",
+   "lieu": "Berne, Suisse",
+   "vraie": "des tresses d'oignons",
+   "source": "wikipedia:Foire aux oignons de Berne",
+   "cle": "tresses",
+   "faux": [
+    "des cloches en chocolat",
+    "du fromage de l'été passé",
+    "des bonnets pour les vaches"
+   ]
+  },
+  {
+   "id": "k-sumpango",
+   "mot": "",
+   "type": "coutume",
+   "question": "Ici, à la Toussaint, on fait voler au-dessus du cimetière ___.",
+   "lieu": "Sumpango, Guatemala",
+   "vraie": "des cerfs-volants géants",
+   "source": "wikipedia:Sumpango",
+   "cle": "cerfs-volants",
+   "faux": [
+    "des colombes teintes en bleu",
+    "les lettres écrites aux morts",
+    "des ballons remplis de café"
+   ]
+  },
+  {
+   "id": "k-besta",
+   "mot": "",
+   "type": "coutume",
+   "question": "Ici, chaque été, on rassemble des chevaux sauvages pour ___.",
+   "lieu": "Sabucedo, Espagne",
+   "vraie": "leur couper les crins",
+   "source": "wikipedia:Rapa das bestas",
+   "cle": "crins",
+   "faux": [
+    "les bénir un par un",
+    "leur faire goûter le vin nouveau",
+    "les marier sur la plage"
+   ]
+  },
+  {
+   "id": "k-geneve",
+   "mot": "",
+   "type": "coutume",
+   "question": "Ici, chaque mois de décembre, le plus jeune et le plus âgé brisent ensemble ___.",
+   "lieu": "Genève, Suisse",
+   "vraie": "une marmite en chocolat",
+   "source": "wikipedia:Escalade (Genève)",
+   "cle": "chocolat",
+   "faux": [
+    "un vieux miroir de famille",
+    "la glace du lac Léman",
+    "un sabre en pain d'épices"
+   ]
+  },
+  {
+   "id": "k-maibaum",
+   "mot": "",
+   "type": "coutume",
+   "question": "Ici, au printemps, des villages voisins essaient de se voler ___.",
+   "lieu": "Bavière, Allemagne",
+   "vraie": "leur grand mât de mai",
+   "source": "wikipedia:Arbre de mai",
+   "cle": "rançon",
+   "faux": [
+    "la cloche de l'église",
+    "le chapeau du bourgmestre",
+    "la plus belle vache du pré"
+   ]
+  },
+  {
+   "id": "k-pise",
+   "mot": "",
+   "type": "coutume",
+   "question": "Ici, chaque mois de juin, deux moitiés de la ville s'affrontent sur un pont pour ___.",
+   "lieu": "Pise, Italie",
+   "vraie": "pousser un lourd chariot",
+   "source": "wikipedia:Gioco del Ponte",
+   "cle": "pousse",
+   "faux": [
+    "jeter un cochon à l'eau",
+    "redresser une tour en bois",
+    "décrocher un jambon"
+   ]
+  },
+  {
+   "id": "k-tanabata",
+   "mot": "",
+   "type": "coutume",
+   "question": "Ici, chaque été, pour la fête des étoiles, on accroche aux bambous ___.",
+   "lieu": "Sendai, Japon",
+   "vraie": "des vœux écrits sur du papier",
+   "source": "wikipedia:Tanabata",
+   "cle": "vœux",
+   "faux": [
+    "les chaussures des enfants",
+    "des lucioles dans des bocaux de verre",
+    "une mèche de ses cheveux"
+   ]
+  },
+  {
+   "id": "k-gavle",
+   "mot": "",
+   "type": "coutume",
+   "question": "Ici, avant chaque Noël, on dresse un bouc de paille géant, qui finit souvent ___.",
+   "lieu": "Gävle, Suède",
+   "vraie": "incendié par des inconnus",
+   "source": "wikipedia:Bouc de Gävle",
+   "cle": "incend",
+   "faux": [
+    "mangé par les rennes",
+    "en litière pour les vaches",
+    "à la mer, avec les vieux sapins"
+   ]
+  },
+  {
+   "id": "a-crevette",
+   "mot": "",
+   "type": "anecdote",
+   "question": "La crevette-pistolet assomme ses proies ___.",
+   "vraie": "avec une bulle qui claque",
+   "source": "wikipedia:Crevette-pistolet",
+   "cle": "bulle",
+   "faux": [
+    "avec un jet d'encre brûlante",
+    "en leur jetant des cailloux",
+    "d'un coup de tête"
+   ]
+  },
+  {
+   "id": "a-grenouille",
+   "mot": "",
+   "type": "anecdote",
+   "question": "En hiver, la grenouille des bois d'Amérique ___.",
+   "vraie": "gèle, le cœur arrêté",
+   "source": "wikipedia:Grenouille des bois",
+   "cle": "congel",
+   "faux": [
+    "dort dans un nid d'écureuil",
+    "change de sexe",
+    "se nourrit de sa vieille peau"
+   ]
+  },
+  {
+   "id": "a-norton",
+   "mot": "",
+   "type": "anecdote",
+   "question": "En 1859, à San Francisco, Joshua Norton, un homme ruiné, s'est proclamé ___.",
+   "vraie": "empereur des États-Unis",
+   "source": "wikipedia:Joshua Norton",
+   "cle": "empereur",
+   "faux": [
+    "pape de Californie",
+    "roi des chercheurs d'or",
+    "inventeur du chewing-gum"
+   ]
+  },
+  {
+   "id": "a-pigeon",
+   "mot": "",
+   "type": "anecdote",
+   "question": "Pendant la Seconde Guerre mondiale, un savant américain voulait faire guider les bombes par ___.",
+   "vraie": "des pigeons",
+   "source": "wikipedia:Projet Pigeon",
+   "cle": "pigeon",
+   "faux": [
+    "des dauphins",
+    "des aveugles",
+    "des abeilles"
+   ]
+  },
+  {
+   "id": "a-velcro",
+   "mot": "",
+   "type": "anecdote",
+   "question": "L'inventeur du Velcro a eu son idée en ___.",
+   "vraie": "retirant des fruits piquants des poils de son chien",
+   "source": "wikipedia:Velcro",
+   "cle": "bardane",
+   "faux": [
+    "cherchant à refermer la soutane de son frère curé",
+    "voyant une chauve-souris suspendue à son manteau de laine",
+    "se prenant la barbe dans une fermeture éclair"
+   ]
+  },
+  {
+   "id": "a-menure",
+   "mot": "",
+   "type": "anecdote",
+   "question": "L'oiseau-lyre d'Australie est capable d'imiter ___.",
+   "vraie": "le bruit d'une tronçonneuse",
+   "source": "wikipedia:Ménure superbe",
+   "cle": "tronçonneuse",
+   "faux": [
+    "le rire d'un bébé kangourou",
+    "le tic-tac d'une horloge comtoise",
+    "un orchestre qui s'accorde"
+   ]
+  },
+  {
+   "id": "a-elephant",
+   "mot": "",
+   "type": "anecdote",
+   "question": "Pour affoler les éléphants de guerre, les Romains lâchaient sur eux ___.",
+   "vraie": "des porcs en feu",
+   "source": "wikipedia:Éléphant de guerre",
+   "cle": "porcs",
+   "faux": [
+    "des souris blanches",
+    "des essaims d'abeilles",
+    "des nains au tambour"
+   ]
+  },
+  {
+   "id": "a-hippo",
+   "mot": "",
+   "type": "anecdote",
+   "question": "Pour se protéger du soleil, l'hippopotame ___.",
+   "vraie": "sécrète une crème solaire rougeâtre",
+   "source": "wikipedia:Hippopotamidae",
+   "cle": "rougeâtre",
+   "faux": [
+    "se couvre d'une croûte de sel marin",
+    "dort à l'ombre des girafes",
+    "change de couleur vers midi, comme un caméléon"
+   ]
+  },
+  {
+   "id": "a-karansebes",
+   "mot": "",
+   "type": "anecdote",
+   "question": "En 1788, à Karánsebes, l'armée autrichienne aurait été battue ___.",
+   "vraie": "par elle-même, dans le noir",
+   "source": "wikipedia:Bataille de Karánsebes",
+   "cle": "autrichienne",
+   "faux": [
+    "par un troupeau de buffles",
+    "par des villageoises armées de fourches",
+    "par une indigestion de prunes"
+   ]
+  },
+  {
+   "id": "a-komodo",
+   "mot": "",
+   "type": "anecdote",
+   "question": "Sans aucun mâle à proximité, la femelle du dragon de Komodo peut ___.",
+   "vraie": "quand même avoir des petits",
+   "source": "wikipedia:Dragon de Komodo",
+   "cle": "parthénogenèse",
+   "faux": [
+    "devenir muette pendant des années",
+    "couver des œufs de tortue",
+    "se laisser pousser une crête rouge"
+   ]
+  },
+  {
+   "id": "a-holothurie",
+   "mot": "",
+   "type": "anecdote",
+   "question": "Attaqué, le concombre de mer se défend ___.",
+   "vraie": "en éjectant ses organes",
+   "source": "wikipedia:Holothurie",
+   "cle": "éviscération",
+   "faux": [
+    "en chantant très fort",
+    "en se roulant en boule de sable",
+    "en se faisant passer pour une algue"
+   ]
+  },
+  {
+   "id": "a-sam",
+   "mot": "",
+   "type": "anecdote",
+   "question": "Le chat Sam, matelot de la Seconde Guerre mondiale, aurait survécu ___.",
+   "vraie": "à trois naufrages",
+   "source": "wikipedia:Sam l'insubmersible",
+   "cle": "coulés",
+   "faux": [
+    "à une chute du grand mât",
+    "à la faim, trois mois",
+    "à vingt typhons"
+   ]
+  }
+ ]
+}
