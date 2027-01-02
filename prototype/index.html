@@ -372,6 +372,9 @@ label{font:700 12px/1.4 var(--titre);letter-spacing:.14em;text-transform:upperca
 .cross-promos{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
 .cross-promo{display:flex;align-items:center;height:28px;padding:0 13px;border:1.5px solid rgba(233,226,200,.25);border-radius:999px;color:#e9e2c8;text-decoration:none;font:600 13px/1 var(--texte)}
 .cross-promo:hover{border-color:#e7d6a0}
+/* Téléphone : quatre jeux sur une seule ligne dès 320 px (deux lignes avec Tchonk sans ce resserrage, 02/01/2027). */
+@media (max-width:480px){.cross-promos{gap:5px}.cross-promos .cross-promo{padding:0 7px}}
+@media (max-width:340px){.cross-promos{gap:4px}.cross-promos .cross-promo{padding:0 6px;font-size:12px}}
 /* Garder sa partie (10/12/2026) : le lien de reprise, pour un autre appareil ou des cookies effacés. */
 .sauver{width:100%;max-width:380px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px}
 .sauver .cross-promo{background:none;cursor:pointer;gap:6px;height:34px;border-color:rgba(233,226,200,.6)}
@@ -890,6 +893,7 @@ label{color:var(--encre)}
       <a class="cross-promo" href="https://www.discoverium.fr" target="_blank" rel="noopener">Discoverium</a>
       <a class="cross-promo" href="https://www.vocabulium.fr" target="_blank" rel="noopener">Vocabulium</a>
       <a class="cross-promo" href="https://snouff.fr" target="_blank" rel="noopener">Snouff</a>
+      <a class="cross-promo" href="https://tchonk.fr" target="_blank" rel="noopener">Tchonk</a>
     </div>
   </div>
   <details class="home-about">
